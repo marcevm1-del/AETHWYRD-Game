@@ -19,7 +19,7 @@ from .noise import smoothstep
 from .world import RING0_SIZE_M
 
 H_MIN_M, H_MAX_M = -1800.0, 3400.0          # fixed 16-bit encoding range, the same for every tile
-GENERATOR = "ascend_terrain/1"
+GENERATOR = "aethwyrd_terrain/1"
 
 
 @dataclass(frozen=True)

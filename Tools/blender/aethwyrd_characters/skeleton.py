@@ -1,5 +1,5 @@
 """
-The rig contract of every Ascend human: Unity HumanBodyBones names, one hierarchy, one set of extra (non-humanoid)
+The rig contract of every Aethwyrd human: Unity HumanBodyBones names, one hierarchy, one set of extra (non-humanoid)
 chains for hair and cloak. Positions come from layout.py; this file only knows names and parents, so the validator
 and the Node-side data check can compare against the same list.
 

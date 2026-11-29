@@ -11,7 +11,7 @@ tags: [monster, undead]
 ![[mon_lantern_leech_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_lantern_leech_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.206 × 0.6 × 0.301 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_lantern_leech.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.206 × 0.6 × 0.301 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_lantern_leech.fbx`
 
 > The Lantern Leech is a small creature with a massive snake-like frame, about 0.6 m long. Its flesh and bone are patchy and subtly wrong, as if assembled from memory, colored in grave-mould grey-green, with sea-blue markings. Survivors describe a glow on its back like a lost traveler's lantern. It has eyes that never blink. It has no ornament at all: simple, readable shapes. It freezes whenever it is looked at, surrounded by fine mist and droplets that orbit it.
 

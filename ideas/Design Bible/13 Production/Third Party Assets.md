@@ -32,7 +32,7 @@ The files are extracted into `Art/ThirdParty/<folder>/`, which is local and not 
 | Cinzel, EB Garamond, Almendra (F1) | `fonts_ofl` | `OFL.txt` per family (SIL OFL 1.1) | Natanael Gama; Georg Duffner and Octavio Pardo; Ana Sanfelippo | Ship each `OFL.txt` with the font | Almendra has a Reserved Font Name, so a modified copy may not be called Almendra |
 | 3 CC0 music tracks (M2) | `music_cc0` | CC0 on each OGA track page | codemanu (A Legend Will Rise), randommind (The Old Tower Inn), tad (Once Upon a Time) | Not required | Placeholder music only |
 
-**Downloaded but held (reference only, not for ingest until the owner decides):** the Quaternius RPG Characters (A4), 4 Poly Haven HDRIs (A8), 6 Poly Haven texture sets (A9) and 6 ambientCG materials (A10). All are CC0 and sit in `Resources/Asset-Library/_incoming/_held/`. They conflict with `art_direction.md` §3 (painted sky, no PBR) and with the rule that human bodies come from `ascend_characters`.
+**Downloaded but held (reference only, not for ingest until the owner decides):** the Quaternius RPG Characters (A4), 4 Poly Haven HDRIs (A8), 6 Poly Haven texture sets (A9) and 6 ambientCG materials (A10). All are CC0 and sit in `Resources/Asset-Library/_incoming/_held/`. They conflict with `art_direction.md` §3 (painted sky, no PBR) and with the rule that human bodies come from `aethwyrd_characters`.
 
 **Owner downloads still to do:** RPG Orchestral Essentials (CC BY 4.0; credit `"<Track>" Composed by Jonathan Shaw ( www.jshaw.co.uk )`), the Kenney kits and sounds, Mixamo, Sonniss and the Asset Store packs. Steps are in `Resources/Asset-Library/_ring0_scan/MANUAL_STEPS.md`.
 

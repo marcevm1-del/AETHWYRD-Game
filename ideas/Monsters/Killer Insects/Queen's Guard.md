@@ -11,7 +11,7 @@ tags: [monster, killer-insects]
 ![[mon_queen_s_guard_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_queen_s_guard_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 1.812 × 1.999 × 1.051 m · local file `Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_queen_s_guard.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 1.812 × 1.999 × 1.051 m · local file `Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_queen_s_guard.fbx`
 
 > The Queen's Guard is a person-sized creature with a segmented six-limbed frame, about 2 m long. Its chitin is rough, scarred and spiked, colored in black, with ochre markings. Look for a shield-shaped head plate. It has eyes that catch torchlight like coins. Battle-worn plates and trophies hang from its body. It circles its prey, surrounded by pebbles that tremble and float near it.
 

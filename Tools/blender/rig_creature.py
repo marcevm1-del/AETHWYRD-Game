@@ -1,4 +1,4 @@
-"""AETHWYRD: rig a procedural creature (ascend_creatures) to its shared monster rig (Blender 5.x, headless).
+"""AETHWYRD: rig a procedural creature (aethwyrd_creatures) to its shared monster rig (Blender 5.x, headless).
 
     blender -b --factory-startup -P Tools/blender/rig_creature.py                               # the four Ring 0 monsters
     blender -b --factory-startup -P Tools/blender/rig_creature.py -- --ids mon_goblin,mon_forest_wolf
@@ -6,7 +6,7 @@
     options: --detail high|medium|low   --sheet PNG   --no-sheet   --no-save   --out DIR
 
 For each species it:
-  1. generates the creature with ascend_creatures.generate.creature() and keeps the Body landmarks of that build
+  1. generates the creature with aethwyrd_creatures.generate.creature() and keeps the Body landmarks of that build
      (head, head_r, neck, spine, shoulders, hands, hips, feet, tail_root, tail_dir, eye points, mouth, snout);
   2. resolves the rig: the species' rigKey in Data/Monsters/motion.json (what Unity uses), else its rigId;
   3. places every rigs.json bone from those landmarks, at the creature's real size (the same scale
@@ -38,8 +38,8 @@ import numpy as np  # noqa: E402
 from mathutils import Quaternion, Vector, kdtree  # noqa: E402
 
 import build_rig  # noqa: E402
-from ascend_buildings import preview  # noqa: E402
-from ascend_creatures import features, generate  # noqa: E402
+from aethwyrd_buildings import preview  # noqa: E402
+from aethwyrd_creatures import features, generate  # noqa: E402
 
 RING0 = ["mon_blue_slime", "mon_goblin", "mon_horned_rabbit", "mon_forest_wolf"]
 PROXY_FACES = 14000

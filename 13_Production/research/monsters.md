@@ -56,7 +56,7 @@ trade worth it (~37:30).
 The lever: **a real animal archetype does communication work that no amount of
 animation, lore or VFX can buy back.** It arrives pre-installed in the player.
 
-**Where we stand.** `Tools/blender/ascend_creatures/profile.py` + `plans.py`
+**Where we stand.** `Tools/blender/aethwyrd_creatures/profile.py` + `plans.py`
 carry roughly 138 shape tokens. Scoring all 680 species against them — and not
 counting variant treatments (`elder`, `ancient`, `corrupted`, `greater`), which
 are bulk and scars applied to a borrowed shape — **362 of 680 species (53.2%)
@@ -438,7 +438,7 @@ widening. A data question for `bestiary-designer` — flagged, not settled.
 ### 4.1 Design
 
 **100 points, five categories of 20.** Every criterion is checkable against
-`Data/Monsters/`, `Tools/blender/ascend_creatures/` or a grep of the shipped
+`Data/Monsters/`, `Tools/blender/aethwyrd_creatures/` or a grep of the shipped
 code. None is a matter of taste. The scorer is `Tools/bestiary_rubric/score.js`.
 
 Three rules, from `.claude/rules/skill-authoring.md`:

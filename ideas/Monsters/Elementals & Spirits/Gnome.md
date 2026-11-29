@@ -11,7 +11,7 @@ tags: [monster, elementals-spirits]
 ![[mon_gnome_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_gnome_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.413 × 0.411 × 0.7 m · local file `Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_gnome.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.413 × 0.411 × 0.7 m · local file `Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_gnome.fbx`
 
 > The Gnome is a small creature with a small, compact humanoid body, about 0.7 m tall. Its body is weathered and natural, colored in ochre, clay and mossy stone. Its most striking feature is a stone-bearded little figure with gem eyes. It has amber predator eyes. A distinctive marking runs along its back. It lopes in long strides, surrounded by pebbles that tremble and float near it.
 

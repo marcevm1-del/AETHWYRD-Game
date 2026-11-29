@@ -4,7 +4,7 @@ Ten weapon families, each with a Ready stance, the chain hits, a heavy Charge lo
 
 ## Build and check
 ```
-set ASCEND_CHARACTERS_DIR=<folder holding ascend_characters>        (only until branch claude/humans-base is merged)
+set AETHWYRD_CHARACTERS_DIR=<folder holding aethwyrd_characters>        (only until branch claude/humans-base is merged)
 blender -b --factory-startup --python-exit-code 1 -P Tools/blender/build_combat_clips.py [-- --families blade_1h,bow --previews <dir> --no-export]
 blender -b --factory-startup --python-exit-code 1 -P Tools/blender/check_combat.py [-- --self-test]
 ```
@@ -52,7 +52,7 @@ Length and events against the tuning read from `combat_tuning.json`, a readable 
 1. **The weapon hand is the right hand**; the game parents the weapon to `RightHand` (both hands for two-handed families; the off hand follows the weapon hand at a hand-width offset). The unarmed jabs alternate hands (Hit2 and Hit4 mirrored).
 2. **50 fps**, not 30 (above): exact frames beat the 30 fps convention here, and Unity resamples per clip.
 3. **Feet stay planted through a hit** (a staggered stance with small shifts); the lunge is the motor's (`lungeM`), as `animation_clips_required.md` says. Only the kick, slam and launcher move the feet or lift the heels.
-4. **Families are shared where the motion is shared**: a halberd and a trident play the polearm set; the bard's instruments play one strike set. Weapon-specific refinements are per-family edits in `ascend_animation/combat.py`.
+4. **Families are shared where the motion is shared**: a halberd and a trident play the polearm set; the bard's instruments play one strike set. Weapon-specific refinements are per-family edits in `aethwyrd_animation/combat.py`.
 
 ## Not done / not verified
 - Unity: nothing was imported or run (another session owns Unity). Needed there: import each family FBX as Humanoid with "Copy From Other Avatar"; set Loop Time on `Ready` and `Charge`; add the four events per attack clip from the manifest (`events`, in frames at the clip's fps; FBX files from Blender do not carry them); point the Combat layer states at the clips by `weaponToFamily` and the hit rule.

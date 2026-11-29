@@ -130,7 +130,7 @@ def turnaround(fbx):
     for view, yaw in VIEWS:
         model.rotation_euler = (0, 0, math.radians(yaw))
         render(os.path.join(OUT, f"{name}_{view}.png"))
-        print(f"[Ascend] {name}_{view}.png")
+        print(f"[Aethwyrd] {name}_{view}.png")
 
     # Sheet: three copies side by side with labels and a 1 m bar.
     gap = span * 1.25
@@ -155,7 +155,7 @@ def turnaround(fbx):
         bpy.data.objects.remove(o)
     ortho_camera(-span * 0.1, height / 2 + span * 0.05, gap * 3.4)
     render(os.path.join(OUT, f"{name}_sheet.png"))
-    print(f"[Ascend] {name}_sheet.png")
+    print(f"[Aethwyrd] {name}_sheet.png")
 
 
 def main():
@@ -163,7 +163,7 @@ def main():
     fbxs = sorted(os.path.join(MODELS, f) for f in os.listdir(MODELS) if f.lower().endswith(".fbx"))
     for f in fbxs:
         turnaround(f)
-    print(f"[Ascend] {len(fbxs)} monsters, {len(fbxs) * 4} images in {OUT}")
+    print(f"[Aethwyrd] {len(fbxs)} monsters, {len(fbxs) * 4} images in {OUT}")
 
 
 main()

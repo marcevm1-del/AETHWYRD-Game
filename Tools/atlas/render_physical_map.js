@@ -2,7 +2,7 @@
 // legend and scale. Called by build_physical_map.js with the relief PNG and the physical_map.json data; draws on an
 // HTML canvas in headless Chromium (Playwright) and saves the PNG. Without Playwright it throws, and the builder
 // keeps the unlabelled relief. Not a dependency of the repo: `require('playwright')` must resolve on the machine; without it
-// the page is rendered by a headless Chrome or Edge found on the machine (or named in ASCEND_CHROME) and read back with --dump-dom.
+// the page is rendered by a headless Chrome or Edge found on the machine (or named in AETHWYRD_CHROME) and read back with --dump-dom.
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -16,12 +16,12 @@ function loadPlaywright() {
 }
 
 function findChrome() {
-  const c = [process.env.ASCEND_CHROME, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
+  const c = [process.env.AETHWYRD_CHROME || process.env.ASCEND_CHROME, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
     'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Microsoft/Edge/Application/msedge.exe', '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'];
   return c.find(p => p && fs.existsSync(p));
 }
 function renderWithChrome(html, outPng) {
-  const exe = findChrome(); if (!exe) throw new Error('no Playwright and no Chrome/Edge found (set ASCEND_CHROME)');
+  const exe = findChrome(); if (!exe) throw new Error('no Playwright and no Chrome/Edge found (set AETHWYRD_CHROME)');
   const { spawnSync } = require('child_process');
   const tmp = path.join(os.tmpdir(), 'ascend_physical_map_' + process.pid + '.html');
   fs.writeFileSync(tmp, html + '<pre id="out"></pre><script>(function w(){ if (window.DONE === true) { document.getElementById("out").textContent = document.getElementById("c").toDataURL("image/png"); } else setTimeout(w, 50); })()</script>');

@@ -6,7 +6,7 @@
 
 The protagonist is not a solo fighter followed by decorative NPCs. Companions notice openings, protect one another, contribute their own style and remember the fights they shared. The player can create a moment for them, call for a coordinated move, or let them act on their own. Teamwork should feel earned and readable, not like a second UI game.
 
-Square Enix's *Final Fantasy VII Rebirth* interview describes synergy moves as a way for players to feel character relationships through battle, with combinations unlocked through growth systems. ([PlayStation Blog](https://blog.playstation.com/?p=384274)) This is evidence that combat can express bonds. Ascend's adaptation is intentionally different: companions stay AI-controlled and the player never swaps control to them.
+Square Enix's *Final Fantasy VII Rebirth* interview describes synergy moves as a way for players to feel character relationships through battle, with combinations unlocked through growth systems. ([PlayStation Blog](https://blog.playstation.com/?p=384274)) This is evidence that combat can express bonds. AETHWYRD's adaptation is intentionally different: companions stay AI-controlled and the player never swaps control to them.
 
 ## Design principles
 

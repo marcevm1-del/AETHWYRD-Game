@@ -11,7 +11,7 @@ tags: [monster, dragons, unique]
 ![[mon_terragon_the_mountain_that_breathes_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_terragon_the_mountain_that_breathes_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 3200.171 × 2000 × 1426.906 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_terragon_the_mountain_that_breathes.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 3200.171 × 2000 × 1426.906 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_terragon_the_mountain_that_breathes.fbx`
 
 > The Terragon, the Mountain That Breathes is a colossal creature with an ancient, serpentine dragon body, about 2000 m long. Its scales are weathered and natural, colored in iron-grey, with ochre markings. Its most striking feature is forests growing along its back. It has alert animal eyes. Its presence is world-scale; the sky changes color when it appears. It prowls, surrounded by pebbles that tremble and float near it.
 

@@ -1,5 +1,5 @@
 """
-Geometry accumulation for the Ascend building generator.
+Geometry accumulation for the Aethwyrd building generator.
 
 A `Geo` collects mesh pieces (numpy vertex arrays plus faces, each tagged with a material key) and instance placements
 (a part key plus location, rotation and scale). `write_mesh` turns it into one Blender mesh: the pieces become real

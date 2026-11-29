@@ -2,7 +2,7 @@
 Resolves a variant (an id from Data/Characters/human_library.json or a dict) into one flat, fully numeric spec the
 generators read. Pure Python (no bpy), so the same code runs in tests and in Blender.
 
-    from ascend_characters import spec
+    from aethwyrd_characters import spec
     s = spec.resolve("human_female_base")
     s = spec.resolve({"body": "human_male_base", "seed": 7, "heightM": 1.8, "build": "sturdy", "age": "older",
                       "skin": "tan", "hair": {"style": "crop", "colour": "silver"}, "eyes": "grey",

@@ -30,6 +30,6 @@ The renderer now reproduces each material's key exactly (hue error 0°, saturati
 | Hoshizora lamp post | 2547 | 29.4° / 37% | `#FFCEA0` | | **fail, saturation** |
 | Gearholm lamp post | 278 | 41.2° / 30% | `#FFE7B3` | | **fail, saturation** |
 
-The palette values in `ascend_buildings/styles.py` are linear, but several were typed as sRGB-like numbers, so they render paler than the key. Umbravel `window_glow` for `#C77AFF` is linear (0.571, 0.195, 1.0); amber lamp `#FFB852` is (1.0, 0.48, 0.09). Owner: environment-artist. Iron Hold house windows show no lit pane at this angle (0 px), so the house cannot be measured on its windows.
+The palette values in `aethwyrd_buildings/styles.py` are linear, but several were typed as sRGB-like numbers, so they render paler than the key. Umbravel `window_glow` for `#C77AFF` is linear (0.571, 0.195, 1.0); amber lamp `#FFB852` is (1.0, 0.48, 0.09). Owner: environment-artist. Iron Hold house windows show no lit pane at this angle (0 px), so the house cannot be measured on its windows.
 
 Timings (headless software GL, 320 px tiles, 12 samples): creatures 7.0 s per tile (1 m 38 s total), buildings 17.5 s per tile with the glow pass (1 m 47 s).

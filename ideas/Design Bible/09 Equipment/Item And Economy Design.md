@@ -6,7 +6,7 @@
 
 Every item should answer at least one useful question: *What can I do with this? What does it tell me about this place? Who might need it? Is it worth carrying?* Every coin should connect to a choice the player understands. Every long chase should produce progress even before its final reward.
 
-Ascend's economy should make a player feel like a newcomer learning how a living world works, then a trusted adventurer whose work changes local fortunes. It should not ask them to run a spreadsheet, repeat a dull activity, or pay a hidden tax to keep their existing build viable.
+AETHWYRD's economy should make a player feel like a newcomer learning how a living world works, then a trusted adventurer whose work changes local fortunes. It should not ask them to run a spreadsheet, repeat a dull activity, or pay a hidden tax to keep their existing build viable.
 
 ### Design pillars
 
@@ -233,7 +233,7 @@ The item box, backpack, hauler companion and local storage should be alternative
 
 ### 8.1 Give each shop a reason to exist
 
-Use the cultural-grounding lesson from Horizon Forbidden West: vendors and their stock feel like part of local work and identity, not generic menus. A forge-town's smith may sell repairs, tool steel and heavy weapons; a frontier guild post may stock traps, antidotes and field kits; a river market may specialize in preserved food, rope and boat goods. This is a design inference from Guerrilla's description of culturally specific vendors and settlements; Ascend should author its own cultures rather than copy Horizon's tribes.
+Use the cultural-grounding lesson from Horizon Forbidden West: vendors and their stock feel like part of local work and identity, not generic menus. A forge-town's smith may sell repairs, tool steel and heavy weapons; a frontier guild post may stock traps, antidotes and field kits; a river market may specialize in preserved food, rope and boat goods. This is a design inference from Guerrilla's description of culturally specific vendors and settlements; AETHWYRD should author its own cultures rather than copy Horizon's tribes.
 
 Each settlement gets a compact market profile:
 
@@ -378,21 +378,21 @@ The first playable slice should prove the loop with a small curated set, not hun
 
 The game remains single-player. “Explore options online” means research and inspiration, not designing a live-service economy. The safest useful online-adjacent options are platform cloud saves, achievements, an opt-in leaderboard for skill-based tournament records, and a public data/guide ecosystem. None may gate quests, gear, saves or endings. No online-only currency, timed stock, PvP market, loot box or server-dependent save is recommended.
 
-## 14. Research and lessons for Ascend
+## 14. Research and lessons for AETHWYRD
 
 ### Horizon Forbidden West — culturally grounded markets and readable part targeting
 
-Guerrilla describes settlements as useful preparation hubs with vendors whose roles reflect local cultures: craft, weapons, potions and meals. Its machine-part upgrades connect observation and combat choices to specific resources, while merchants provide a fallback for selling valuables. The relevant lesson is that a material becomes memorable when the player can identify where it comes from, what action can harvest it and which local service can use it. Ascend inference: use this loop selectively and preserve alternate routes for accessibility and essential progression. [PlayStation Blog: An authentic world](https://blog.playstation.com/?p=356989)
+Guerrilla describes settlements as useful preparation hubs with vendors whose roles reflect local cultures: craft, weapons, potions and meals. Its machine-part upgrades connect observation and combat choices to specific resources, while merchants provide a fallback for selling valuables. The relevant lesson is that a material becomes memorable when the player can identify where it comes from, what action can harvest it and which local service can use it. AETHWYRD inference: use this loop selectively and preserve alternate routes for accessibility and essential progression. [PlayStation Blog: An authentic world](https://blog.playstation.com/?p=356989)
 
 Horizon Forbidden West also offered an Easy Loot setting so players who did not want to detach every component during combat could still obtain components after a kill; this was enabled by default on Story and Easy and configurable elsewhere. The lesson is not to copy its exact feature but to separate mastery rewards from mandatory progression. [PlayStation Blog: Accessibility features](https://blog.playstation.com/2022/02/10/accessibility-features-in-horizon-forbidden-west/)
 
 ### Avowed — upgrade identity and flexible build experimentation
 
-Obsidian's Avowed materials describe upgrading unique weapons using resources discovered through exploration, flexibility to respec and deepen a preferred weapon playstyle, and a party camp that combines stash, equipment upgrades and companion downtime. Its guidance stresses maintaining favorite gear through incremental upgrades and making combat feedback visibly communicate whether gear suits the current challenge. Ascend inference: let a few beloved items grow across a region transition, provide one calm preparation hub, and make upgrade results apparent in animation, sound and UI. [Xbox Wire: Player choice in Avowed combat](https://news.xbox.com/en-us/2024/11/21/player-choice-avowed-approach-combat/?ver=3.7.1), [Xbox Wire: Avowed deep dive](https://news.xbox.com/en-us/2024/06/10/avowed-deep-dive-official-xbox-podcast/), [Xbox Wire: Avowed survival guide](https://news.xbox.com/en-us/2025/02/13/avowed-survival-guide-starting-tips/?ver=3.7.1)
+Obsidian's Avowed materials describe upgrading unique weapons using resources discovered through exploration, flexibility to respec and deepen a preferred weapon playstyle, and a party camp that combines stash, equipment upgrades and companion downtime. Its guidance stresses maintaining favorite gear through incremental upgrades and making combat feedback visibly communicate whether gear suits the current challenge. AETHWYRD inference: let a few beloved items grow across a region transition, provide one calm preparation hub, and make upgrade results apparent in animation, sound and UI. [Xbox Wire: Player choice in Avowed combat](https://news.xbox.com/en-us/2024/11/21/player-choice-avowed-approach-combat/?ver=3.7.1), [Xbox Wire: Avowed deep dive](https://news.xbox.com/en-us/2024/06/10/avowed-deep-dive-official-xbox-podcast/), [Xbox Wire: Avowed survival guide](https://news.xbox.com/en-us/2025/02/13/avowed-survival-guide-starting-tips/?ver=3.7.1)
 
 ### What not to infer
 
-These games differ in structure, production scale and combat. Their developer accounts support lessons about readable systems and authored identity, not proof that Ascend needs every proposed mechanic. Every new system must pass the Ring 0 session test and fit the two-person production reality.
+These games differ in structure, production scale and combat. Their developer accounts support lessons about readable systems and authored identity, not proof that AETHWYRD needs every proposed mechanic. Every new system must pass the Ring 0 session test and fit the two-person production reality.
 
 ## 15. Proposed locks for Canon §6
 

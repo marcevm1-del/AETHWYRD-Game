@@ -11,7 +11,7 @@ tags: [monster, goblinoids]
 ![[mon_meadow_goblin_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_meadow_goblin_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.86 × 0.54 × 1 m · local file `Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_meadow_goblin.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.86 × 0.54 × 1 m · local file `Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_meadow_goblin.fbx`
 
 > The Meadow Goblin is a small creature with a small, compact humanoid body, about 1 m tall. Its skin is rough, scarred and spiked, colored in olive and hide brown, with pale jade markings. Guild sketches always show a grin of needle teeth under a stolen tin helmet. It has eyes that catch torchlight like coins. It has no ornament at all: simple, readable shapes. It charges without hesitation, surrounded by swirling leaves and a constant breeze. Adapted to plains lands, it has golden, grass-toned coloring.
 

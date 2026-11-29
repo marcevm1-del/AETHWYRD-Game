@@ -11,7 +11,7 @@ tags: [monster, chimeras-mythic-beasts]
 ![[mon_ancient_qilin_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_ancient_qilin_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 19,998 tris · 1.191 × 4.501 × 2.702 m · local file `Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_ancient_qilin.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 19,998 tris · 1.191 × 4.501 × 2.702 m · local file `Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_ancient_qilin.fbx`
 
 > The Ancient Qilin is a large creature with a long-legged predatory quadruped build, about 4.5 m long. Its hide is smooth and clean, colored in lion-tawny, with gold markings. Look for scales, antlers and hooves that never bend the grass. It has wide curious eyes with star-shaped highlights. The air distorts slightly around its outline. It waddles, surrounded by soft radiance and floating motes of light. Moss, crystals and centuries-old scars cover its body; it has outlived every hunter sent after it.
 

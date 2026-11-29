@@ -117,7 +117,7 @@ Version history of the design bible and data. Git history has the exact diffs.
 - `02_Lore/world_systems.md` (draft): laws of magic, the trade web, 940–1024 SC history, the powers, class mobility.
 - `01_Core_Concept/market_research_2026.md` (draft): 12 games and sources, 16 proposals.
 - **Named monsters reworked** (decision D1): hand-written roster, no enemy hierarchy, growth from region state not from defeating the player; Canon §4d, `systems.md` → Named Monsters, Big Upgrade §7 → *Tyrants Adapt*. Reason: Warner Bros.' Nemesis patent (to ~2036); IP lawyer review before release.
-- `13_Production/Project_Ascend_Next_Steps.pdf`: the plan through Ring 0 (January 2027).
+- `13_Production/AETHWYRD_Next_Steps.pdf`: the plan through Ring 0 (January 2027).
 
 **Repo**
 - Private GitHub repo `marcevm1-del/Aetheria-Game`; LICENSE is now *All rights reserved*.

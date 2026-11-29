@@ -14,21 +14,22 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-if os.environ.get("ASCEND_CHARACTERS_DIR"):
-    sys.path.insert(0, os.environ["ASCEND_CHARACTERS_DIR"])
+_chars_dir = os.environ.get("AETHWYRD_CHARACTERS_DIR") or os.environ.get("ASCEND_CHARACTERS_DIR")  # old name still read
+if _chars_dir:
+    sys.path.insert(0, _chars_dir)
 
 import bpy  # noqa: E402
 
 try:
-    from ascend_characters import generate  # noqa: E402
+    from aethwyrd_characters import generate  # noqa: E402
 except ImportError as e:
-    sys.stderr.write("ascend_characters not found (%s); merge claude/humans-base or set ASCEND_CHARACTERS_DIR\n" % e)
+    sys.stderr.write("aethwyrd_characters not found (%s); merge claude/humans-base or set AETHWYRD_CHARACTERS_DIR\n" % e)
     raise SystemExit(2)
 
-from ascend_animation import analysis as AN  # noqa: E402
-from ascend_animation import clips as CL  # noqa: E402
-from ascend_animation import posing as PO  # noqa: E402
-from ascend_animation import pose_params as PP  # noqa: E402
+from aethwyrd_animation import analysis as AN  # noqa: E402
+from aethwyrd_animation import clips as CL  # noqa: E402
+from aethwyrd_animation import posing as PO  # noqa: E402
+from aethwyrd_animation import pose_params as PP  # noqa: E402
 
 EXPECT = {"Idle": (90, 30, True), "Walk": (27, 30, True), "Run": (18, 30, True), "Sprint": (15, 30, True), "JumpStart": (14, 30, False),
           "Fall": (24, 30, True), "Land": (11, 30, False), "LandHard": (21, 30, False), "Dodge": (21, 50, False)}

@@ -1,4 +1,4 @@
-// The atlas's land field and relief, ported line for line from Tools/atlas/aetheria_atlas.html (render(), sample(),
+// The atlas's land field and relief, ported line for line from Tools/atlas/aethwyrd_atlas.html (render(), sample(),
 // biomeAtU(), chamfer(), boxBlur(), ROUGH). The atlas is the source of truth for positions and coastline; this file
 // only reproduces its numbers in Node so other tools (build_physical_map.js) can build on them.
 // Region anchors come from Data/World/regions.json → map (the same order the game's WorldMapTerrain.cs uses);
@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..', '..');
-const ATLAS = path.join(ROOT, 'Tools', 'atlas', 'aetheria_atlas.html');
+const ATLAS = path.join(ROOT, 'Tools', 'atlas', 'aethwyrd_atlas.html');
 const SEED = 1207;
 const SEA_T = 0.46;
 const MAP_W = 150, MAP_H = 100;

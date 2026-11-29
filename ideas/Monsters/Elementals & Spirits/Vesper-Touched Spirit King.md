@@ -11,7 +11,7 @@ tags: [monster, elementals-spirits]
 ![[mon_vesper_touched_spirit_king_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_vesper_touched_spirit_king_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 3.24 × 4.007 × 6 m · local file `Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_vesper_touched_spirit_king.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 3.24 × 4.007 × 6 m · local file `Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_vesper_touched_spirit_king.fbx`
 
 > The Vesper-Touched Spirit King is a huge creature with a broad-shouldered humanoid build, about 6 m tall. Its body is rough, scarred and spiked, colored in warm gold and pearl white. Guild sketches always show a crowned elemental giant of pure mana. It has narrow glowing eyes. The air distorts slightly around its outline. It circles its prey, surrounded by soft radiance and floating motes of light. Red veins of Vesper light crawl under its skin, its eyes glow crimson, and it grows bolder under the red moon.
 

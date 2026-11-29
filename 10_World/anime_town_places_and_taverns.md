@@ -301,11 +301,11 @@ Players do not need to fill a social meter or visit every venue. No limited-time
 
 ## 12. Online research lessons
 
-Official Ghost of Tsushima material describes making natural movement and wind into guidance, using the environment to point toward destinations while leaving route-solving to the player. It also emphasizes a strong visual identity through deliberate landscape composition. For Ascend, this supports town sightlines, bell sounds, smoke, banners, river flow and companion attention as diegetic orientation. Always pair subtle environmental cues with direct guidance options. [PlayStation Blog: questions answered](https://blog.playstation.com/2020/05/29/ghost-of-tsushima-your-questions-answered/), [Crafting the world of Tsushima](https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/)
+Official Ghost of Tsushima material describes making natural movement and wind into guidance, using the environment to point toward destinations while leaving route-solving to the player. It also emphasizes a strong visual identity through deliberate landscape composition. For AETHWYRD, this supports town sightlines, bell sounds, smoke, banners, river flow and companion attention as diegetic orientation. Always pair subtle environmental cues with direct guidance options. [PlayStation Blog: questions answered](https://blog.playstation.com/2020/05/29/ghost-of-tsushima-your-questions-answered/), [Crafting the world of Tsushima](https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/)
 
-Horizon Forbidden West's official settlement discussion describes hubs as useful for weapons, outfits, potions, food and upgrades, with vendor roles grounded in their local culture. Ascend's equivalent should make Market Row and the Sleeping Griffon useful because of who works there and what that community needs, not because every town uses the same vendor menu. [PlayStation Blog: an authentic world](https://blog.playstation.com/?p=356989)
+Horizon Forbidden West's official settlement discussion describes hubs as useful for weapons, outfits, potions, food and upgrades, with vendor roles grounded in their local culture. AETHWYRD's equivalent should make Market Row and the Sleeping Griffon useful because of who works there and what that community needs, not because every town uses the same vendor menu. [PlayStation Blog: an authentic world](https://blog.playstation.com/?p=356989)
 
-Fable's development account explains how individually coherent schedules imply homes, jobs and reachable work locations. For Ascend, this argues for a smaller authored anchor cast and reusable ambient roles. A tavern scene only feels alive if characters can plausibly arrive, stay and leave; full simulation of every patron is not required. [Xbox Wire: How We Built the Living Population](https://news.xbox.com/en-us/2026/06/10/fable-living-population-details-explained-xbox-games-showcase-2026/)
+Fable's development account explains how individually coherent schedules imply homes, jobs and reachable work locations. For AETHWYRD, this argues for a smaller authored anchor cast and reusable ambient roles. A tavern scene only feels alive if characters can plausibly arrive, stay and leave; full simulation of every patron is not required. [Xbox Wire: How We Built the Living Population](https://news.xbox.com/en-us/2026/06/10/fable-living-population-details-explained-xbox-games-showcase-2026/)
 
 ## 13. Art, sound and staging checklist
 
@@ -386,5 +386,5 @@ The default recommendation is to prototype the memorial and market canopy first 
 - [[guild_hall_talk_and_lexicon]] — everyday guild discussion and adventurer vocabulary.
 - [[cultural_presence_and_named_population]] — cultural cues, NPC layers and schedules.
 - [[world_response_and_information_flow]] — consequence signals and receipts.
-- [[life_in_aetheria]] — institutions, daily rhythm and culture.
+- [[life_in_aethwyrd]] — institutions, daily rhythm and culture.
 - [[Canon]] — settled rules and proposed locks.

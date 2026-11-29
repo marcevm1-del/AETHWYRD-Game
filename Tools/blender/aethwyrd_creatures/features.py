@@ -12,7 +12,7 @@ import math
 import numpy as np
 from mathutils import Matrix, Vector
 
-from ascend_buildings.geo import Geo, trs
+from aethwyrd_buildings.geo import Geo, trs
 
 from .body import V
 from .plans import is_mushroom, is_spore_lord

@@ -25,8 +25,8 @@ const atkById = Object.fromEntries(attacks.map((a) => [a.id, a]));
 // profile.py decides whether a species gets a bespoke silhouette or falls
 // through to its body plan's default. We read the generator source rather than
 // trusting the data.
-const profileSrc = fs.readFileSync(P('Tools/blender/ascend_creatures/profile.py'), 'utf8');
-const plansSrc = fs.readFileSync(P('Tools/blender/ascend_creatures/plans.py'), 'utf8');
+const profileSrc = fs.readFileSync(P('Tools/blender/aethwyrd_creatures/profile.py'), 'utf8');
+const plansSrc = fs.readFileSync(P('Tools/blender/aethwyrd_creatures/plans.py'), 'utf8');
 const genSrc = profileSrc + '\n' + plansSrc;
 
 // ---------------------------------------------------------------- executed axes

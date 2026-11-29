@@ -1,6 +1,6 @@
 {
  "format": "ascend-terrain-heightmap/1",
- "generator": "ascend_terrain/1",
+ "generator": "aethwyrd_terrain/1",
  "name": "ironhold_mountain_x61.5_y33_s10_r20",
  "seed": 1,
  "tile": {

@@ -1,5 +1,5 @@
 """
-Pose layer for the Ascend human rig (contract `human_v1`: Unity HumanBodyBones names, T-pose rest, facing -Y,
+Pose layer for the Aethwyrd human rig (contract `human_v1`: Unity HumanBodyBones names, T-pose rest, facing -Y,
 Left = +X, up = +Z; see 13_Production/character_system.md).
 
 A pose is {bone: delta quaternion} where each delta is the rotation of that bone relative to its parent, written in

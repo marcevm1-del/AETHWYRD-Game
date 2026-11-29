@@ -240,7 +240,7 @@ namespace Ascend.Game.Tests
             Assert.IsNotEmpty(renderers, "the body imported with no skinned meshes");
 
             // The generator's heightM is measured on the _body mesh alone and validated to 1.5 cm
-            // (ascend_characters/validate.py). Measuring every renderer instead reads 1.852 m against an authored
+            // (aethwyrd_characters/validate.py). Measuring every renderer instead reads 1.852 m against an authored
             // 1.780 m, because the hair stands 7 cm above the skull - a wrong measurement, not a wrong asset.
             var skin = renderers.FirstOrDefault(r => r.name.EndsWith("_body"));
             Assert.IsNotNull(skin, "no _body mesh among " + string.Join(", ", renderers.Select(r => r.name))

@@ -26,8 +26,8 @@ sys.path.insert(0, HERE)
 
 import bpy  # noqa: E402
 
-import ascend_creatures  # noqa: E402
-from ascend_creatures import generate as G  # noqa: E402
+import aethwyrd_creatures  # noqa: E402
+from aethwyrd_creatures import generate as G  # noqa: E402
 
 
 def arg(name, default=None):
@@ -45,7 +45,7 @@ def clear():
 
 def main():
     try:
-        ascend_creatures.register()
+        aethwyrd_creatures.register()
     except Exception:
         pass
 
@@ -78,7 +78,7 @@ def main():
             if dry:
                 print("[export] %4d/%d %-34s would export (%d faces)" % (i, len(species), sid, len(obj.data.polygons)))
                 continue
-            finish(obj.name, sid, provider="ascend_creatures", notes="batch re-export")
+            finish(obj.name, sid, provider="aethwyrd_creatures", notes="batch re-export")
         except Exception as exc:  # keep going: one bad species must not cost the whole run
             failed.append((sid, str(exc).splitlines()[0][:120]))
             print("[export] FAILED %s: %s" % (sid, failed[-1][1]), flush=True)

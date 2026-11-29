@@ -104,7 +104,7 @@ Aethwyrd ranks people on three ladders at once, and the tension comes from where
 2. **Status:** **Appraisal Day at 12** sets a child's expectations for life. A serf's child who shows a Unique Skill gets scouted by the Academy or the Church (or quietly by the Inquisition), and a noble heir with a weak Status is a family's private shame.
 3. **Guild rank:** under the Wanderer's Charter, anyone can climb, and an S-Rank outranks most nobles socially. Rank is the fastest ladder in the world, and the deadliest: the Hall of Cards is full.
 
-**Veilborn break all three ladders.** They have no birth here, their growth has no ceiling and their rank climbs fast. This explains the mixed welcome described in `life_in_aetheria.md`: heroes in legend, threats to the order in person. ⚠️ It is also exactly why they are summoned.
+**Veilborn break all three ladders.** They have no birth here, their growth has no ceiling and their rank climbs fast. This explains the mixed welcome described in `life_in_aethwyrd.md`: heroes in legend, threats to the order in person. ⚠️ It is also exactly why they are summoned.
 
 **Hooks ⚙:** a baron's daughter hides her low appraisal behind hired adventurers · a beastkin family saves for a child's Guild fee as its only way up · nobles buy "card-padding" (bought ranks) from corrupt examiners, a story for Garrick's line.
 

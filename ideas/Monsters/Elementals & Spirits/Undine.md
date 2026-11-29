@@ -11,7 +11,7 @@ tags: [monster, elementals-spirits]
 ![[mon_undine_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_undine_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.851 × 0.437 × 1.6 m · local file `Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_undine.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.851 × 0.437 × 1.6 m · local file `Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_undine.fbx`
 
 > The Undine is a person-sized creature with an upright humanoid build, about 1.6 m tall. Its body is smooth and clean, colored in deep blues with a glassy shine. Guild sketches always show a woman-shaped figure of flowing water. It has big round glossy eyes. A distinctive marking runs along its back. It bounces happily, surrounded by fine mist and droplets that orbit it.
 

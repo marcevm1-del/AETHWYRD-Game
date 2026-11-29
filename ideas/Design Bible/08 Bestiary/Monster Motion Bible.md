@@ -1,6 +1,6 @@
 # 08b — Monster Motion Bible: Rigs, Physics & Movement
 
-How every monster in Ascend is **built, rigged, moved and simulated**, written so Blender and Unity can follow it step by step. The design is deep (25 rigs, scaling laws, Menace/element/behavior motion languages, fair attack timing), but the pipeline is simple:
+How every monster in AETHWYRD is **built, rigged, moved and simulated**, written so Blender and Unity can follow it step by step. The design is deep (25 rigs, scaling laws, Menace/element/behavior motion languages, fair attack timing), but the pipeline is simple:
 
 > **Build 25 rigs once → animate each rig once → every species is a mesh + a scale + generated numbers.**
 

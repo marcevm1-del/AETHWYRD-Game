@@ -1,6 +1,6 @@
 """Build the whole world terrain faster by splitting it into sectors and running one Blender worker per sector.
 
-Every tile is a pure function of world position and seed (see ascend_terrain/tile.py), so a tile built by a
+Every tile is a pure function of world position and seed (see aethwyrd_terrain/tile.py), so a tile built by a
 sector worker is byte-identical to the same tile built alone: splitting only changes the wall-clock time.
 After the build this script proves it:
   1. seams: every shared edge between neighbouring tiles (inside a sector and across sector borders) differs by 0;
@@ -23,7 +23,7 @@ import sys
 import time
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-BLENDER = os.environ.get("ASCEND_BLENDER", "E:/SteamLibrary/steamapps/common/Blender/blender.exe")
+BLENDER = os.environ.get("AETHWYRD_BLENDER") or os.environ.get("ASCEND_BLENDER", "E:/SteamLibrary/steamapps/common/Blender/blender.exe")
 BUILD = os.path.join(REPO, "Tools", "blender", "build_world_terrain.py")
 
 argv = sys.argv[1:]

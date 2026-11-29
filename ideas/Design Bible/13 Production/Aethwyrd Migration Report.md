@@ -29,8 +29,8 @@ Canon.md Title row: old `Open ("Project Ascend" placeholder). **Ask the user on/
 | Unity `productName: Game` and `companyName: DefaultCompany` | The save folder `%USERPROFILE%/AppData/LocalLow/DefaultCompany/Game/` is derived from them. Changing them would orphan every existing save and the window title. A branded window title needs a save-path compatibility migration first (follow-up, not done). |
 | `ProjectAscend.exe` (BuildPlayer.cs, project.yaml `run`, update_and_verify.ps1) | Build output name used by scripts and CLAUDE.md commands. |
 | Story flag id `arrived_in_aetheria` (`story_flags.json`, `quests.json`, vault note `arrived_in_aetheria.md`) | Save-visible key. Only its description text was renamed. No save key changed, so no compatibility map was needed. |
-| File names `02_Lore/life_in_aetheria.md`, `Tools/atlas/aetheria_atlas.html` and links to them | Renaming would break many links and the atlas path stored in `physical_map.json`. Their content is renamed. |
-| `13_Production/Project_Ascend_Next_Steps.docx/.pdf` | Binary files, referenced by CI comment. |
+| File names `02_Lore/life_in_aethwyrd.md`, `Tools/atlas/aethwyrd_atlas.html` and links to them | Renaming would break many links and the atlas path stored in `physical_map.json`. Their content is renamed. |
+| `13_Production/AETHWYRD_Next_Steps.docx/.pdf` | Binary files, referenced by CI comment. |
 | Rig/material profile ids `AETHERIA_HUMANOID_V3`, `AETHERIA_CREATURE_V3` and the folder sketch `aetheria_studio/` in `upgrade v3` | Identifier proposals in a brief; if built they should be created as `AETHWYRD_*`. |
 | `Aetherion`, `Aetherium` (monster/material names in `Expanse 1`, `expansion lore 2`) | Different names, not the world. |
 | Historical logs: `CHANGELOG.md` older entries, `13_Production/progress_log.md`, `13_Production/handover/*`, dated root notes `2026-*.md`, `reports/**/build.log` | A log must keep what was true when written. |

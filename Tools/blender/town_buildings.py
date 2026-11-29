@@ -1905,7 +1905,7 @@ def export_fbx(obj):
                              apply_scale_options="FBX_SCALE_UNITS", bake_space_transform=True, mesh_smooth_type="FACE",
                              path_mode="AUTO")
     tris = sum(len(p.vertices) - 2 for p in obj.data.polygons)
-    print(f"[Ascend] Exported {path} ({tris} tris, {len(obj.data.materials)} materials)")
+    print(f"[Aethwyrd] Exported {path} ({tris} tris, {len(obj.data.materials)} materials)")
 
 
 def build_all(only=None, export=True, collection_name="Town_Buildings", spacing=4.0, row_width=110.0):
@@ -1976,7 +1976,7 @@ def preview(objs):
     scene.render.filepath = PREVIEW_PATH
     os.makedirs(os.path.dirname(PREVIEW_PATH), exist_ok=True)
     bpy.ops.render.render(write_still=True)
-    print(f"[Ascend] Preview saved: {PREVIEW_PATH}")
+    print(f"[Aethwyrd] Preview saved: {PREVIEW_PATH}")
 
 
 def main():
@@ -1989,7 +1989,7 @@ def main():
     os.makedirs(os.path.dirname(BLEND_PATH), exist_ok=True)
     preview(objs)
     bpy.ops.wm.save_as_mainfile(filepath=BLEND_PATH)
-    print(f"[Ascend] Saved {BLEND_PATH}")
+    print(f"[Aethwyrd] Saved {BLEND_PATH}")
 
 
 if __name__ == "__main__" and bpy.app.background:

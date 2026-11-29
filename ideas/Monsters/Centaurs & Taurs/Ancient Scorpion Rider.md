@@ -11,7 +11,7 @@ tags: [monster, centaurs-taurs]
 ![[mon_ancient_scorpion_rider_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_ancient_scorpion_rider_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 19,998 tris · 2.044 × 5.253 × 4.5 m · local file `Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_ancient_scorpion_rider.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 19,998 tris · 2.044 × 5.253 × 4.5 m · local file `Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_ancient_scorpion_rider.fbx`
 
 > The Ancient Scorpion Rider is a large creature with a centauroid body with a humanoid torso on a four-legged base, about 4.5 m tall. Its coat is rough, scarred and spiked, colored in chestnut, with sickly green markings. Survivors describe a humanoid torso on a giant scorpion body. It has burning slit pupils. An elegant crest and glowing veins of mana mark it as a champion of its kind. It strides with heavy steps, surrounded by a low toxic haze that clings to the ground. Moss, crystals and centuries-old scars cover its body; it has outlived every hunter sent after it.
 

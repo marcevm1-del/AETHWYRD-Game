@@ -11,7 +11,7 @@ tags: [monster, beasts]
 ![[mon_ancient_thunderhorn_elk_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_ancient_thunderhorn_elk_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 19,994 tris · 1.305 × 4.2 × 3.986 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_thunderhorn_elk.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 19,994 tris · 1.305 × 4.2 × 3.986 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_thunderhorn_elk.fbx`
 
 > The Ancient Thunderhorn Elk is a large creature with a heavy, muscular quadruped frame, about 4.2 m long. Its coat is weathered and natural, colored in dark brown, with electric-yellow markings. Look for branching antlers that crackle in storms. It has alert animal eyes. Faint runes glow along its body when it fights. It prowls, surrounded by crackling arcs that jump across its body. Moss, crystals and centuries-old scars cover its body; it has outlived every hunter sent after it.
 

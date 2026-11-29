@@ -18,14 +18,14 @@ import re
 import bpy
 from mathutils import Vector
 
-ASCEND_ROOT = r"E:/Ideas/Project-Ascend"
+AETHWYRD_ROOT = r"E:/Ideas/Project-Ascend"
 _SPECIES = None
 
 
 def _species(sid):
     global _SPECIES
     if _SPECIES is None:
-        with open(os.path.join(ASCEND_ROOT, "Data", "Monsters", "species.json"), encoding="utf-8") as f:
+        with open(os.path.join(AETHWYRD_ROOT, "Data", "Monsters", "species.json"), encoding="utf-8") as f:
             _SPECIES = {s["id"]: s for s in json.load(f)}
     return _SPECIES[sid]
 
@@ -53,7 +53,7 @@ def turn(obj_name, degrees):
     bpy.context.view_layer.update()
 
 
-REGISTRY = os.path.join(ASCEND_ROOT, "Art", "Generation", "monster_models.json")
+REGISTRY = os.path.join(AETHWYRD_ROOT, "Art", "Generation", "monster_models.json")
 
 
 def record(species_id, entry):
@@ -114,7 +114,7 @@ def finish(obj_name, species_id, provider="", notes=""):
     tris_after = sum(len(p.vertices) - 2 for p in model.data.polygons)
 
     family = s.get("family", "Other").replace("/", "-")
-    fbx_dir = os.path.join(ASCEND_ROOT, "Game", "Assets", "_Game", "Art", "Models", "Monsters", family)
+    fbx_dir = os.path.join(AETHWYRD_ROOT, "Game", "Assets", "_Game", "Art", "Models", "Monsters", family)
     os.makedirs(fbx_dir, exist_ok=True)
     fbx = os.path.join(fbx_dir, f"{species_id}.fbx")
     bpy.ops.object.select_all(action="DESELECT")
@@ -128,7 +128,7 @@ def finish(obj_name, species_id, provider="", notes=""):
         "status": "generated", "provider": provider, "date": datetime.date.today().isoformat(),
         "trisSource": tris, "tris": tris_after, "budget": budget,
         "sizeM": [round(hi.x - lo.x, 3), round(hi.y - lo.y, 3), round(hi.z - lo.z, 3)],
-        "fbx": os.path.relpath(fbx, ASCEND_ROOT).replace("\\", "/"), "fbxBytes": os.path.getsize(fbx), "notes": notes,
+        "fbx": os.path.relpath(fbx, AETHWYRD_ROOT).replace("\\", "/"), "fbxBytes": os.path.getsize(fbx), "notes": notes,
     })
-    print(f"[Ascend] {species_id}: {tris}→{tris_after} tris · {hi.x - lo.x:.2f}×{hi.y - lo.y:.2f}×{hi.z - lo.z:.2f} m · {os.path.relpath(fbx, ASCEND_ROOT)}")
+    print(f"[Aethwyrd] {species_id}: {tris}→{tris_after} tris · {hi.x - lo.x:.2f}×{hi.y - lo.y:.2f}×{hi.z - lo.z:.2f} m · {os.path.relpath(fbx, AETHWYRD_ROOT)}")
     return model

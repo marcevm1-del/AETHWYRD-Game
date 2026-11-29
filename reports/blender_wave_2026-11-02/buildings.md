@@ -2,7 +2,7 @@
 
 Owner: environment-artist. Source: [[design_review_2026-10-31]] B1, B3, B4, N1, N2, N6, plus the coordinator's glow-saturation note. [[art_direction]] §3.1 and §4.2 apply. Blender only, not committed.
 
-## Fixes and where they live (`Tools/blender/ascend_buildings/`)
+## Fixes and where they live (`Tools/blender/aethwyrd_buildings/`)
 
 | Fix | File · function / key |
 |---|---|

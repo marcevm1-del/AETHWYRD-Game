@@ -2,7 +2,7 @@
  "schema": "face_expressions/1",
  "rigContract": "human_v1",
  "source": "Tools/blender/build_face_rig.py",
- "notes": "Facial shape keys on the three face decal objects (eyes, brows, mouth) of every human, built by Tools/blender/ascend_animation/face_rig.py on top of the six keys the character generator ships (legacyKeys, kept unchanged). Weights are 0..1 (Unity blend shape weight = 100 x). No visemes and no lip-sync. L means the character's left (+X). There is no facial animation system: the game blends the expression weights (transition) and runs the blink data.",
+ "notes": "Facial shape keys on the three face decal objects (eyes, brows, mouth) of every human, built by Tools/blender/aethwyrd_animation/face_rig.py on top of the six keys the character generator ships (legacyKeys, kept unchanged). Weights are 0..1 (Unity blend shape weight = 100 x). No visemes and no lip-sync. L means the character's left (+X). There is no facial animation system: the game blends the expression weights (transition) and runs the blink data.",
  "parts": {
   "eyes": {
    "object": "eyes",

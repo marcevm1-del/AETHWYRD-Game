@@ -11,7 +11,7 @@ tags: [monster, insects-arachnids]
 ![[mon_elder_queen_ant_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_elder_queen_ant_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 19,992 tris · 4.992 × 5.6 × 2.842 m · local file `Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_elder_queen_ant.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 19,992 tris · 4.992 × 5.6 × 2.842 m · local file `Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_elder_queen_ant.fbx`
 
 > The Elder Queen Ant is a huge creature with a segmented six-limbed frame, about 5.6 m long. Its chitin is rough, scarred and spiked, colored in glossy brown, with ochre markings. Guild sketches always show a swollen abdomen pulsing with eggs. It has burning slit pupils. Faint runes glow along its body when it fights. It strides with heavy steps, surrounded by pebbles that tremble and float near it. It is far larger than its kin, with a battle-scarred silhouette and a commanding presence; others of its kind follow it.
 

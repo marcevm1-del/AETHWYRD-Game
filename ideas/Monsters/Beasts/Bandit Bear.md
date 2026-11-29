@@ -11,7 +11,7 @@ tags: [monster, beasts]
 ![[mon_bandit_bear_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_bandit_bear_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 11,994 tris · 0.943 × 2.199 × 1.49 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_bandit_bear.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 11,994 tris · 0.943 × 2.199 × 1.49 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_bandit_bear.fbx`
 
 > The Bandit Bear is a person-sized creature with a long-legged predatory quadruped build, about 2.2 m long. Its coat is weathered and natural, colored in ash-grey. Guild sketches always show a dark mask-like band across its eyes. It has dark, wary eyes. Small scars and rough edges mark it as a survivor. It prowls. It has no visible aura; you hear its breathing before you see it.
 

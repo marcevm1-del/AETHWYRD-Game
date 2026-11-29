@@ -27,15 +27,15 @@ sys.path.insert(0, HERE)
 
 import numpy as np
 
-from ascend_terrain import checks as C
-from ascend_terrain import tile as T
-from ascend_terrain import dress as DR
-from ascend_terrain.field import HeightField
-from ascend_terrain.world import World
+from aethwyrd_terrain import checks as C
+from aethwyrd_terrain import tile as T
+from aethwyrd_terrain import dress as DR
+from aethwyrd_terrain.field import HeightField
+from aethwyrd_terrain.world import World
 
 try:
     import bpy  # noqa: F401
-    from ascend_terrain import blend as B
+    from aethwyrd_terrain import blend as B
     HAVE_BPY = True
 except ImportError:
     HAVE_BPY = False

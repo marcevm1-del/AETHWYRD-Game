@@ -24,6 +24,6 @@ Rows a later wave is most likely to bump into. Rule for all: never edit a locked
 | 5 Loss rules (Mortal Bonds opt-in, respec, level never lost) | companions, combat, crafting | Permadeath default, level loss, forced repair | Opt-in only; no durability loss (see Default gear condition) |
 | Section 6 open rows (48, notably Companion roster, Big Upgrade, Default gear condition, Monster-core price curve, Offline-first economy) | all waves | Waves build on rows the user never approved | Treat as proposals; ask the user to ratify in one pass |
 | Section 6 delegated rows (46) | any wave | User overrules later and code already depends on it | Keep the code driven by `Data/`, so an overrule is a data change |
-| Package ids, `Ascend.*` namespaces, `ProjectAscend.exe`, save path | save, build | Renaming for branding breaks saves | Save-path migration first (see migration report) |
+| Package ids, `AETHWYRD.*` namespaces, `ProjectAscend.exe`, save path | save, build | Renaming for branding breaks saves | Save-path migration first (see migration report) |
 
 Standing checks per wave: run `npm run build` (tests must not drop, warnings must not rise), grep new player-facing text for section 3 names, and diff `Canon.md` for any locked-row edit before merge.

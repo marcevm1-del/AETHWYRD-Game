@@ -1,6 +1,6 @@
 {
  "format": "ascend-terrain-heightmap/1",
- "generator": "ascend_terrain/1",
+ "generator": "aethwyrd_terrain/1",
  "name": "brindlewick_closeup_x71.6_y59_s2_r10",
  "seed": 1,
  "tile": {

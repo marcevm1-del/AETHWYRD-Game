@@ -1,7 +1,7 @@
 """
 Builds one human from a variant (see spec.py):
 
-    from ascend_characters import generate
+    from aethwyrd_characters import generate
     ch = generate.character("human_female_base")                       # an id from Data/Characters/human_library.json
     ch = generate.character({"body": "human_male_base", "seed": 7, "heightM": 1.8, "build": "sturdy", ...})
     ch["parts"]      {"body", "eyes", "brows", "mouth", "ears", "hair", "top", "bottom", ...} mesh objects (separate, swappable)

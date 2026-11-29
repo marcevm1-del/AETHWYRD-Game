@@ -5,7 +5,7 @@ rig and exports them for Unity.
     blender -b --factory-startup --python-exit-code 1 -P Tools/blender/build_locomotion_clips.py
     ... -- --body human_male_base --clips Walk,Run --out <dir> --no-export --manifest <json> --previews <dir>
 
-Needs the human generator (Tools/blender/ascend_characters, branch claude/humans-base) and fails loudly without it.
+Needs the human generator (Tools/blender/aethwyrd_characters, branch claude/humans-base) and fails loudly without it.
 Output (gitignored): Art/Blender/AnimationLibrary/HumanLocomotion/<Clip>.fbx, armature only, Humanoid bone names,
 Unity axis fix (build_rig.export_fbx). The manifest Data/Characters/locomotion_clips.json is committed.
 """
@@ -18,21 +18,22 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ROOT = os.path.dirname(os.path.dirname(HERE))
 
-if os.environ.get("ASCEND_CHARACTERS_DIR"):      # a folder that holds the ascend_characters package (before it is merged here)
-    sys.path.insert(0, os.environ["ASCEND_CHARACTERS_DIR"])
+_chars_dir = os.environ.get("AETHWYRD_CHARACTERS_DIR") or os.environ.get("ASCEND_CHARACTERS_DIR")  # old name still read
+if _chars_dir:      # a folder that holds the aethwyrd_characters package (before it is merged here)
+    sys.path.insert(0, _chars_dir)
 
 import bpy  # noqa: E402
 
 try:
-    from ascend_characters import generate  # noqa: E402
+    from aethwyrd_characters import generate  # noqa: E402
 except ImportError as e:      # pragma: no cover
-    sys.stderr.write("ascend_characters not found (%s). The human base rig lives on branch claude/humans-base; merge it first.\n" % e)
+    sys.stderr.write("aethwyrd_characters not found (%s). The human base rig lives on branch claude/humans-base; merge it first.\n" % e)
     raise SystemExit(2)
 
-from ascend_animation import analysis as AN  # noqa: E402
-from ascend_animation import clips as CL  # noqa: E402
-from ascend_animation import pose_params as PP  # noqa: E402
-from ascend_animation import posing as PO  # noqa: E402
+from aethwyrd_animation import analysis as AN  # noqa: E402
+from aethwyrd_animation import clips as CL  # noqa: E402
+from aethwyrd_animation import pose_params as PP  # noqa: E402
+from aethwyrd_animation import posing as PO  # noqa: E402
 
 STATE = {"Idle": "Locomotion tree @ 0", "Walk": "Locomotion tree @ 2.2", "Run": "Locomotion tree @ 6.5", "Sprint": "Locomotion tree @ 9.5",
          "JumpStart": "JumpStart", "Fall": "Fall", "Land": "Land", "LandHard": "(optional second Land state)", "Dodge": "Dodge"}
@@ -115,7 +116,7 @@ def main():
             row["file"] = os.path.relpath(export(arm, c.name, a.out, act), ROOT).replace("\\", "/")
         rows.append(row)
         if a.previews:
-            from ascend_animation import preview
+            from aethwyrd_animation import preview
             os.makedirs(a.previews, exist_ok=True)
             preview.sheet(rig, legs, c, os.path.join(a.previews, c.name + "_side.png"), count=8, H=ch["spec"]["heightM"])
         print("clip %-9s %3d f @ %d fps  loop=%s  %s" % (c.name, m["frames"], c.fps, c.loop, json.dumps({k: v for k, v in m.items() if k not in ("frames", "fps", "seconds")})))

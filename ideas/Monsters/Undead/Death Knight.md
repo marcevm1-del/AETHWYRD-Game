@@ -11,7 +11,7 @@ tags: [monster, undead]
 ![[mon_death_knight_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_death_knight_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.885 × 1.147 × 2.4 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_death_knight.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.885 × 1.147 × 2.4 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_death_knight.fbx`
 
 > The Death Knight is a person-sized creature with a broad-shouldered humanoid build, about 2.4 m tall. Its flesh and bone are rough, scarred and spiked, colored in grave-mould grey-green, with violet markings. Guild sketches always show black plate, a cloak of ash and a sword of cold fire. It has narrow glowing eyes. Faint runes glow along its body when it fights. It charges without hesitation, surrounded by shadows that lean toward it.
 

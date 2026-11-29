@@ -18,7 +18,7 @@ The pattern should be available across the open world without requiring every ac
 
 ## 2. The design gap this closes
 
-Ascend already contains quests, siege, ecology, journals, companion memory, local markets, named NPCs, prosperity, rank, guild boards and endings. The risk is that each subsystem has an internal state but no shared rule for communicating that state. The player then experiences effects as random: prices shift without explanation, a monster migrates without a clue, an NPC reacts to news they could not know, or a quest award has no visible use.
+AETHWYRD already contains quests, siege, ecology, journals, companion memory, local markets, named NPCs, prosperity, rank, guild boards and endings. The risk is that each subsystem has an internal state but no shared rule for communicating that state. The player then experiences effects as random: prices shift without explanation, a monster migrates without a clue, an NPC reacts to news they could not know, or a quest award has no visible use.
 
 The shared information-flow rule is:
 
@@ -152,7 +152,7 @@ This supports both the user's anime interface preference and fair mystery. Make 
 
 ## 9. Environmental guidance and player agency
 
-Ghost of Tsushima's developers describe turning an established visual direction—wind and movement—into a navigation aid that could guide players toward tracked objectives and optional discoveries. Their stated goal included keeping players in the world. Ascend inference: the Status System's “Thread” or a region's natural signals could guide toward a known lead without laying a permanent glowing road. Keep conventional map markers and accessibility options available. [PlayStation Blog: Ghost of Tsushima questions answered](https://blog.playstation.com/2020/05/29/ghost-of-tsushima-your-questions-answered/)
+Ghost of Tsushima's developers describe turning an established visual direction—wind and movement—into a navigation aid that could guide players toward tracked objectives and optional discoveries. Their stated goal included keeping players in the world. AETHWYRD inference: the Status System's “Thread” or a region's natural signals could guide toward a known lead without laying a permanent glowing road. Keep conventional map markers and accessibility options available. [PlayStation Blog: Ghost of Tsushima questions answered](https://blog.playstation.com/2020/05/29/ghost-of-tsushima-your-questions-answered/)
 
 The three guidance strengths:
 
@@ -277,7 +277,7 @@ Sucker Punch describes shaping wind into a diegetic navigation cue, including tr
 
 ### Fable: coherence costs of a living population
 
-Playground Games describes moving from incoherent procedural NPCs to hand-authored population records, and details how schedules imply homes, beds, jobs and reliable settlement layouts. Transfer: build character coherence and state ownership before promising deep simulation. For Ascend's team size, keep the aggregate + named card + anchor cast + story cast layers already proposed; do not imitate Fable's simulation scope. [Xbox Wire: How We Built the Living Population](https://news.xbox.com/en-us/2026/06/10/fable-living-population-details-explained-xbox-games-showcase-2026/)
+Playground Games describes moving from incoherent procedural NPCs to hand-authored population records, and details how schedules imply homes, beds, jobs and reliable settlement layouts. Transfer: build character coherence and state ownership before promising deep simulation. For AETHWYRD's team size, keep the aggregate + named card + anchor cast + story cast layers already proposed; do not imitate Fable's simulation scope. [Xbox Wire: How We Built the Living Population](https://news.xbox.com/en-us/2026/06/10/fable-living-population-details-explained-xbox-games-showcase-2026/)
 
 ### Horizon Forbidden West: readable cause-and-effect in hunting and markets
 
@@ -285,7 +285,7 @@ Guerrilla describes culturally grounded vendor roles, specific machine parts for
 
 ### Limits of the comparison
 
-These are first-party descriptions of their own design processes, not independent proof that a mechanic will work in Ascend. The Ascend recommendations are design inferences. Test the information flow in one graybox route and one settlement before expanding it to all 40 regions.
+These are first-party descriptions of their own design processes, not independent proof that a mechanic will work in AETHWYRD. The AETHWYRD recommendations are design inferences. Test the information flow in one graybox route and one settlement before expanding it to all 40 regions.
 
 ## 19. Ring 0 prototype
 

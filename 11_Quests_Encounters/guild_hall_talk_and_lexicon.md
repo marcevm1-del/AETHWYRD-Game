@@ -41,7 +41,7 @@ Ambient talk should give the player at least one of three things: **useful infor
 
 ### Rank and career slang already in the setting
 
-Retain established terms from `life_in_aetheria.md`: **card-burner** (a rookie who died at F), **goblin-chewed** (badly beaten), **silver-sick** (someone stalled at C), and **a Kaede** (someone advancing at an astonishing pace). These are context-sensitive: friends may tease, while a stranger using them can sound cruel.
+Retain established terms from `life_in_aethwyrd.md`: **card-burner** (a rookie who died at F), **goblin-chewed** (badly beaten), **silver-sick** (someone stalled at C), and **a Kaede** (someone advancing at an astonishing pace). These are context-sensitive: friends may tease, while a stranger using them can sound cruel.
 
 ### Currency words
 
@@ -157,7 +157,7 @@ For the first implementation, do not build a general conversation engine around 
 
 ## Related docs
 
-- [[life_in_aetheria]] — guild history, traditions, slang and daily culture.
+- [[life_in_aethwyrd]] — guild history, traditions, slang and daily culture.
 - [[weekly_board]] — board cadence and contract vocabulary.
 - [[quest_outcome_grammar]] — outcomes, failure recovery and consequences.
 - [[monster_core_pricing]] — core valuation and material exchange.

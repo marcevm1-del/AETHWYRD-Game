@@ -1,7 +1,7 @@
 # Adoption Plan - 2026-11-07
 
 Tier: minimal (rigor: minimal). Detected phase: Pre-Production (configured), Production (observed).
-Found: 0 GDDs, 0 ADRs, 0 stories in studio folders (Ascend uses 00_Questions..13_Production).
+Found: 0 GDDs, 0 ADRs, 0 stories in studio folders (AETHWYRD uses 00_Questions..13_Production).
 
 ## Gap counts
 BLOCKING: 0  HIGH: 1  MEDIUM: 2  LOW: 1

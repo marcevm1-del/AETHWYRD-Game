@@ -6,7 +6,7 @@
 
 Square Enix's *Final Fantasy VII Remake* combat coverage describes music changing seamlessly between different arrangements as combat starts and ends, while action, resource gauges, stagger states and boss phase transitions coordinate in live play. ([PlayStation Blog, June 12 2019](https://blog.playstation.com/archive/2019/06/12/how-final-fantasy-vii-remakes-combat-promises-to-balance-fast-paced-action-and-turn-based-tactics/)) Square Enix also described testing a summon that acted like another full party member; the team found that approach weakened the unique feeling of a summon and reconsidered the system. ([PlayStation Blog, June 22 2020](https://blog.playstation.com/?p=332373))
 
-**Ascend inference:** special presentation is most effective when its timing communicates a unique fantasy. A boss theme can evolve through the phases of a real fight; a summon or ultimate should feel distinct from ordinary AI assistance. We can get emotional scale from music, animation and sound without turning every attack into a full cinematic.
+**AETHWYRD inference:** special presentation is most effective when its timing communicates a unique fantasy. A boss theme can evolve through the phases of a real fight; a summon or ultimate should feel distinct from ordinary AI assistance. We can get emotional scale from music, animation and sound without turning every attack into a full cinematic.
 
 ## Music states
 

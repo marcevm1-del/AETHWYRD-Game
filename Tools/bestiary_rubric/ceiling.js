@@ -97,8 +97,8 @@ const totN = bandRows.reduce((a, b) => a + b.n, 0), totM = bandRows.reduce((a, b
 console.log(`  ALL (>=8 bands)                  ${totN}  ${totM}       ${(100 * totM / totN).toFixed(0)}% distinct`);
 
 // --- silhouette tokens: the generator's real vocabulary
-const prof = fs.readFileSync(P('Tools/blender/ascend_creatures/profile.py'), 'utf8');
-const plans = fs.readFileSync(P('Tools/blender/ascend_creatures/plans.py'), 'utf8');
+const prof = fs.readFileSync(P('Tools/blender/aethwyrd_creatures/profile.py'), 'utf8');
+const plans = fs.readFileSync(P('Tools/blender/aethwyrd_creatures/plans.py'), 'utf8');
 const src = prof + '\n' + plans;
 const lits = [...src.matchAll(/["']([a-z][a-z_ ]{3,23})["']/g)].map((m) => m[1]);
 const shapeTokens = [...new Set(lits)].filter((t) => !/_base$|^(name|look|none|side|head|heads|arms|horns|large|small|medium|long|thin|tall|round|soft|pointy|spiky|limb|neck|nose|snout|socket|shell|tails|tuft|wool|bulk|vbulk|biped|quad|taur|blob|ears|eye_|glow|scar|moss|stone|crystal|spore|mixed|fur_|thick|flame|armored|trailing|elongated|broken)/.test(t));

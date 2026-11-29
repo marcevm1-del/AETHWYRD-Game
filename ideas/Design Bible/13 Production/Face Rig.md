@@ -4,14 +4,14 @@ A complete set of facial shape keys and 19 expressions for the human bases, buil
 
 ## Build and check
 ```
-set ASCEND_CHARACTERS_DIR=<folder holding ascend_characters>       (only until branch claude/humans-base is merged)
+set AETHWYRD_CHARACTERS_DIR=<folder holding aethwyrd_characters>       (only until branch claude/humans-base is merged)
 blender -b --factory-startup --python-exit-code 1 -P Tools/blender/build_face_rig.py [-- --bodies human_male_base --sheets <dir> --no-export --no-manifest]
 blender -b --factory-startup --python-exit-code 1 -P Tools/blender/check_face.py [-- --self-test]
 ```
 Output: `Art/Blender/AnimationLibrary/Faces/<body>/<body>.fbx` (gitignored; the character exporter's rigged FBX plus sidecar JSON, now carrying the new keys) and the committed manifest `Data/Characters/face_expressions.json` (every key per part with measured displacement, the legacy keys, the expressions, the blink data). `npm run build` validates the manifest (`Tools/validate/animation_checks.js`).
 
 ## How it is built
-`Tools/blender/ascend_animation/face_rig.py`. The generator's own `Face` builder is run again on the same head, and the result must reproduce each decal object's vertices exactly (else `apply` raises: a changed generator cannot silently shift the keys). Each key moves vertices of the decal's 2D layout (the iris, the upper lash line, one end of a brow, the mouth's lower edge) and projects them back onto the head surface with the generator's projection, so a moved vertex stays on the skin on every head shape. `apply` adds the keys next to the generator's six and leaves those untouched. Expressions: `ascend_animation/face_expressions.py`.
+`Tools/blender/aethwyrd_animation/face_rig.py`. The generator's own `Face` builder is run again on the same head, and the result must reproduce each decal object's vertices exactly (else `apply` raises: a changed generator cannot silently shift the keys). Each key moves vertices of the decal's 2D layout (the iris, the upper lash line, one end of a brow, the mouth's lower edge) and projects them back onto the head surface with the generator's projection, so a moved vertex stays on the skin on every head shape. `apply` adds the keys next to the generator's six and leaves those untouched. Expressions: `aethwyrd_animation/face_expressions.py`.
 
 ## The keys (33, plus the generator's 6)
 | Part | Keys |

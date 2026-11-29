@@ -11,7 +11,7 @@ tags: [monster, insects-arachnids]
 ![[mon_firefly_swarm_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_firefly_swarm_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 6,000 tris · 0.057 × 0.05 × 0.049 m · local file `Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_firefly_swarm.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 6,000 tris · 0.057 × 0.05 × 0.049 m · local file `Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_firefly_swarm.fbx`
 
 > The Firefly Swarm is a tiny creature with a cloud of tiny creatures, each one is about 0.05 m long, but the swarm covers several meters. Its chitin is smooth and clean, colored in amber, with gold markings. Guild sketches always show hundreds of soft lantern lights moving together. It has wide curious eyes with star-shaped highlights. Small scars and rough edges mark it as a survivor. It bounces happily, surrounded by soft radiance and floating motes of light.
 

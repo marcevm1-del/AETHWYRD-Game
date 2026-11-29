@@ -27,8 +27,8 @@ sys.path.insert(0, HERE)
 
 import bpy  # noqa: E402
 
-import ascend_buildings  # noqa: E402
-from ascend_buildings import archetypes, library, styles  # noqa: E402
+import aethwyrd_buildings  # noqa: E402
+from aethwyrd_buildings import archetypes, library, styles  # noqa: E402
 
 
 def arg(name, default=None):
@@ -40,7 +40,7 @@ def arg(name, default=None):
 
 
 def main():
-    ascend_buildings.register()
+    aethwyrd_buildings.register()
     no_blend = bool(arg("--no-blend"))
     out_dir = tempfile.mkdtemp(prefix="ab_lib_") if no_blend else os.path.abspath(
         arg("--out-dir") or os.path.join(ROOT, "Art", "Blender", "BuildingLibrary"))

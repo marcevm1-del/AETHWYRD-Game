@@ -12,11 +12,11 @@ The population goal is not to create 2,500 quest givers. It is to create a world
 
 Playground Games' June 2026 account of *Fable* describes a 1,000+ NPC population with names, personality traits, roles, homes, jobs, schedules and persistent reactions. The developer says their procedural NPC-generation attempt produced incoherent results, so the team hand-designed the population. The same article details the downstream requirements this created: housing, beds, workplaces, schedule debugging, reputation interactions, memory and settlement recovery. ([Xbox Wire, June 10 2026](https://news.xbox.com/en-us/2026/06/10/fable-living-population-details-explained-xbox-games-showcase-2026/))
 
-This is valuable evidence about the cost of coherence, not a target for Ascend to copy. The source describes a dedicated studio and a level of simulation much larger than the current development team can assume. It also demonstrates why a supposedly simple feature such as schedules can create a chain of housing, navigation, work, debug and state-recovery requirements.
+This is valuable evidence about the cost of coherence, not a target for AETHWYRD to copy. The source describes a dedicated studio and a level of simulation much larger than the current development team can assume. It also demonstrates why a supposedly simple feature such as schedules can create a chain of housing, navigation, work, debug and state-recovery requirements.
 
 Guerrilla's *Horizon Forbidden West* environment team describes using cultural gestures and safe-space interactions as subconscious location cues: groups from different societies greet and socialize with distinct body language. Their machine designers describe giving each machine a role, behavior and identifiable audio/visual state so the player can infer its purpose. ([PlayStation Blog, authentic world](https://blog.playstation.com/?p=356989); [machine design and ecology](https://blog.playstation.com/?p=356418); [enemy cues](https://blog.playstation.com/2021/12/06/horizon-forbidden-west-outsmart-your-enemies/))
 
-**Ascend inference:** represent cultural difference through shared local habits and visual grammar, then give named individuals their own motives, contradictions and choices. Use culture as context, never as deterministic personality. Pair readable silhouettes and gestures with distinct sounds or props so regional identity works without exposition.
+**AETHWYRD inference:** represent cultural difference through shared local habits and visual grammar, then give named individuals their own motives, contradictions and choices. Use culture as context, never as deterministic personality. Pair readable silhouettes and gestures with distinct sounds or props so regional identity works without exposition.
 
 ## Four layers of personhood
 
@@ -49,7 +49,7 @@ The core companion and villain cast receives bespoke scenes, combat AI, long-ter
 
 ## Coherence without flat procedural people
 
-Fable's production account warns against treating random trait assembly as a substitute for coherent authoring. Ascend can still use tools to accelerate production if the template has strong constraints:
+Fable's production account warns against treating random trait assembly as a substitute for coherent authoring. AETHWYRD can still use tools to accelerate production if the template has strong constraints:
 
 1. Human author chooses the cultural context, settlement role, life pressure and story function.
 2. A generator proposes compatible names, household ties, traits, schedules, visual variants and short backstory components.
@@ -142,7 +142,7 @@ Measure: can a player recognize the named residents, infer who does what, unders
 
 ## Related files
 
-- [[Design Bible/02 Lore/Life In Aetheria|Life In Aetheria]]
+- [[Design Bible/02 Lore/Life In Aethwyrd|Life In Aethwyrd]]
 - [[Design Bible/10 World/Reactive World And Field Journal|Reactive World And Field Journal]]
 - [[Design Bible/10 World/Exploration And Discovery|Exploration And Discovery]]
 - [[Design Bible/12 Systems/Companion Field AI|Companion Field AI]]

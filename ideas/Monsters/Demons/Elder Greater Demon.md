@@ -11,7 +11,7 @@ tags: [monster, demons]
 ![[mon_elder_greater_demon_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_elder_greater_demon_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 3.325 × 2.858 × 5.601 m · local file `Game/Assets/_Game/Art/Models/Monsters/Demons/mon_elder_greater_demon.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 3.325 × 2.858 × 5.601 m · local file `Game/Assets/_Game/Art/Models/Monsters/Demons/mon_elder_greater_demon.fbx`
 
 > The Elder Greater Demon is a huge creature with an upright humanoid build, about 5.6 m tall. Its hide is rough, scarred and spiked, colored in brimstone red, with violet markings. Survivors describe a noble's coat and a crown of horns. It has narrow glowing eyes. An elegant crest and glowing veins of mana mark it as a champion of its kind. It strides with heavy steps, surrounded by shadows that lean toward it. It is far larger than its kin, with a battle-scarred silhouette and a commanding presence; others of its kind follow it.
 

@@ -11,7 +11,7 @@ tags: [monster, dragons]
 ![[mon_fire_drake_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_fire_drake_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 0.903 × 3 × 0.721 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_fire_drake.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 0.903 × 3 × 0.721 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_fire_drake.fbx`
 
 > The Fire Drake is a large creature with a long-legged predatory quadruped build, about 3 m long. Its scales are rough, scarred and spiked, colored in sapphire, with ember-orange markings. Its most striking feature is ember scales and a magma-glowing belly. It has burning slit pupils. A distinctive marking runs along its back. It charges without hesitation, surrounded by heat-shimmer and drifting sparks.
 

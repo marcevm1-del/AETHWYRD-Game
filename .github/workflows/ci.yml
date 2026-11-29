@@ -1,5 +1,5 @@
 # Validates the data and runs the C# rules tests on every push and pull request.
-# Unity PlayMode tests stay local (they need a Unity licence): see 13_Production/Project_Ascend_Next_Steps.pdf §10.
+# Unity PlayMode tests stay local (they need a Unity licence): see 13_Production/AETHWYRD_Next_Steps.pdf §10.
 name: CI
 on:
   push:

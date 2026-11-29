@@ -11,7 +11,7 @@ tags: [monster, elementals-spirits]
 ![[mon_storm_wisp_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_storm_wisp_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 6,000 tris · 0.23 × 0.25 × 0.3 m · local file `Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_storm_wisp.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 6,000 tris · 0.23 × 0.25 × 0.3 m · local file `Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_storm_wisp.fbx`
 
 > The Storm Wisp is a tiny creature with a floating, cloth-like shape, about 0.3 m tall. Its body is smooth and clean, colored in storm violet shot through with electric yellow. Survivors describe a floating ball of soft light. It has two bright dot eyes. It has no ornament at all: simple, readable shapes. It hops in little bursts, surrounded by crackling arcs that jump across its body. This Lightning-attuned variant carries one extra elemental feature, like element-scarred hide, in its element's colors.
 

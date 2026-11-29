@@ -11,7 +11,7 @@ tags: [monster, beasts]
 ![[mon_ancient_owlbear_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_ancient_owlbear_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 19,998 tris · 1.766 × 3.899 × 2.685 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_owlbear.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 19,998 tris · 1.766 × 3.899 × 2.685 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_owlbear.fbx`
 
 > The Ancient Owlbear is a large creature with a long-legged predatory quadruped build, about 3.9 m long. Its coat is rough, scarred and spiked, colored in warm brown. Its most striking feature is an owl's feathered face on a bear's muscled body. It has narrow glowing eyes. Battle-worn plates and trophies hang from its body. It strides with heavy steps. It has no visible aura; you hear its breathing before you see it. Moss, crystals and centuries-old scars cover its body; it has outlived every hunter sent after it.
 

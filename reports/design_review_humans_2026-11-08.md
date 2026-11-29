@@ -21,7 +21,7 @@ No figure resembles a well-known character or costume. Checked: hair shape + col
 Status: CLEARED for the current set. Re-run this check on every named hero and companion.
 
 ## Problems, priority order
-Owners: **creature-artist** does not own humans; the character generator is the work of the `humans-base` session (Blender `Tools/blender/ascend_characters`, `Data/Characters/human_library.json`). Findings below name it "character generator owner" (animator-rigger for rig, technical-artist for shader).
+Owners: **creature-artist** does not own humans; the character generator is the work of the `humans-base` session (Blender `Tools/blender/aethwyrd_characters`, `Data/Characters/human_library.json`). Findings below name it "character generator owner" (animator-rigger for rig, technical-artist for shader).
 
 ### P1 Hair reads as tangled dreadlock ribbons (young_slim, sturdy_tall, female base)
 Why: thin flat strips splay outward with gaps, hang to the waist, and cast no clear "hair mass". Anime hair is 3 to 6 big tapered clumps over a smooth scalp cap with a highlight band; this looks messy and unfinished, and the silhouette is wider than the shoulders in young_slim (hair width about 1.5 x shoulder width).

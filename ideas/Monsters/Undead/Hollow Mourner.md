@@ -11,7 +11,7 @@ tags: [monster, undead]
 ![[mon_hollow_mourner_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_hollow_mourner_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.57 × 0.584 × 1.7 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_hollow_mourner.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.57 × 0.584 × 1.7 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_hollow_mourner.fbx`
 
 > The Hollow Mourner is a person-sized creature with a lean humanoid frame, about 1.7 m tall. Its flesh and bone are patchy and subtly wrong, as if assembled from memory, colored in grave-mould grey-green, with violet markings. Guild sketches always show a weeping figure that moves only when you look away. It has pale, pupil-less eyes. It has no ornament at all: simple, readable shapes. It glides without moving its legs, surrounded by shadows that lean toward it.
 

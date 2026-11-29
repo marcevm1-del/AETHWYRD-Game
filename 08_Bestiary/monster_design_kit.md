@@ -186,7 +186,7 @@ You can always attempt any boss. Winning above your rating counts toward **Excep
 
 Guerrilla's published *Horizon Forbidden West* design accounts describe beginning machine development with ecological role, interactive parts and attacks, then giving each machine behaviors that create tactical openings. The team also describes distinct audio cues for idle, alert and attack states, and personality gestures that tell the player what kind of creature they are facing. ([Machine design](https://blog.playstation.com/?p=356418); [combat cues](https://blog.playstation.com/2021/12/06/horizon-forbidden-west-outsmart-your-enemies/)) Capcom's *Monster Hunter Wilds* coverage likewise describes herd behaviors tuned to locale ecology and monsters changing as their environment changes. ([PlayStation Blog](https://blog.playstation.com/?p=393257))
 
-**Ascend inference:** a monster's identity should be legible through what it does before the player reads its name. Model each species through the sequence **ecological role → idle behavior → alert signal → signature threat → recovery/opening → aftermath**. This creates a recognizable hunt from a shared rig without requiring a wholly bespoke animation set for every species.
+**AETHWYRD inference:** a monster's identity should be legible through what it does before the player reads its name. Model each species through the sequence **ecological role → idle behavior → alert signal → signature threat → recovery/opening → aftermath**. This creates a recognizable hunt from a shared rig without requiring a wholly bespoke animation set for every species.
 
 ### Compact species identity card
 

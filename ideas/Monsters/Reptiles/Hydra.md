@@ -11,7 +11,7 @@ tags: [monster, reptiles]
 ![[mon_hydra_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_hydra_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 3.264 × 9 × 4.849 m · local file `Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_hydra.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 3.264 × 9 × 4.849 m · local file `Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_hydra.fbx`
 
 > The Hydra is a huge creature with a coiling, legless body, about 9 m long. Its scales are rough, scarred and spiked, colored in teal-grey, with sickly green markings. Guild sketches always show five heads on long necks, each with its own temper. It has narrow glowing eyes. Faint runes glow along its body when it fights. It circles its prey, surrounded by a low toxic haze that clings to the ground.
 

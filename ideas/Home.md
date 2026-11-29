@@ -30,7 +30,7 @@ The AETHWYRD idea vault. Open this `ideas/` folder in Obsidian (*Open folder as 
 - [[Design Bible/02 Lore/Act1 Scene Scripts|02 Lore/Act1 Scene Scripts]]
 - [[Design Bible/02 Lore/Cosmology|02 Lore/Cosmology]]
 - [[Design Bible/02 Lore/History|02 Lore/History]]
-- [[Design Bible/02 Lore/Life In Aetheria|02 Lore/Life In Aetheria]]
+- [[Design Bible/02 Lore/Life In Aethwyrd|02 Lore/Life In Aethwyrd]]
 - [[Design Bible/02 Lore/Settlement Blurbs|02 Lore/Settlement Blurbs]]
 - [[Design Bible/02 Lore/Story|02 Lore/Story]]
 - [[Design Bible/02 Lore/Whisperwood Kinship Arc|02 Lore/Whisperwood Kinship Arc]]

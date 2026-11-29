@@ -7,7 +7,7 @@
 > - `reports/toon_preview_2026-10-31/`, all 7: buildings_plain, buildings_toon, creatures_plain, creatures_toon, dark_families_toon, mushrooms_toon, whisperwood_vs_aldmere_toon.
 > - `reports/mushroom_faces_2026-10-31/` before and after; `reports/creature_fixes_2026-10-31/` before and after.
 > - `10_World/maps/physical_map.png`, read with `10_World/physical_geography.md`.
-> - I also read `reports/building_fixes_2026-10-31.md`, `reports/creature_fixes_2026-10-31.md`, the commit notes for 95da1a6, 910f08f, c0a1fc8 and 3155380, and `Tools/blender/ascend_buildings/preview.py` `camera()` to find the cause of the cropping.
+> - I also read `reports/building_fixes_2026-10-31.md`, `reports/creature_fixes_2026-10-31.md`, the commit notes for 95da1a6, 910f08f, c0a1fc8 and 3155380, and `Tools/blender/aethwyrd_buildings/preview.py` `camera()` to find the cause of the cropping.
 >
 > **Caveat:** all of these were rendered headless on software OpenGL. I trust them for shape and colour. I don't treat them as final shading. `dark_families_toon.png` and `mushrooms_toon.png` were rendered from the wave-1 state (7c1cc44), before the per-key glow strengths (3155380) and the B1 and code-review fixes.
 

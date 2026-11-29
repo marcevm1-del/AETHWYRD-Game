@@ -4,7 +4,7 @@ Rider clips for the five ground-mount families of `Data/Companions/mounts.json` 
 
 ## Build and check
 ```
-set ASCEND_CHARACTERS_DIR=<folder holding ascend_characters>       (only until branch claude/humans-base is merged)
+set AETHWYRD_CHARACTERS_DIR=<folder holding aethwyrd_characters>       (only until branch claude/humans-base is merged)
 blender -b --factory-startup --python-exit-code 1 -P Tools/blender/build_rider_clips.py [-- --families horse,bear --previews <dir> --no-export]
 blender -b --factory-startup --python-exit-code 1 -P Tools/blender/check_riders.py [-- --self-test]
 ```
@@ -23,7 +23,7 @@ Output: `Art/Blender/AnimationLibrary/Riders/<family>.fbx` (gitignored; armature
 Families differ in how the rider sits (thigh spread, thigh and knee flexion, lean) and holds on (reins, wolf ruff, bear shoulder hump, one-hand saddle horn on desert beasts, harness handles on the large monster), and in how hard the mount rocks the rider (bob, pitch, lean and sway amplitudes per gait).
 
 ## Placement (what the Unity side has to do)
-The manifest's `placement` text and `anchors` say it: place the rider armature so its **Hips** bone sits on the saddle anchor (a bone of the mount rig plus an offset), then the clip moves the Hips by (`hx`, `hz`) metres from that seat. Anchors, derived per rig used by the mount species (`rig_quad_large`: `spine_02`, `rig_hexapod`: `thorax`; offsets in the mount rig's normalised units, to be multiplied by the mount's size): `RIGS_ANCHOR` in `Tools/blender/ascend_animation/rider.py`. The ground clips start or end with the hips at standing hip height minus the family's `seatHeightM`.
+The manifest's `placement` text and `anchors` say it: place the rider armature so its **Hips** bone sits on the saddle anchor (a bone of the mount rig plus an offset), then the clip moves the Hips by (`hx`, `hz`) metres from that seat. Anchors, derived per rig used by the mount species (`rig_quad_large`: `spine_02`, `rig_hexapod`: `thorax`; offsets in the mount rig's normalised units, to be multiplied by the mount's size): `RIGS_ANCHOR` in `Tools/blender/aethwyrd_animation/rider.py`. The ground clips start or end with the hips at standing hip height minus the family's `seatHeightM`.
 
 ## What is measured (both bodies, every clip)
 Straddling (knees at least 0.30 m apart in every seated clip; measured minimum 0.48 m), pelvis travel while seated at most 8 cm, loops close, every seated clip starts and ends within 12 cm of the seated Idle pose, attacks start and end on it, MountUp ends on it and Dismount/Stagger begin on it (within 3 cm), the ground ends stand at the family's standing height, attack windows and events equal `combat_tuning.json` (read by the check, not by the clip code), the baked action reproduces the pose, and a second build gives the same hashes. `check_riders.py --self-test` closes the thighs, lifts the MountUp end pose and lengthens an attack window, and fails unless each is caught (all three were). The validator also fails when a mount family has no rider clips, when a mount species uses a rig without a saddle anchor, and when `attackTiming` or `maxChainHits` changed after the build.
