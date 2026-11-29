@@ -11,7 +11,7 @@ tags: [monster, yokai-inspired-spirits]
 ![[mon_long_neck_lady_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_long_neck_lady_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 1.353 × 1.695 × 1.7 m · local file `Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_long_neck_lady.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 1.353 × 1.695 × 1.7 m · local file `Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_long_neck_lady.fbx`
 
 > The Long-Neck Lady is a person-sized creature with a tall, impossibly thin frame, about 1.7 m tall. Its form is patchy and subtly wrong, as if assembled from memory, colored in lacquer red, with violet markings. Guild sketches always show a neck that stretches across rooftops. It has eyes set slightly too far apart. A distinctive marking runs along its back. It glides without moving its legs, surrounded by shadows that lean toward it.
 

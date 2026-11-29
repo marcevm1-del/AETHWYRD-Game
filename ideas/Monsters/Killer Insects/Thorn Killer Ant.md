@@ -11,7 +11,7 @@ tags: [monster, killer-insects]
 ![[mon_thorn_killer_ant_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_thorn_killer_ant_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.894 × 1.001 × 0.495 m · local file `Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_thorn_killer_ant.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.894 × 1.001 × 0.495 m · local file `Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_thorn_killer_ant.fbx`
 
 > The Thorn Killer Ant is a small creature with a six-legged armored body, about 1 m long. Its chitin is patchy and subtly wrong, as if assembled from memory, colored in black, with leaf-green markings. Survivors describe a pale soldier ant with a jaw that never stops working. It has eyes that never blink. Small scars and rough edges mark it as a survivor. It glides without moving its legs, surrounded by drifting pollen and tiny blossoms. This Nature-attuned variant carries one extra elemental feature, like crystal spikes, in its element's colors.
 

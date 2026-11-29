@@ -11,7 +11,7 @@ tags: [monster, vesperites-moon-raiders]
 ![[mon_phantom_crimson_choir_seraph_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_phantom_crimson_choir_seraph_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 7.955 × 3.772 × 3.5 m · local file `Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_phantom_crimson_choir_seraph.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 7.955 × 3.772 × 3.5 m · local file `Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_phantom_crimson_choir_seraph.fbx`
 
 > The Phantom Crimson Choir Seraph is a large creature with a drifting, half-formed body, about 3.5 m tall. Its porcelain shell is stretched, stitched and constantly shifting, colored in twilight blue, with gold markings. Survivors describe six wings of red glass and a singing mask. It has a human-like face in the wrong place. An elegant crest and glowing veins of mana mark it as a champion of its kind. It unfolds into something larger, surrounded by soft radiance and floating motes of light. Its body is translucent blue, half in the spirit world; weapons pass through it unless they are blessed or enchanted.
 

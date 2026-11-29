@@ -11,7 +11,7 @@ tags: [monster, aberrations]
 ![[mon_grin_in_the_walls_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_grin_in_the_walls_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 1.097 × 1.262 × 0.999 m · local file `Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_grin_in_the_walls.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 1.097 × 1.262 × 0.999 m · local file `Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_grin_in_the_walls.fbx`
 
 > The Grin in the Walls is a small creature with a hollow shell posing as an everyday object, about 1 m tall. Its skin is stretched, stitched and constantly shifting, colored in raw pink, with violet markings. Only its smile is ever visible. It has too many eyes, opening one after another. A distinctive marking runs along its back. It unfolds into something larger, surrounded by shadows that lean toward it.
 

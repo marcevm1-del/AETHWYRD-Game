@@ -11,7 +11,7 @@ tags: [monster, beasts]
 ![[mon_ancient_sabretooth_king_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_ancient_sabretooth_king_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 19,994 tris · 1.118 × 4.799 × 2.512 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_sabretooth_king.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 19,994 tris · 1.118 × 4.799 × 2.512 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_sabretooth_king.fbx`
 
 > The Ancient Sabretooth King is a large creature with a long-legged predatory quadruped build, about 4.8 m long. Its coat is rough, scarred and spiked, colored in dark brown, with frost-blue markings. Survivors describe two sabre fangs as long as swords. It has burning slit pupils. Its regal silhouette is crowned by a halo-like ring of aura. It charges without hesitation, surrounded by falling snow motes and frosted ground where it steps. Moss, crystals and centuries-old scars cover its body; it has outlived every hunter sent after it.
 

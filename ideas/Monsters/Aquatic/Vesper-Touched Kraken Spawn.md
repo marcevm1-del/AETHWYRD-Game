@@ -11,7 +11,7 @@ tags: [monster, aquatic]
 ![[mon_vesper_touched_kraken_spawn_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_vesper_touched_kraken_spawn_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 24.97 × 25 × 26.532 m · local file `Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_vesper_touched_kraken_spawn.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 24.97 × 25 × 26.532 m · local file `Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_vesper_touched_kraken_spawn.fbx`
 
 > The Vesper-Touched Kraken Spawn is a colossal creature with a huge many-armed sea body, about 25 m long. Its scales and skin are stretched, stitched and constantly shifting, colored in sea-blue. Its most striking feature is a galleon-sized body with hooked tentacles. It has no eyes at all, only a wide and patient mouth. An elegant crest and glowing veins of mana mark it as a champion of its kind. It copies the walk of whatever it hunts, surrounded by fine mist and droplets that orbit it. Red veins of Vesper light crawl under its skin, its eyes glow crimson, and it grows bolder under the red moon.
 

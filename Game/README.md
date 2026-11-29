@@ -9,7 +9,7 @@ Lost? [FIND_ANYTHING.md](../FIND_ANYTHING.md) at the top of the repo maps everyt
 
 | Folder | Files | What it holds |
 |---|---|---|
-| [Assets/](Assets/) | 367 |  |
+| [Assets/](Assets/) | 385 |  |
 | [Packages/](Packages/) | 2 |  |
 | [ProjectSettings/](ProjectSettings/) | 24 |  |
 

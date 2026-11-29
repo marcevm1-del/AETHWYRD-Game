@@ -11,7 +11,7 @@ tags: [monster, sandborne]
 ![[mon_sand_skink_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_sand_skink_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 6,000 tris · 0.151 × 0.5 × 0.105 m · local file `Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_sand_skink.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 6,000 tris · 0.151 × 0.5 × 0.105 m · local file `Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_sand_skink.fbx`
 
 > The Sand Skink is a small creature with a small, quick four-legged body, about 0.5 m long. Its sand-scoured hide is weathered and natural, colored in sunbaked clay, with ochre markings. Its most striking feature is sand-colored scales and a tongue that tastes for water. It has alert animal eyes. It has no ornament at all: simple, readable shapes. It lopes in long strides, surrounded by pebbles that tremble and float near it.
 

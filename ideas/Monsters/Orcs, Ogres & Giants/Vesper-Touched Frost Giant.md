@@ -11,7 +11,7 @@ tags: [monster, orcs-ogres-giants]
 ![[mon_vesper_touched_frost_giant_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_vesper_touched_frost_giant_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 9.13 × 5.044 × 9.001 m · local file `Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_vesper_touched_frost_giant.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 9.13 × 5.044 × 9.001 m · local file `Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_vesper_touched_frost_giant.fbx`
 
 > The Vesper-Touched Frost Giant is a huge creature with a massive hunched brute frame, about 9 m tall. Its hide is patchy and subtly wrong, as if assembled from memory, colored in stone-grey, with frost-blue markings. Look for a beard of icicles and armor of glacier ice. It has eyes that never blink. Its regal silhouette is crowned by a halo-like ring of aura. It glides without moving its legs, surrounded by falling snow motes and frosted ground where it steps. Red veins of Vesper light crawl under its skin, its eyes glow crimson, and it grows bolder under the red moon.
 

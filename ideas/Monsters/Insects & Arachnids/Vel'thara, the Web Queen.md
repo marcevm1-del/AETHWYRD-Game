@@ -11,7 +11,7 @@ tags: [monster, insects-arachnids, tyrant, unique]
 ![[mon_vel_thara_the_web_queen_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_vel_thara_the_web_queen_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 19,999 tris · 3.54 × 4 × 1.651 m · local file `Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_vel_thara_the_web_queen.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 19,999 tris · 3.54 × 4 × 1.651 m · local file `Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_vel_thara_the_web_queen.fbx`
 
 > The Vel'thara, the Web Queen is a large creature with an eight-legged arachnid body, about 4 m long. Its chitin is patchy and subtly wrong, as if assembled from memory, colored in amber, with violet markings. Its most striking feature is a crown of spider-silk and eight jeweled eyes above Umbravel's markets. It has eyes that never blink. Faint runes glow along its body when it fights. It moves in jerky stop-motion bursts, surrounded by shadows that lean toward it.
 

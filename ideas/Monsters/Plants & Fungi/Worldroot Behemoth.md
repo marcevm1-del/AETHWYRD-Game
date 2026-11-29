@@ -11,7 +11,7 @@ tags: [monster, plants-fungi]
 ![[mon_worldroot_behemoth_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_worldroot_behemoth_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 54.138 × 39.809 × 80 m · local file `Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_worldroot_behemoth.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 54.138 × 39.809 × 80 m · local file `Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_worldroot_behemoth.fbx`
 
 > The Worldroot Behemoth is a colossal creature with a walking body of bark and root, about 80 m tall. Its bark and leaves are rough, scarred and spiked, colored in deep fern green and dark bark. Its most striking feature is a walking forest with a glowing heartwood core. It has burning slit pupils. Its outline is crowned by slowly turning rings of light; lesser monsters flee from it. It circles its prey, surrounded by drifting pollen and tiny blossoms.
 

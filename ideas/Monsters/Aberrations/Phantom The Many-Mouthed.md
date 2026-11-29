@@ -11,7 +11,7 @@ tags: [monster, aberrations]
 ![[mon_phantom_the_many_mouthed_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_phantom_the_many_mouthed_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 5.358 × 6.076 × 4 m · local file `Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_phantom_the_many_mouthed.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 5.358 × 6.076 × 4 m · local file `Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_phantom_the_many_mouthed.fbx`
 
 > The Phantom The Many-Mouthed is a large creature with a shape that keeps rearranging itself, about 4 m tall. Its skin is stretched, stitched and constantly shifting, colored in sickly teal, with gold markings. Look for mouths opening along its arms, all whispering. It has no eyes at all, only a wide and patient mouth. Faint runes glow along its body when it fights. It copies the walk of whatever it hunts, surrounded by soft radiance and floating motes of light. Its body is translucent blue, half in the spirit world; weapons pass through it unless they are blessed or enchanted.
 

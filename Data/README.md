@@ -9,20 +9,20 @@ Lost? [FIND_ANYTHING.md](../FIND_ANYTHING.md) at the top of the repo maps everyt
 
 | Folder | Files | What it holds |
 |---|---|---|
-| [Audio/](Audio/) | 4 | Music and sound data: cues, stems and events. |
-| [Characters/](Characters/) | 6 | Human body and character variant data used by the Blender character generator. |
-| [Classes/](Classes/) | 3 | Class data: kits, advancement and skills. |
-| [Combat/](Combat/) | 4 | Combat data: attack chains, reactions and tuning. |
-| [Companions/](Companions/) | 5 | Companion data: banter, presets and relationships. |
-| [Items/](Items/) | 9 | Items, equipment, materials, recipes and shops. |
-| [Library/](Library/) | 2 | The in-game library: which books are on which shelf. |
-| [Monsters/](Monsters/) | 9 | Monsters: all species, families, attacks, loot tables, rigs, motion and boss phases. |
-| [NPCs/](NPCs/) | 1 | Named people: who they are, where they live, what they know. |
-| [Player/](Player/) | 1 | The player: progression, locomotion and starting set-up. |
-| [Quests/](Quests/) | 3 | Quests, story flags, encounters and the weekly guild board. |
-| [Schemas/](Schemas/) | 50 | JSON schemas that check every Data file (run by `npm run build`). |
-| [UI/](UI/) | 1 | Data for menus and windows. |
-| [World/](World/) | 20 | The world: regions, the physical map, inns, siege rules, world tuning and the calendar. |
+| [Audio/](Audio/) | 5 | Music and sound data: cues, stems and events. |
+| [Characters/](Characters/) | 7 | Human body and character variant data used by the Blender character generator. |
+| [Classes/](Classes/) | 4 | Class data: kits, advancement and skills. |
+| [Combat/](Combat/) | 5 | Combat data: attack chains, reactions and tuning. |
+| [Companions/](Companions/) | 6 | Companion data: banter, presets and relationships. |
+| [Items/](Items/) | 10 | Items, equipment, materials, recipes and shops. |
+| [Library/](Library/) | 3 | The in-game library: which books are on which shelf. |
+| [Monsters/](Monsters/) | 10 | Monsters: all species, families, attacks, loot tables, rigs, motion and boss phases. |
+| [NPCs/](NPCs/) | 2 | Named people: who they are, where they live, what they know. |
+| [Player/](Player/) | 2 | The player: progression, locomotion and starting set-up. |
+| [Quests/](Quests/) | 4 | Quests, story flags, encounters and the weekly guild board. |
+| [Schemas/](Schemas/) | 51 | JSON schemas that check every Data file (run by `npm run build`). |
+| [UI/](UI/) | 2 | Data for menus and windows. |
+| [World/](World/) | 21 | The world: regions, the physical map, inns, siege rules, world tuning and the calendar. |
 
 ## Files (1)
 

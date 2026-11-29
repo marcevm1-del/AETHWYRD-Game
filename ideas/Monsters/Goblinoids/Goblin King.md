@@ -11,7 +11,7 @@ tags: [monster, goblinoids]
 ![[mon_goblin_king_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_goblin_king_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 2.033 × 1.529 × 2.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_king.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 2.033 × 1.529 × 2.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_king.fbx`
 
 > The Goblin King is a large creature with a massive hunched brute frame, about 2.8 m tall. Its skin is rough, scarred and spiked, colored in moss green and leather brown, with ochre markings. Look for throne-backed armor and a crown of hammered coins. It has burning slit pupils. Faint runes glow along its body when it fights. It charges without hesitation, surrounded by pebbles that tremble and float near it.
 

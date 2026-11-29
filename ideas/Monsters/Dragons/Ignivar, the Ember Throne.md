@@ -11,7 +11,7 @@ tags: [monster, dragons, unique]
 ![[mon_ignivar_the_ember_throne_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_ignivar_the_ember_throne_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 127.975 × 79.996 × 57.066 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_ignivar_the_ember_throne.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 127.975 × 79.996 × 57.066 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_ignivar_the_ember_throne.fbx`
 
 > The Ignivar, the Ember Throne is a colossal creature with a vast quadruped dragon frame with cathedral wings, about 80 m long. Its scales are rough, scarred and spiked, colored in sapphire, with ember-orange markings. Its most striking feature is a hoard of molten gold fused into its scales. It has eyes that catch torchlight like coins. Its presence is world-scale; the sky changes color when it appears. It charges without hesitation, surrounded by heat-shimmer and drifting sparks.
 

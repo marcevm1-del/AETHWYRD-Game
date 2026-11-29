@@ -9,12 +9,12 @@ Lost? [FIND_ANYTHING.md](../../../../FIND_ANYTHING.md) at the top of the repo ma
 
 | Folder | Files | What it holds |
 |---|---|---|
-| [Audio/](Audio/) | 2 | Music and sound playback. |
-| [Camera/](Camera/) | 1 | The third-person camera. |
-| [Combat/](Combat/) | 10 | Combat at runtime: attacks, hits, effects. |
-| [Player/](Player/) | 17 | The player character: movement, quests, crafting, taming, resting. |
-| [UI/](UI/) | 26 | The HUD, menus, windows and the screenshot runner. |
-| [World/](World/) | 19 | Things in the world: monsters, gather nodes, quest places, waystones. |
+| [Audio/](Audio/) | 3 | Music and sound playback. |
+| [Camera/](Camera/) | 2 | The third-person camera. |
+| [Combat/](Combat/) | 11 | Combat at runtime: attacks, hits, effects. |
+| [Player/](Player/) | 18 | The player character: movement, quests, crafting, taming, resting. |
+| [UI/](UI/) | 27 | The HUD, menus, windows and the screenshot runner. |
+| [World/](World/) | 20 | Things in the world: monsters, gather nodes, quest places, waystones. |
 
 ## Files (2)
 

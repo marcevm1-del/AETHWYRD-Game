@@ -9,8 +9,8 @@ Lost? [FIND_ANYTHING.md](../../../../FIND_ANYTHING.md) at the top of the repo ma
 
 | Folder | Files | What it holds |
 |---|---|---|
-| [Animation/](Animation/) | 29 | Animation clips and controllers. |
-| [Graybox/](Graybox/) | 30 | Graybox (blockout) pieces for the town and field. |
-| [Materials/](Materials/) | 81 | Materials. |
-| [Models/](Models/) | 84 | Models exported from Blender (monsters, characters, weapons, buildings). |
-| [Shaders/](Shaders/) | 1 | The toon shader. |
+| [Animation/](Animation/) | 30 | Animation clips and controllers. |
+| [Graybox/](Graybox/) | 31 | Graybox (blockout) pieces for the town and field. |
+| [Materials/](Materials/) | 82 | Materials. |
+| [Models/](Models/) | 85 | Models exported from Blender (monsters, characters, weapons, buildings). |
+| [Shaders/](Shaders/) | 2 | The toon shader. |

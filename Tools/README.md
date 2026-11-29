@@ -11,21 +11,21 @@ Lost? [FIND_ANYTHING.md](../FIND_ANYTHING.md) at the top of the repo maps everyt
 |---|---|---|
 | [ai3d/](ai3d/) | 4 | TripoSR image-to-3D and the model request queue. |
 | [ai_images/](ai_images/) | 5 | AI concept image generation (Gemini first, local Stable Diffusion). |
-| [art_gate/](art_gate/) | 2 | Art quality gate checks. |
-| [atlas/](atlas/) | 6 | The world atlas (the world map) and the tools that turn it into map data. |
-| [bestiary_rubric/](bestiary_rubric/) | 2 | Scores monster designs against the bestiary rubric. |
-| [blender/](blender/) | 91 | Blender pipelines: buildings, creatures, characters, animation, terrain, weapons, and their checks. |
-| [classes/](classes/) | 1 | Builds the class data. |
-| [dashboard/](dashboard/) | 1 | A project dashboard page. |
-| [library/](library/) | 4 | Builds and checks the in-game library books. |
-| [monster_gen/](monster_gen/) | 11 | Generates monster data: species, rigs and motion. |
-| [pc/](pc/) | 7 | The owner's PC scripts: update and verify everything, Unity build phases. |
-| [rename/](rename/) | 1 | The AETHWYRD rename scripts (see `13_Production/studio/RENAME_PLAN.md`). |
-| [tutorial_vision/](tutorial_vision/) | 4 | Learns from video tutorials (frames, OCR, transcript). |
-| [unity/](unity/) | 1 | Helpers for Unity. |
-| [validate/](validate/) | 21 | The data validator and schema builder (`npm run build`). |
-| [vault/](vault/) | 1 | Builds the Obsidian vault in `ideas/` and this find-anything guide. |
-| [world/](world/) | 1 | World data tools. |
+| [art_gate/](art_gate/) | 3 | Art quality gate checks. |
+| [atlas/](atlas/) | 7 | The world atlas (the world map) and the tools that turn it into map data. |
+| [bestiary_rubric/](bestiary_rubric/) | 3 | Scores monster designs against the bestiary rubric. |
+| [blender/](blender/) | 92 | Blender pipelines: buildings, creatures, characters, animation, terrain, weapons, and their checks. |
+| [classes/](classes/) | 2 | Builds the class data. |
+| [dashboard/](dashboard/) | 2 | A project dashboard page. |
+| [library/](library/) | 5 | Builds and checks the in-game library books. |
+| [monster_gen/](monster_gen/) | 12 | Generates monster data: species, rigs and motion. |
+| [pc/](pc/) | 8 | The owner's PC scripts: update and verify everything, Unity build phases. |
+| [rename/](rename/) | 2 | The AETHWYRD rename scripts (see `13_Production/studio/RENAME_PLAN.md`). |
+| [tutorial_vision/](tutorial_vision/) | 5 | Learns from video tutorials (frames, OCR, transcript). |
+| [unity/](unity/) | 2 | Helpers for Unity. |
+| [validate/](validate/) | 22 | The data validator and schema builder (`npm run build`). |
+| [vault/](vault/) | 4 | Builds the Obsidian vault in `ideas/` and this find-anything guide. |
+| [world/](world/) | 2 | World data tools. |
 
 ## Files (2)
 

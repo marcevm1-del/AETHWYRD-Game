@@ -11,7 +11,7 @@ tags: [monster, beasts]
 ![[mon_dire_wolf_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_dire_wolf_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 11,990 tris · 0.504 × 2.001 × 1.202 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_dire_wolf.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 11,990 tris · 0.504 × 2.001 × 1.202 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_dire_wolf.fbx`
 
 > The Dire Wolf is a person-sized creature with a powerful four-legged hunter's body, about 2 m long. Its coat is rough, scarred and spiked, colored in cream. Its most striking feature is a horse-sized frame and a jaw full of jagged fangs. It has burning slit pupils. A distinctive marking runs along its back. It charges without hesitation. It has no visible aura; you hear its breathing before you see it.
 

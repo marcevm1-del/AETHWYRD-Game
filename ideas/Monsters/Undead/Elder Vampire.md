@@ -11,7 +11,7 @@ tags: [monster, undead]
 ![[mon_elder_vampire_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_elder_vampire_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 19,998 tris · 1.113 × 1.195 × 2.9 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_elder_vampire.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 19,998 tris · 1.113 × 1.195 × 2.9 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_elder_vampire.fbx`
 
 > The Elder Vampire is a large creature with an upright humanoid build, about 2.9 m tall. Its flesh and bone are rough, scarred and spiked, colored in grave-mould grey-green, with crimson markings. Look for aristocratic clothes and eyes like garnets. It has narrow glowing eyes. An elegant crest and glowing veins of mana mark it as a champion of its kind. It circles its prey, surrounded by a faint red mist that smells of iron. It is far larger than its kin, with a battle-scarred silhouette and a commanding presence; others of its kind follow it.
 

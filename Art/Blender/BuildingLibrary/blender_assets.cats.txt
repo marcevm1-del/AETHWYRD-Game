@@ -1,6 +1,6 @@
 # This is an Asset Catalog Definition file for Blender.
 #
-# Written by Tools/blender/ascend_buildings/library.py
+# Written by Tools/blender/aethwyrd_buildings/library.py
 
 VERSION 1
 

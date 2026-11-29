@@ -11,7 +11,7 @@ tags: [monster, floor-born]
 ![[mon_labyrinth_hound_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_labyrinth_hound_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 11,990 tris · 0.376 × 1.4 × 0.887 m · local file `Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_labyrinth_hound.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 11,990 tris · 0.376 × 1.4 × 0.887 m · local file `Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_labyrinth_hound.fbx`
 
 > The Labyrinth Hound is a person-sized creature with a heavy, muscular quadruped frame, about 1.4 m long. Its stone-like hide is rough, scarred and spiked, colored in rusted iron, with ochre markings. Survivors describe a brick-patterned hide. It has eyes that catch torchlight like coins. A distinctive marking runs along its back. It circles its prey, surrounded by pebbles that tremble and float near it.
 

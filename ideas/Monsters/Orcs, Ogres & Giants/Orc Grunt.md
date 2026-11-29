@@ -11,7 +11,7 @@ tags: [monster, orcs-ogres-giants]
 ![[mon_orc_grunt_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_orc_grunt_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 11,999 tris · 1.261 × 0.99 × 2 m · local file `Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_orc_grunt.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 11,999 tris · 1.261 × 0.99 × 2 m · local file `Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_orc_grunt.fbx`
 
 > The Orc Grunt is a person-sized creature with a lean humanoid frame, about 2 m tall. Its hide is rough, scarred and spiked, colored in olive-green. Survivors describe tusks, war paint and a dented iron sword. It has eyes that catch torchlight like coins. Small scars and rough edges mark it as a survivor. It charges without hesitation. It has no visible aura; you hear its breathing before you see it.
 

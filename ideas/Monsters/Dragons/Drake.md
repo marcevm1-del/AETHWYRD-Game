@@ -11,7 +11,7 @@ tags: [monster, dragons]
 ![[mon_drake_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_drake_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 1.33 × 2 × 0.687 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_drake.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 1.33 × 2 × 0.687 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_drake.fbx`
 
 > The Drake is a person-sized creature with a powerful four-legged hunter's body, about 2 m long. Its scales are weathered and natural, colored in sapphire, with ember-orange markings. Survivors describe stubby wings and a smoking snout. It has alert animal eyes. Small scars and rough edges mark it as a survivor. It lopes in long strides, surrounded by heat-shimmer and drifting sparks.
 

@@ -11,7 +11,7 @@ tags: [monster, familiars-gentle-creatures]
 ![[mon_greater_sky_whale_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_greater_sky_whale_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 44.272 × 128 × 80.501 m · local file `Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_greater_sky_whale.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 44.272 × 128 × 80.501 m · local file `Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_greater_sky_whale.fbx`
 
 > The Greater Sky Whale is a colossal creature with a long, finned body, about 128 m long. Its coat is smooth and clean, colored in mint, with pale jade markings. Guild sketches always show a gentle giant drifting between floating islands. It has big round glossy eyes. Its regal silhouette is crowned by a halo-like ring of aura. It waddles, surrounded by swirling leaves and a constant breeze. It is far larger than its kin, with a battle-scarred silhouette and a commanding presence; others of its kind follow it.
 

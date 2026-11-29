@@ -11,7 +11,7 @@ tags: [monster, orcs-ogres-giants]
 ![[mon_hill_giant_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_hill_giant_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 7.122 × 3.643 × 7.003 m · local file `Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_hill_giant.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 7.122 × 3.643 × 7.003 m · local file `Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_hill_giant.fbx`
 
 > The Hill Giant is a huge creature with a massive hunched brute frame, about 7 m tall. Its hide is weathered and natural, colored in stone-grey, with ochre markings. Look for a boulder slung over its shoulder like a sack. It has alert animal eyes. Faint runes glow along its body when it fights. It lopes in long strides, surrounded by pebbles that tremble and float near it.
 

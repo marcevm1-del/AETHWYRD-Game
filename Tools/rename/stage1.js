@@ -2,7 +2,7 @@
 // Renames the docs, the atlas and the Blender packages, and rewrites the names that no compiler reads.
 // Re-runnable: run `node Tools/rename/stage1.js` on a clean tree; it prints every file it changed.
 // It never touches what the plan keeps: story flag ids, Blender stored property and operator names,
-// asset catalog paths, the "provider" provenance field, "Ascendant" monsters, code names (Stage 2)
+// asset catalog paths, "Ascendant" monsters, code names (Stage 2)
 // and absolute folder paths (Stage 3).
 'use strict';
 const fs = require('fs');
@@ -49,11 +49,11 @@ const PATH_RULES = [
 const ENV_RULES_PY = [
   [/if os\.environ\.get\("ASCEND_CHARACTERS_DIR"\):([^\n]*)\n(\s+)sys\.path\.insert\(0, os\.environ\["ASCEND_CHARACTERS_DIR"\]\)/g,
     '_chars_dir = os.environ.get("AETHWYRD_CHARACTERS_DIR") or os.environ.get("ASCEND_CHARACTERS_DIR")  # old name still read\nif _chars_dir:$1\n$2sys.path.insert(0, _chars_dir)'],
-  [/os\.environ\.get\("ASCEND_BLENDER", /g, 'os.environ.get("AETHWYRD_BLENDER") or os.environ.get("ASCEND_BLENDER", '],
+  [/(?<!or )os\.environ\.get\("ASCEND_BLENDER", /g, 'os.environ.get("AETHWYRD_BLENDER") or os.environ.get("ASCEND_BLENDER", '],
   [/\bASCEND_ROOT\b/g, 'AETHWYRD_ROOT'],
 ];
 const ENV_RULES_JS = [
-  [/process\.env\.ASCEND_(CHROME|DOTNET)\b/g, 'process.env.AETHWYRD_$1 || process.env.ASCEND_$1'],
+  [/(?<!\|\| )process\.env\.ASCEND_(CHROME|DOTNET)\b/g, 'process.env.AETHWYRD_$1 || process.env.ASCEND_$1'],
 ];
 // Messages and docs that name those env vars (not the C#-only ones, which are Stage 2).
 // Quoted names and process.env.X are the fallback reads and stay.
@@ -94,6 +94,19 @@ for (const f of files) {
     }
   }
   if (s !== before) { fs.writeFileSync(abs, s); changed.push(f); }
+}
+
+// 2b. Two files skipped above get one exact change each: the model registry's provider (only the vault reads it, for
+// display; it names the same tool under its new name) and the catalogs file's header comment (catalog lines and UUIDs untouched).
+for (const [rel, from, to] of [
+  ['Art/Generation/monster_models.json', /"provider": "ascend_creatures"/g, '"provider": "aethwyrd_creatures"'],
+  ['Art/Blender/BuildingLibrary/blender_assets.cats.txt', /^# Written by Tools\/blender\/ascend_buildings\//m, '# Written by Tools/blender/aethwyrd_buildings/'],
+]) {
+  const abs = path.join(ROOT, rel);
+  if (!fs.existsSync(abs)) continue;
+  const before = fs.readFileSync(abs, 'utf8');
+  const after = before.replace(from, to);
+  if (after !== before) { fs.writeFileSync(abs, after); changed.push(rel); }
 }
 
 // 3. package.json name and the .gitignore line for new preserve folders.

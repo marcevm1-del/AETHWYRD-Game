@@ -9,16 +9,16 @@ Lost? [FIND_ANYTHING.md](../FIND_ANYTHING.md) at the top of the repo maps everyt
 
 | Folder | Files | What it holds |
 |---|---|---|
-| [face_rig_images/](face_rig_images/) | 1 | Images of the face rig expressions. |
-| [handover/](handover/) | 4 | Hand-over notes between work sessions. Start with the newest. |
-| [incoming/](incoming/) | 2 | Files dropped in for review. |
+| [face_rig_images/](face_rig_images/) | 2 | Images of the face rig expressions. |
+| [handover/](handover/) | 5 | Hand-over notes between work sessions. Start with the newest. |
+| [incoming/](incoming/) | 3 | Files dropped in for review. |
 | [model_requests/](model_requests/) | 3 |  |
-| [prompts/](prompts/) | 1 | Saved prompts for agents and tools. |
-| [research/](research/) | 6 | Production research notes. |
-| [screenshots/](screenshots/) | 95 | In-game and render screenshots. |
+| [prompts/](prompts/) | 2 | Saved prompts for agents and tools. |
+| [research/](research/) | 7 | Production research notes. |
+| [screenshots/](screenshots/) | 96 | In-game and render screenshots. |
 | [studio/](studio/) | 8 |  |
 
-## Files (83)
+## Files (85)
 
 | File | What it is |
 |---|---|
@@ -85,6 +85,8 @@ Lost? [FIND_ANYTHING.md](../FIND_ANYTHING.md) at the top of the repo maps everyt
 | [phase1b_title.png](phase1b_title.png) | image |
 | [pricing_pass_2026-11-09.md](pricing_pass_2026-11-09.md) | Pricing pass, 2026-11-09 (items-designer) |
 | [production.md](production.md) | 13 — Production Plan: Two-Person Team, 3D, Steam (v0.2) |
+| [progress_log.md](progress_log.md) | Progress log |
+| [progress_log.md](progress_log.md) | Progress log |
 | [progress_log.md](progress_log.md) | Progress log |
 | [project-stage-report.md](project-stage-report.md) | Project Stage Analysis |
 | [reference_games.md](reference_games.md) | Reference games |

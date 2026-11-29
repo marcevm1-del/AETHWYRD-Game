@@ -11,7 +11,7 @@ tags: [monster, constructs-mimics]
 ![[mon_living_armor_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_living_armor_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.987 × 0.938 × 1.9 m · local file `Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_living_armor.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.987 × 0.938 × 1.9 m · local file `Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_living_armor.fbx`
 
 > The Living Armor is a person-sized creature with an upright humanoid build, about 1.9 m tall. Its surface is rough, scarred and spiked, colored in bronze. Survivors describe an empty suit of plate that walks. It has narrow glowing eyes. Small scars and rough edges mark it as a survivor. It strides with heavy steps. It has no visible aura; you hear its breathing before you see it.
 

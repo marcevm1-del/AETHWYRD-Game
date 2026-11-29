@@ -9,10 +9,10 @@ Lost? [FIND_ANYTHING.md](../../../FIND_ANYTHING.md) at the top of the repo maps 
 
 | Folder | Files | What it holds |
 |---|---|---|
-| [Art/](Art/) | 225 | Art inside Unity: animations, graybox pieces, materials, models and the toon shader. |
-| [Editor/](Editor/) | 21 | Unity editor tools: the scene builders, the player build and importers (menu items live here). |
+| [Art/](Art/) | 231 | Art inside Unity: animations, graybox pieces, materials, models and the toon shader. |
+| [Editor/](Editor/) | 22 | Unity editor tools: the scene builders, the player build and importers (menu items live here). |
 | [Resources/](Resources/) | 1 |  |
-| [Runtime/](Runtime/) | 77 | The game's Unity code: player, combat, camera, world, UI and audio. |
-| [Scenes/](Scenes/) | 2 | The Unity scenes: the title screen and the Ring 0 graybox (both are rebuilt by the scene builders). |
-| [Settings/](Settings/) | 2 | URP render settings and other Unity settings assets. |
-| [Tests/](Tests/) | 37 | Unity PlayMode tests. |
+| [Runtime/](Runtime/) | 84 | The game's Unity code: player, combat, camera, world, UI and audio. |
+| [Scenes/](Scenes/) | 3 | The Unity scenes: the title screen and the Ring 0 graybox (both are rebuilt by the scene builders). |
+| [Settings/](Settings/) | 3 | URP render settings and other Unity settings assets. |
+| [Tests/](Tests/) | 38 | Unity PlayMode tests. |

@@ -11,7 +11,7 @@ tags: [monster, the-headless]
 ![[mon_dullahan_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_dullahan_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 1.598 × 1.281 × 2.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_dullahan.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 1.598 × 1.281 × 2.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_dullahan.fbx`
 
 > The Dullahan is a large creature with a tall, headless knightly build, about 2.8 m tall. Its armor is patchy and subtly wrong, as if assembled from memory, colored in gunmetal, with violet markings. Its own laughing head carried under one arm. It has eyes that never blink. Faint runes glow along its body when it fights. It glides without moving its legs, surrounded by shadows that lean toward it.
 

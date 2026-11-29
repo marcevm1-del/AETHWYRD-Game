@@ -9,9 +9,9 @@ Lost? [FIND_ANYTHING.md](../FIND_ANYTHING.md) at the top of the repo maps everyt
 
 | Folder | Files | What it holds |
 |---|---|---|
-| [Ascend.Core/](Ascend.Core/) | 72 | The game rules in plain C# (no Unity): damage, saves, quests, crafting, map knowledge, calendar. Unity loads it as a local package. |
-| [Ascend.Core.Tests/](Ascend.Core.Tests/) | 69 | Tests for the C# rules (`node Tools/run_tests.js`, also run by `npm run build`). |
-| [Unity/](Unity/) | 11 | A shared Unity package for monster motion, springs and hurtboxes (not installed in the game yet). |
+| [Ascend.Core/](Ascend.Core/) | 73 | The game rules in plain C# (no Unity): damage, saves, quests, crafting, map knowledge, calendar. Unity loads it as a local package. |
+| [Ascend.Core.Tests/](Ascend.Core.Tests/) | 70 | Tests for the C# rules (`node Tools/run_tests.js`, also run by `npm run build`). |
+| [Unity/](Unity/) | 12 | A shared Unity package for monster motion, springs and hurtboxes (not installed in the game yet). |
 
 ## Files (1)
 

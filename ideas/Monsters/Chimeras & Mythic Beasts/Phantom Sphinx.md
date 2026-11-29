@@ -11,7 +11,7 @@ tags: [monster, chimeras-mythic-beasts]
 ![[mon_phantom_sphinx_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_phantom_sphinx_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 8.157 × 6.002 × 4.132 m · local file `Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_phantom_sphinx.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 8.157 × 6.002 × 4.132 m · local file `Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_phantom_sphinx.fbx`
 
 > The Phantom Sphinx is a huge creature with a long-legged predatory quadruped build, about 6 m long. Its hide is rough, scarred and spiked, colored in lion-tawny, with gold markings. Look for a lion's body and a calm, ancient face. It has burning slit pupils. Its regal silhouette is crowned by a halo-like ring of aura. It circles its prey, surrounded by soft radiance and floating motes of light. Its body is translucent blue, half in the spirit world; weapons pass through it unless they are blessed or enchanted.
 

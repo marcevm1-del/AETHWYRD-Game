@@ -11,7 +11,7 @@ tags: [monster, familiars-gentle-creatures]
 ![[mon_crag_koi_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_crag_koi_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 6,000 tris · 0.178 × 0.5 × 0.235 m · local file `Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_crag_koi.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 6,000 tris · 0.178 × 0.5 × 0.235 m · local file `Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_crag_koi.fbx`
 
 > The Crag Koi is a small creature with a long, finned body, about 0.5 m long. Its coat is smooth and clean, colored in mint, with ochre markings. Survivors describe scales that shimmer every color. It has two bright dot eyes. It has no ornament at all: simple, readable shapes. It bounces happily, surrounded by pebbles that tremble and float near it. Adapted to mountain lands, it has slate-grey coloring and hardened hide.
 

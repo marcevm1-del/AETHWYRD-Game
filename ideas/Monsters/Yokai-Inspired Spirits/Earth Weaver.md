@@ -11,7 +11,7 @@ tags: [monster, yokai-inspired-spirits]
 ![[mon_earth_weaver_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_earth_weaver_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 5.311 × 6 × 2.476 m · local file `Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_earth_weaver.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 5.311 × 6 × 2.476 m · local file `Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_earth_weaver.fbx`
 
 > The Earth Weaver is a huge creature with a bulbous spider frame on long jointed legs, about 6 m long. Its form is patchy and subtly wrong, as if assembled from memory, colored in lacquer red, with ochre markings. Guild sketches always show a tiger-striped spider the size of a house. It has eyes set slightly too far apart. Faint runes glow along its body when it fights. It moves in jerky stop-motion bursts, surrounded by pebbles that tremble and float near it.
 

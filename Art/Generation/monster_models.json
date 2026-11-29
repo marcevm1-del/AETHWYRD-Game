@@ -7,7 +7,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_abyss_herald.fbx",
    "fbxBytes": 1012956,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     5.059,
     7.289,
@@ -23,7 +23,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_abyss_prince.fbx",
    "fbxBytes": 692524,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.969,
     2.511,
@@ -39,7 +39,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_abyss_slime.fbx",
    "fbxBytes": 678780,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.499,
     4.322,
@@ -55,7 +55,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_abyssal_kraken_queen.fbx",
    "fbxBytes": 1038812,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     199.763,
     200.0,
@@ -71,7 +71,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_abyssal_sea_serpent.fbx",
    "fbxBytes": 992844,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.258,
     20.0,
@@ -87,7 +87,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_adult_dragon.fbx",
    "fbxBytes": 1045004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     39.992,
     24.999,
@@ -103,7 +103,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_aethernax_the_sky_devourer.fbx",
    "fbxBytes": 979004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     198.905,
     487.711,
@@ -119,7 +119,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_alley_abyss_herald.fbx",
    "fbxBytes": 1012492,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     5.087,
     7.367,
@@ -135,7 +135,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_alley_skeleton_knight.fbx",
    "fbxBytes": 400876,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.758,
     0.966,
@@ -151,7 +151,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_alley_slaver.fbx",
    "fbxBytes": 414684,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.941,
     0.887,
@@ -167,7 +167,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_ancient_abyss_prince.fbx",
    "fbxBytes": 679868,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.146,
     5.167,
@@ -183,7 +183,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_ancient_adult_dragon.fbx",
    "fbxBytes": 1031308,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     59.988,
     37.498,
@@ -199,7 +199,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_ancient_blood_vesper_alpha.fbx",
    "fbxBytes": 683420,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.24,
     4.12,
@@ -215,7 +215,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_ancient_cave_spider.fbx",
    "fbxBytes": 424604,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.123,
     1.0,
@@ -231,7 +231,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_ancient_death_mantis.fbx",
    "fbxBytes": 664124,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.079,
     4.5,
@@ -247,7 +247,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_ancient_earth_weaver.fbx",
    "fbxBytes": 986140,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     10.191,
     9.002,
@@ -263,7 +263,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_ancient_ember_ooze.fbx",
    "fbxBytes": 396252,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.636,
     2.614,
@@ -279,7 +279,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_forest_wolf.fbx",
    "fbxBytes": 426892,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.513,
     1.8,
@@ -295,7 +295,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_ancient_giant_ant.fbx",
    "fbxBytes": 420524,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.806,
     0.901,
@@ -311,7 +311,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_ancient_giant_lizard.fbx",
    "fbxBytes": 683068,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.933,
     3.0,
@@ -327,7 +327,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_ancient_goblin_archer.fbx",
    "fbxBytes": 423852,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.255,
     0.812,
@@ -343,7 +343,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_ancient_goblin_king.fbx",
    "fbxBytes": 688780,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.105,
     2.288,
@@ -359,7 +359,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_ancient_goblin_wolf_rider.fbx",
    "fbxBytes": 421484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.363,
     0.842,
@@ -375,7 +375,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Gremlins/mon_ancient_gremlin.fbx",
    "fbxBytes": 428588,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.548,
     0.793,
@@ -391,7 +391,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_ancient_hippogriff.fbx",
    "fbxBytes": 664812,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     5.543,
     4.199,
@@ -407,7 +407,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_horned_rabbit.fbx",
    "fbxBytes": 419116,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.213,
     0.6,
@@ -423,7 +423,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_ancient_kobold_packleader.fbx",
    "fbxBytes": 421660,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.227,
     2.409,
@@ -439,7 +439,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_ancient_lantern_leech.fbx",
    "fbxBytes": 387068,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.308,
     0.9,
@@ -455,7 +455,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_ancient_lich.fbx",
    "fbxBytes": 632044,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.782,
     1.834,
@@ -471,7 +471,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_ancient_lizardman.fbx",
    "fbxBytes": 674636,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.803,
     2.576,
@@ -487,7 +487,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_ancient_mandrake.fbx",
    "fbxBytes": 221244,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.294,
     0.173,
@@ -503,7 +503,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_ancient_mirror_shade.fbx",
    "fbxBytes": 634860,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.609,
     1.201,
@@ -519,7 +519,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_ancient_mithril_colossus.fbx",
    "fbxBytes": 965212,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     73.978,
     30.531,
@@ -535,7 +535,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_owlbear.fbx",
    "fbxBytes": 691788,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.766,
     3.899,
@@ -551,7 +551,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_ancient_qilin.fbx",
    "fbxBytes": 694124,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.191,
     4.501,
@@ -567,7 +567,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_ancient_queen_s_guard.fbx",
    "fbxBytes": 672732,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.631,
     3.0,
@@ -583,7 +583,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_ancient_rogue_mage.fbx",
    "fbxBytes": 655708,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.507,
     1.362,
@@ -599,7 +599,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_sabretooth_king.fbx",
    "fbxBytes": 687756,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.118,
     4.799,
@@ -615,7 +615,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_ancient_scorpion_rider.fbx",
    "fbxBytes": 700476,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.044,
     5.253,
@@ -631,7 +631,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_ancient_shade_hound.fbx",
    "fbxBytes": 417788,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.63,
     2.1,
@@ -647,7 +647,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_silver_fenrir.fbx",
    "fbxBytes": 1021596,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.958,
     9.0,
@@ -663,7 +663,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_ancient_siren.fbx",
    "fbxBytes": 677276,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.157,
     3.0,
@@ -679,7 +679,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_ancient_thunder_drake.fbx",
    "fbxBytes": 663740,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.499,
     4.5,
@@ -695,7 +695,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ancient_thunderhorn_elk.fbx",
    "fbxBytes": 688348,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.305,
     4.2,
@@ -711,7 +711,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_ancient_treant.fbx",
    "fbxBytes": 976492,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     20.352,
     13.592,
@@ -727,7 +727,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_ancient_vesper_harvester.fbx",
    "fbxBytes": 921420,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.833,
     9.277,
@@ -743,7 +743,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_aquilon_the_roc_sovereign.fbx",
    "fbxBytes": 979740,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     19.144,
     35.041,
@@ -759,7 +759,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_arachne.fbx",
    "fbxBytes": 706012,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.658,
     2.998,
@@ -775,7 +775,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_arachne_matriarch.fbx",
    "fbxBytes": 1017452,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.08,
     8.0,
@@ -791,7 +791,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_arch_demon.fbx",
    "fbxBytes": 1061324,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     12.606,
     8.001,
@@ -807,7 +807,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_armor_beetle.fbx",
    "fbxBytes": 427164,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.073,
     1.201,
@@ -823,7 +823,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_ash_blade_mantis.fbx",
    "fbxBytes": 424236,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.831,
     1.999,
@@ -839,7 +839,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_ash_satyr_reveler.fbx",
    "fbxBytes": 431948,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.887,
     1.283,
@@ -855,7 +855,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_ash_slime.fbx",
    "fbxBytes": 224860,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.293,
     0.283,
@@ -871,7 +871,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_ash_vampire_lord.fbx",
    "fbxBytes": 400972,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.756,
     0.852,
@@ -887,7 +887,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_ash_wraith.fbx",
    "fbxBytes": 383244,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.628,
     1.357,
@@ -903,7 +903,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_ashgrave_the_oathless_baron.fbx",
    "fbxBytes": 394364,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.822,
     0.929,
@@ -919,7 +919,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_bandit.fbx",
    "fbxBytes": 415676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.963,
     1.089,
@@ -935,7 +935,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_bandit_bear.fbx",
    "fbxBytes": 428572,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.943,
     2.199,
@@ -951,7 +951,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_banshee.fbx",
    "fbxBytes": 386812,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.493,
     1.553,
@@ -967,7 +967,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_basilisk.fbx",
    "fbxBytes": 686348,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.204,
     4.0,
@@ -983,7 +983,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_behemoth_ascendant.fbx",
    "fbxBytes": 996956,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     17.683,
     40.003,
@@ -999,7 +999,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_behemoth_calf.fbx",
    "fbxBytes": 692732,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.823,
     4.001,
@@ -1015,7 +1015,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_blade_mantis.fbx",
    "fbxBytes": 420924,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.821,
     1.999,
@@ -1031,7 +1031,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_blaze_corpse_flower.fbx",
    "fbxBytes": 646796,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.709,
     2.149,
@@ -1047,7 +1047,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Serpentfolk/mon_blaze_naga_warrior.fbx",
    "fbxBytes": 704572,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.074,
     4.0,
@@ -1063,7 +1063,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_blight_arch_demon.fbx",
    "fbxBytes": 1050028,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     12.6,
     8.001,
@@ -1079,7 +1079,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_blight_firefly_swarm.fbx",
    "fbxBytes": 202684,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.072,
     0.05,
@@ -1095,7 +1095,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_blight_ghost.fbx",
    "fbxBytes": 380940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.219,
     1.328,
@@ -1111,7 +1111,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_blight_ghoul.fbx",
    "fbxBytes": 408476,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.536,
     0.557,
@@ -1127,7 +1127,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_blight_king_slime.fbx",
    "fbxBytes": 671004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.412,
     3.197,
@@ -1143,7 +1143,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_blight_oni_warlord.fbx",
    "fbxBytes": 695100,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.734,
     3.729,
@@ -1159,7 +1159,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_blight_skinchanger.fbx",
    "fbxBytes": 425004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.449,
     2.169,
@@ -1175,7 +1175,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_blighted_world_root.fbx",
    "fbxBytes": 951900,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     144.833,
     154.815,
@@ -1191,7 +1191,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_blood_vesper_alpha.fbx",
    "fbxBytes": 705660,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.953,
     2.683,
@@ -1207,7 +1207,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_blue_slime.fbx",
    "fbxBytes": 226956,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.455,
     0.438,
@@ -1223,7 +1223,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_bog_ancient_treant.fbx",
    "fbxBytes": 966956,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     20.046,
     14.997,
@@ -1239,7 +1239,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_bog_death_knight.fbx",
    "fbxBytes": 411580,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.897,
     1.153,
@@ -1255,7 +1255,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_bog_lich.fbx",
    "fbxBytes": 396236,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.805,
     1.942,
@@ -1271,7 +1271,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_bog_lich_emperor.fbx",
    "fbxBytes": 653484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.509,
     1.615,
@@ -1287,7 +1287,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_bog_merfolk_warden.fbx",
    "fbxBytes": 430108,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.369,
     2.2,
@@ -1303,7 +1303,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_bog_mimic_slime.fbx",
    "fbxBytes": 419260,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.125,
     1.08,
@@ -1319,7 +1319,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_bog_piranha_swarm.fbx",
    "fbxBytes": 205228,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.233,
     0.2,
@@ -1335,7 +1335,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_bog_spore_lord.fbx",
    "fbxBytes": 647260,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.222,
     1.935,
@@ -1351,7 +1351,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_bog_treant_sapling.fbx",
    "fbxBytes": 382380,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.34,
     0.925,
@@ -1367,7 +1367,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_bog_werewolf.fbx",
    "fbxBytes": 437260,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.319,
     1.853,
@@ -1383,7 +1383,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_bone_crawler.fbx",
    "fbxBytes": 416460,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.528,
     1.726,
@@ -1399,7 +1399,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_bone_dragon.fbx",
    "fbxBytes": 1019884,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     32.016,
     20.0,
@@ -1415,7 +1415,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_bone_weevil.fbx",
    "fbxBytes": 431196,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.879,
     1.001,
@@ -1431,7 +1431,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_bramble_beast.fbx",
    "fbxBytes": 697356,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.692,
     2.35,
@@ -1447,7 +1447,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_briar_gargoyle.fbx",
    "fbxBytes": 432492,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.074,
     2.0,
@@ -1463,7 +1463,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_briar_kijin_warrior.fbx",
    "fbxBytes": 423996,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.355,
     1.131,
@@ -1479,7 +1479,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_brine_crow.fbx",
    "fbxBytes": 395164,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.299,
     0.549,
@@ -1495,7 +1495,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_brine_eternal_phoenix.fbx",
    "fbxBytes": 974764,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     14.997,
     27.082,
@@ -1511,7 +1511,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_bubble_slime.fbx",
    "fbxBytes": 224268,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.342,
     0.328,
@@ -1527,7 +1527,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_calf_minotaur.fbx",
    "fbxBytes": 441740,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.793,
     2.053,
@@ -1543,7 +1543,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_cave_spider.fbx",
    "fbxBytes": 432748,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.771,
     0.7,
@@ -1559,7 +1559,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_cavern_blade_mantis.fbx",
    "fbxBytes": 421132,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.847,
     1.999,
@@ -1575,7 +1575,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_cavern_gnoll_raider.fbx",
    "fbxBytes": 433836,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.013,
     1.854,
@@ -1591,7 +1591,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_cavern_kobold_shaman.fbx",
    "fbxBytes": 423452,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.555,
     1.135,
@@ -1607,7 +1607,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_cavern_needle_wasp.fbx",
    "fbxBytes": 212284,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.63,
     0.335,
@@ -1623,7 +1623,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_cavern_prismatic_slime_sovereign.fbx",
    "fbxBytes": 1019020,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.94,
     8.588,
@@ -1639,7 +1639,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_cavern_spider.fbx",
    "fbxBytes": 435468,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.572,
     1.4,
@@ -1655,7 +1655,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_centaur_khan.fbx",
    "fbxBytes": 709676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.433,
     2.526,
@@ -1671,7 +1671,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_centaur_lancer.fbx",
    "fbxBytes": 697004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.243,
     2.185,
@@ -1687,7 +1687,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_centaur_scout.fbx",
    "fbxBytes": 443308,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.15,
     2.02,
@@ -1703,7 +1703,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_cerberus.fbx",
    "fbxBytes": 701004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.241,
     4.999,
@@ -1719,7 +1719,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_charmfiend.fbx",
    "fbxBytes": 434348,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.919,
     1.324,
@@ -1735,7 +1735,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_chimera.fbx",
    "fbxBytes": 697932,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.596,
     3.5,
@@ -1751,7 +1751,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_cinder_drake.fbx",
    "fbxBytes": 689916,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.903,
     3.0,
@@ -1767,7 +1767,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_cinder_giant.fbx",
    "fbxBytes": 1062092,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.403,
     7.311,
@@ -1783,7 +1783,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_cinder_inquisitor.fbx",
    "fbxBytes": 418348,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.952,
     0.898,
@@ -1799,7 +1799,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_cinder_slime.fbx",
    "fbxBytes": 415836,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.101,
     1.058,
@@ -1815,7 +1815,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_cinder_troll.fbx",
    "fbxBytes": 699468,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.841,
     1.848,
@@ -1831,7 +1831,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_cinderlord_vasque_the_smoke_mage.fbx",
    "fbxBytes": 411084,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.916,
     0.418,
@@ -1847,7 +1847,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_clockwork_sentinel.fbx",
    "fbxBytes": 681100,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.409,
     0.985,
@@ -1863,7 +1863,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_cloud_mimic.fbx",
    "fbxBytes": 390876,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.097,
     1.271,
@@ -1879,7 +1879,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_cloud_roc.fbx",
    "fbxBytes": 982972,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     14.818,
     36.989,
@@ -1895,7 +1895,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_cockatrice.fbx",
    "fbxBytes": 407660,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.384,
     1.025,
@@ -1911,7 +1911,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Gremlins/mon_cogmaw_the_gremlin_engine_king.fbx",
    "fbxBytes": 696060,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.576,
     2.543,
@@ -1927,7 +1927,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_core_sentinel.fbx",
    "fbxBytes": 690892,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.369,
     1.119,
@@ -1943,7 +1943,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_corpse_flower.fbx",
    "fbxBytes": 640684,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.723,
     2.215,
@@ -1959,7 +1959,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_corrupted_summoned_hero.fbx",
    "fbxBytes": 417868,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.983,
     0.63,
@@ -1975,7 +1975,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_crag_boar.fbx",
    "fbxBytes": 437004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.571,
     1.4,
@@ -1991,7 +1991,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_crag_centaur_lancer.fbx",
    "fbxBytes": 699116,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.243,
     2.184,
@@ -2007,7 +2007,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_crag_djinn.fbx",
    "fbxBytes": 649596,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.048,
     3.361,
@@ -2023,7 +2023,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_crag_jackalope.fbx",
    "fbxBytes": 225484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.156,
     0.4,
@@ -2039,7 +2039,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_crag_kobold_trapmaster.fbx",
    "fbxBytes": 412844,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.625,
     1.24,
@@ -2055,7 +2055,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_crag_koi.fbx",
    "fbxBytes": 213468,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.178,
     0.5,
@@ -2071,7 +2071,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_crag_moss_tortoise.fbx",
    "fbxBytes": 414316,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.416,
     0.8,
@@ -2087,7 +2087,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_crag_salamander_spirit.fbx",
    "fbxBytes": 408108,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.342,
     1.0,
@@ -2103,7 +2103,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_crimson_choir_seraph.fbx",
    "fbxBytes": 598508,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.539,
     4.007,
@@ -2119,7 +2119,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_crocodile_wyrm.fbx",
    "fbxBytes": 660684,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.391,
     7.0,
@@ -2135,7 +2135,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_crystal_golem.fbx",
    "fbxBytes": 676028,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.431,
     1.378,
@@ -2151,7 +2151,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_cube_slime.fbx",
    "fbxBytes": 425740,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.9,
     0.864,
@@ -2167,7 +2167,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_cyclops.fbx",
    "fbxBytes": 709692,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     6.119,
     4.754,
@@ -2183,7 +2183,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_dark_cultist.fbx",
    "fbxBytes": 410508,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.878,
     0.728,
@@ -2199,7 +2199,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_dark_cultist_veteran.fbx",
    "fbxBytes": 664796,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.576,
     1.248,
@@ -2215,7 +2215,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_dawn_bone_dragon.fbx",
    "fbxBytes": 1011356,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     32.006,
     19.999,
@@ -2231,7 +2231,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_dawn_goblin_shaman.fbx",
    "fbxBytes": 429724,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.766,
     0.543,
@@ -2247,7 +2247,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_dawn_zombie.fbx",
    "fbxBytes": 412956,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.591,
     0.659,
@@ -2263,7 +2263,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_death_knight.fbx",
    "fbxBytes": 411500,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.885,
     1.147,
@@ -2279,7 +2279,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_death_mantis.fbx",
    "fbxBytes": 675788,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.691,
     3.0,
@@ -2295,7 +2295,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_deep_king_slime.fbx",
    "fbxBytes": 680988,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.353,
     3.22,
@@ -2311,7 +2311,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_deep_minotaur.fbx",
    "fbxBytes": 709772,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.312,
     2.992,
@@ -2327,7 +2327,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_deep_queen_s_guard.fbx",
    "fbxBytes": 428396,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.75,
     2.002,
@@ -2343,7 +2343,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_deep_thousand_eyed_watcher.fbx",
    "fbxBytes": 639676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.295,
     4.704,
@@ -2359,7 +2359,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_demon_knight.fbx",
    "fbxBytes": 680316,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.393,
     1.538,
@@ -2375,7 +2375,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_diego_alvarez_voice_of_the_choir_of_chains.fbx",
    "fbxBytes": 412444,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.964,
     0.766,
@@ -2391,7 +2391,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_dire_wolf.fbx",
    "fbxBytes": 432940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.504,
     2.001,
@@ -2407,7 +2407,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_door_mimic.fbx",
    "fbxBytes": 387708,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.194,
     2.529,
@@ -2423,7 +2423,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_drake.fbx",
    "fbxBytes": 422972,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.33,
     2.0,
@@ -2439,7 +2439,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_drake_lord.fbx",
    "fbxBytes": 1059372,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     15.989,
     10.001,
@@ -2455,7 +2455,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_dullahan.fbx",
    "fbxBytes": 663548,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.598,
     1.281,
@@ -2471,7 +2471,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_dune_centaur_khan.fbx",
    "fbxBytes": 703564,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.432,
     2.522,
@@ -2487,7 +2487,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Serpentfolk/mon_dune_naga_priestess.fbx",
    "fbxBytes": 683148,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.843,
     4.0,
@@ -2503,7 +2503,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_dune_queen_ant.fbx",
    "fbxBytes": 685884,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.13,
     3.5,
@@ -2519,7 +2519,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_dune_scorpion.fbx",
    "fbxBytes": 433356,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.26,
     1.999,
@@ -2535,7 +2535,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_dune_skeleton_knight.fbx",
    "fbxBytes": 408476,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.742,
     0.766,
@@ -2551,7 +2551,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_dune_unicorn.fbx",
    "fbxBytes": 441468,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.478,
     2.0,
@@ -2567,7 +2567,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_dunewhale_thalassa.fbx",
    "fbxBytes": 949436,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     310.733,
     900.0,
@@ -2583,7 +2583,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_dusk_clockwork_sentinel.fbx",
    "fbxBytes": 671580,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.391,
     1.625,
@@ -2599,7 +2599,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_earth_weaver.fbx",
    "fbxBytes": 681964,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     5.311,
     6.0,
@@ -2615,7 +2615,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_elder_bandit_bear.fbx",
    "fbxBytes": 683580,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.623,
     3.5,
@@ -2631,7 +2631,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_elder_behemoth_calf.fbx",
    "fbxBytes": 695324,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.146,
     6.4,
@@ -2647,7 +2647,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_elder_bone_crawler.fbx",
    "fbxBytes": 400908,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.996,
     2.198,
@@ -2663,7 +2663,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_elder_bone_dragon.fbx",
    "fbxBytes": 1020092,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     51.184,
     32.0,
@@ -2679,7 +2679,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_elder_drake.fbx",
    "fbxBytes": 682668,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.355,
     3.2,
@@ -2695,7 +2695,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_elder_dune_scorpion.fbx",
    "fbxBytes": 695484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.035,
     3.2,
@@ -2711,7 +2711,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_elder_frost_slime.fbx",
    "fbxBytes": 424220,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.838,
     0.857,
@@ -2727,7 +2727,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_elder_glass_wraith.fbx",
    "fbxBytes": 669356,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.33,
     2.394,
@@ -2743,7 +2743,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_elder_gorgon_wyrm.fbx",
    "fbxBytes": 954572,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.942,
     22.4,
@@ -2759,7 +2759,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_elder_greater_demon.fbx",
    "fbxBytes": 682796,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.325,
     2.858,
@@ -2775,7 +2775,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_elder_horned_rabbit.fbx",
    "fbxBytes": 430700,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.212,
     0.6,
@@ -2791,7 +2791,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_elder_lantern_moth.fbx",
    "fbxBytes": 198828,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.122,
     0.454,
@@ -2807,7 +2807,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_elder_lesser_demon.fbx",
    "fbxBytes": 685196,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.058,
     2.995,
@@ -2823,7 +2823,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_elder_maze_weaver.fbx",
    "fbxBytes": 684572,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.275,
     4.801,
@@ -2839,7 +2839,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_elder_mimic_king.fbx",
    "fbxBytes": 954908,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     10.532,
     12.161,
@@ -2855,7 +2855,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_elder_moon_hare.fbx",
    "fbxBytes": 428812,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.282,
     0.8,
@@ -2871,7 +2871,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_elder_orc_disaster.fbx",
    "fbxBytes": 710172,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.54,
     4.184,
@@ -2887,7 +2887,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_elder_pixie.fbx",
    "fbxBytes": 201900,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.599,
     0.266,
@@ -2903,7 +2903,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_elder_primeval_titan_kin.fbx",
    "fbxBytes": 1033484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     81.967,
     50.053,
@@ -2919,7 +2919,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_elder_queen_ant.fbx",
    "fbxBytes": 683004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.992,
     5.6,
@@ -2935,7 +2935,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_elder_sandworm.fbx",
    "fbxBytes": 983836,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     21.948,
     64.0,
@@ -2951,7 +2951,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_elder_scarab_swarm.fbx",
    "fbxBytes": 205548,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.138,
     0.1,
@@ -2967,7 +2967,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_elder_simurrah.fbx",
    "fbxBytes": 946140,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     15.809,
     39.407,
@@ -2983,7 +2983,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_elder_skeleton.fbx",
    "fbxBytes": 645788,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.035,
     1.113,
@@ -2999,7 +2999,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_elder_skinchanger.fbx",
    "fbxBytes": 704508,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.5,
     3.516,
@@ -3015,7 +3015,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_elder_storm_slime.fbx",
    "fbxBytes": 418796,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.137,
     2.084,
@@ -3031,7 +3031,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_elder_treant.fbx",
    "fbxBytes": 973676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.171,
     5.707,
@@ -3047,7 +3047,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_elder_vampire.fbx",
    "fbxBytes": 630796,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.113,
     1.195,
@@ -3063,7 +3063,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_elder_war_shadow.fbx",
    "fbxBytes": 647420,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.004,
     2.271,
@@ -3079,7 +3079,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_elder_wererat.fbx",
    "fbxBytes": 436188,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.458,
     2.411,
@@ -3095,7 +3095,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_elemental_primarch.fbx",
    "fbxBytes": 946668,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     28.733,
     31.678,
@@ -3111,7 +3111,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_elemental_sovereign.fbx",
    "fbxBytes": 950940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     14.412,
     15.664,
@@ -3127,7 +3127,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_elite_fallen_hero.fbx",
    "fbxBytes": 650972,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.709,
     1.517,
@@ -3143,7 +3143,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_elite_goblin_trapper.fbx",
    "fbxBytes": 426796,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.36,
     0.889,
@@ -3159,7 +3159,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_elite_kijin_warrior.fbx",
    "fbxBytes": 688540,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.283,
     1.85,
@@ -3175,7 +3175,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_elite_kobold_miner.fbx",
    "fbxBytes": 431900,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.985,
     1.8,
@@ -3191,7 +3191,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_ember_behemoth_ascendant.fbx",
    "fbxBytes": 998588,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     17.551,
     39.999,
@@ -3207,7 +3207,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_ember_kitten.fbx",
    "fbxBytes": 227740,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.09,
     0.4,
@@ -3223,7 +3223,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_ember_mana_fox.fbx",
    "fbxBytes": 434748,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.185,
     0.6,
@@ -3239,7 +3239,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_ember_ooze.fbx",
    "fbxBytes": 417036,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.687,
     1.621,
@@ -3255,7 +3255,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_eternal_phoenix.fbx",
    "fbxBytes": 974108,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     14.906,
     36.935,
@@ -3271,7 +3271,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_faceless_one.fbx",
    "fbxBytes": 401532,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.283,
     2.273,
@@ -3287,7 +3287,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_fallen_hero.fbx",
    "fbxBytes": 413532,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.957,
     0.587,
@@ -3303,7 +3303,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_fenrir_blooded_lord.fbx",
    "fbxBytes": 711676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.179,
     3.37,
@@ -3319,7 +3319,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_fire_drake.fbx",
    "fbxBytes": 685868,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.903,
     3.0,
@@ -3335,7 +3335,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_fire_giant.fbx",
    "fbxBytes": 1051116,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.417,
     7.291,
@@ -3351,7 +3351,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_firefly_swarm.fbx",
    "fbxBytes": 204460,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.057,
     0.05,
@@ -3367,7 +3367,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_floor_crawler.fbx",
    "fbxBytes": 413708,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.244,
     0.8,
@@ -3383,7 +3383,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_floor_tyrant.fbx",
    "fbxBytes": 1022316,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.064,
     4.372,
@@ -3399,7 +3399,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_fluffcap_sheep.fbx",
    "fbxBytes": 439916,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.418,
     1.0,
@@ -3415,7 +3415,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_forest_wolf.fbx",
    "fbxBytes": 431996,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.301,
     1.2,
@@ -3431,7 +3431,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_fox_spirit.fbx",
    "fbxBytes": 420220,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.304,
     1.0,
@@ -3447,7 +3447,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_frost_arachne.fbx",
    "fbxBytes": 698012,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.368,
     3.0,
@@ -3463,7 +3463,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_frost_drake.fbx",
    "fbxBytes": 678940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.903,
     3.0,
@@ -3479,7 +3479,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_frost_fenrir_pup.fbx",
    "fbxBytes": 441612,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.443,
     1.5,
@@ -3495,7 +3495,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_frost_giant.fbx",
    "fbxBytes": 1045980,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.017,
     4.638,
@@ -3511,7 +3511,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_frost_hydra.fbx",
    "fbxBytes": 984764,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.42,
     9.0,
@@ -3527,7 +3527,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_frost_kobold_shaman.fbx",
    "fbxBytes": 423004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.556,
     1.128,
@@ -3543,7 +3543,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_frost_puffcap_mushroom.fbx",
    "fbxBytes": 216988,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.374,
     0.324,
@@ -3559,7 +3559,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_frost_slime.fbx",
    "fbxBytes": 223932,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.543,
     0.498,
@@ -3575,7 +3575,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_frost_toad.fbx",
    "fbxBytes": 225996,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.286,
     0.5,
@@ -3591,7 +3591,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_gale_bone_weevil.fbx",
    "fbxBytes": 424524,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.669,
     1.0,
@@ -3607,7 +3607,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_gale_crocodile_wyrm.fbx",
    "fbxBytes": 659340,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.866,
     7.0,
@@ -3623,7 +3623,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_gale_death_mantis.fbx",
    "fbxBytes": 669196,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.038,
     3.0,
@@ -3639,7 +3639,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_gale_slime.fbx",
    "fbxBytes": 220316,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.455,
     0.52,
@@ -3655,7 +3655,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_gargoyle.fbx",
    "fbxBytes": 440348,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.152,
     2.0,
@@ -3671,7 +3671,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_garmrok_the_world_eater.fbx",
    "fbxBytes": 1024060,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     35.283,
     120.003,
@@ -3687,7 +3687,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_ghost.fbx",
    "fbxBytes": 390764,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.381,
     1.185,
@@ -3703,7 +3703,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_ghoul.fbx",
    "fbxBytes": 419356,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.528,
     0.35,
@@ -3719,7 +3719,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_giant_ant.fbx",
    "fbxBytes": 426332,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.535,
     0.6,
@@ -3735,7 +3735,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_giant_crab.fbx",
    "fbxBytes": 431676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.895,
     1.001,
@@ -3751,7 +3751,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_giant_crow.fbx",
    "fbxBytes": 393244,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.298,
     0.737,
@@ -3767,7 +3767,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_giant_lizard.fbx",
    "fbxBytes": 425420,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.602,
     2.0,
@@ -3783,7 +3783,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_giant_octopus.fbx",
    "fbxBytes": 1042316,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.988,
     10.0,
@@ -3799,7 +3799,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_gilded_banshee.fbx",
    "fbxBytes": 393788,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.555,
     1.028,
@@ -3815,7 +3815,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_gilded_slime.fbx",
    "fbxBytes": 214668,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.342,
     0.328,
@@ -3831,7 +3831,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_gilded_spider.fbx",
    "fbxBytes": 432508,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.572,
     1.4,
@@ -3847,7 +3847,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_glacier_cube_slime.fbx",
    "fbxBytes": 418988,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.87,
     0.817,
@@ -3863,7 +3863,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_glacirra_the_white_silence.fbx",
    "fbxBytes": 1041868,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     128.007,
     80.0,
@@ -3879,7 +3879,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_glass_wraith.fbx",
    "fbxBytes": 406092,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.608,
     1.67,
@@ -3895,7 +3895,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_glassmaw_worm_of_the_endless_dune.fbx",
    "fbxBytes": 1005196,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     23.858,
     70.0,
@@ -3911,7 +3911,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_glowfin_angler.fbx",
    "fbxBytes": 632556,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.948,
     3.0,
@@ -3927,7 +3927,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_gnoll_raider.fbx",
    "fbxBytes": 429276,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.15,
     2.261,
@@ -3943,7 +3943,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_gnome.fbx",
    "fbxBytes": 414652,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.413,
     0.411,
@@ -3959,7 +3959,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin.fbx",
    "fbxBytes": 429052,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.917,
     0.498,
@@ -3975,7 +3975,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_archer.fbx",
    "fbxBytes": 429036,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.822,
     0.542,
@@ -3991,7 +3991,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_bomber.fbx",
    "fbxBytes": 428716,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.847,
     0.538,
@@ -4007,7 +4007,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_champion.fbx",
    "fbxBytes": 422652,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.098,
     0.997,
@@ -4023,7 +4023,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_champion_veteran.fbx",
    "fbxBytes": 672092,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.959,
     1.703,
@@ -4039,7 +4039,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_general.fbx",
    "fbxBytes": 428460,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.268,
     1.064,
@@ -4055,7 +4055,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_general_veteran.fbx",
    "fbxBytes": 682828,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.098,
     1.691,
@@ -4071,7 +4071,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_king.fbx",
    "fbxBytes": 704684,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.033,
     1.529,
@@ -4087,7 +4087,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_shaman.fbx",
    "fbxBytes": 430524,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.843,
     0.543,
@@ -4103,7 +4103,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_trapper.fbx",
    "fbxBytes": 428172,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.871,
     0.544,
@@ -4119,7 +4119,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_goblin_wolf_rider.fbx",
    "fbxBytes": 426604,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.842,
     0.537,
@@ -4135,7 +4135,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_gorgon_wyrm.fbx",
    "fbxBytes": 964892,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.93,
     14.0,
@@ -4151,7 +4151,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_grakkus_the_orc_disaster.fbx",
    "fbxBytes": 710940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     5.316,
     2.477,
@@ -4167,7 +4167,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_great_tengu_king.fbx",
    "fbxBytes": 621884,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.73,
     4.966,
@@ -4183,7 +4183,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_greater_arachne_matriarch.fbx",
    "fbxBytes": 1011308,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     11.328,
     12.8,
@@ -4199,7 +4199,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_greater_basilisk.fbx",
    "fbxBytes": 671548,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.132,
     6.401,
@@ -4215,7 +4215,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_greater_bubble_slime.fbx",
    "fbxBytes": 221484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.569,
     0.547,
@@ -4231,7 +4231,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_greater_cerberus.fbx",
    "fbxBytes": 1029420,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.294,
     8.001,
@@ -4247,7 +4247,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_greater_chimera.fbx",
    "fbxBytes": 696844,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     5.995,
     5.599,
@@ -4263,7 +4263,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_greater_core_sentinel.fbx",
    "fbxBytes": 680892,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.887,
     1.7,
@@ -4279,7 +4279,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_greater_demon.fbx",
    "fbxBytes": 695964,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.821,
     2.909,
@@ -4295,7 +4295,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_greater_fire_drake.fbx",
    "fbxBytes": 687196,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.599,
     4.801,
@@ -4311,7 +4311,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_greater_floor_tyrant.fbx",
    "fbxBytes": 1016860,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     16.266,
     8.22,
@@ -4327,7 +4327,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_greater_fox_spirit.fbx",
    "fbxBytes": 423228,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.532,
     1.601,
@@ -4343,7 +4343,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_greater_giant_ant.fbx",
    "fbxBytes": 425692,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.886,
     1.001,
@@ -4359,7 +4359,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_greater_gnome.fbx",
    "fbxBytes": 417516,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.73,
     0.616,
@@ -4375,7 +4375,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_greater_hive_tyrant.fbx",
    "fbxBytes": 998300,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     18.279,
     11.2,
@@ -4391,7 +4391,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_greater_hollow_mourner.fbx",
    "fbxBytes": 650812,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.001,
     0.973,
@@ -4407,7 +4407,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_greater_hornet_lancer.fbx",
    "fbxBytes": 392156,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.988,
     2.264,
@@ -4423,7 +4423,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_greater_iron_golem.fbx",
    "fbxBytes": 650204,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     6.072,
     2.716,
@@ -4439,7 +4439,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_greater_lantern_leech.fbx",
    "fbxBytes": 389692,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.343,
     1.0,
@@ -4455,7 +4455,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_greater_living_armor.fbx",
    "fbxBytes": 632812,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.762,
     1.605,
@@ -4471,7 +4471,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_greater_mud_doll.fbx",
    "fbxBytes": 401644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.844,
     0.612,
@@ -4487,7 +4487,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_greater_needle_wasp.fbx",
    "fbxBytes": 212124,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.049,
     0.607,
@@ -4503,7 +4503,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_greater_night_leviathan.fbx",
    "fbxBytes": 887084,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     16.529,
     48.0,
@@ -4519,7 +4519,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_greater_poison_slime.fbx",
    "fbxBytes": 419420,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.125,
     1.08,
@@ -4535,7 +4535,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_greater_sand_skink.fbx",
    "fbxBytes": 431276,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.251,
     0.8,
@@ -4551,7 +4551,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_greater_skeleton.fbx",
    "fbxBytes": 649852,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.026,
     1.103,
@@ -4567,7 +4567,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_greater_sky_whale.fbx",
    "fbxBytes": 908140,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     44.272,
     128.0,
@@ -4583,7 +4583,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_greater_starfall_wyrm.fbx",
    "fbxBytes": 1055212,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     153.57,
     95.995,
@@ -4599,7 +4599,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_greater_stone_golem.fbx",
    "fbxBytes": 679772,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.771,
     2.096,
@@ -4615,7 +4615,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_greater_umbral_reaper.fbx",
    "fbxBytes": 627532,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.0,
     3.035,
@@ -4631,7 +4631,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_greater_undine.fbx",
    "fbxBytes": 675916,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.537,
     0.757,
@@ -4647,7 +4647,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_greater_wererat.fbx",
    "fbxBytes": 430156,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.469,
     2.388,
@@ -4663,7 +4663,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_green_slime.fbx",
    "fbxBytes": 224700,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.455,
     0.438,
@@ -4679,7 +4679,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Gremlins/mon_gremlin.fbx",
    "fbxBytes": 438748,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.323,
     0.516,
@@ -4695,7 +4695,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Gremlins/mon_gremlin_king.fbx",
    "fbxBytes": 425772,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.603,
     1.002,
@@ -4711,7 +4711,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_griffon.fbx",
    "fbxBytes": 667820,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.639,
     3.0,
@@ -4727,7 +4727,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_grin_in_the_walls.fbx",
    "fbxBytes": 389068,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.097,
     1.262,
@@ -4743,7 +4743,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_grove_goblin.fbx",
    "fbxBytes": 425692,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.828,
     0.533,
@@ -4759,7 +4759,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_grove_goblin_trapper.fbx",
    "fbxBytes": 430140,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.909,
     0.491,
@@ -4775,7 +4775,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_grove_werewolf.fbx",
    "fbxBytes": 437548,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.332,
     1.858,
@@ -4791,7 +4791,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_grukk_goblin_chief_of_hollowpine.fbx",
    "fbxBytes": 428140,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.371,
     1.159,
@@ -4807,7 +4807,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_harpy.fbx",
    "fbxBytes": 400844,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.784,
     1.46,
@@ -4823,7 +4823,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_hatchling.fbx",
    "fbxBytes": 234140,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.8,
     0.5,
@@ -4839,7 +4839,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_headless_rider.fbx",
    "fbxBytes": 679420,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.644,
     0.716,
@@ -4855,7 +4855,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_hellhound.fbx",
    "fbxBytes": 440284,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.395,
     1.5,
@@ -4871,7 +4871,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_hellmarch_charmfiend.fbx",
    "fbxBytes": 439932,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.957,
     1.38,
@@ -4887,7 +4887,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_highwayman_captain.fbx",
    "fbxBytes": 408140,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.965,
     1.093,
@@ -4903,7 +4903,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_hill_giant.fbx",
    "fbxBytes": 699756,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.122,
     3.643,
@@ -4919,7 +4919,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_hippogriff.fbx",
    "fbxBytes": 675724,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.398,
     2.8,
@@ -4935,7 +4935,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_hive_mother_of_the_abyss.fbx",
    "fbxBytes": 964892,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     55.66,
     65.642,
@@ -4951,7 +4951,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_hive_tyrant.fbx",
    "fbxBytes": 688556,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     11.647,
     7.0,
@@ -4967,7 +4967,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_hobgoblin.fbx",
    "fbxBytes": 427388,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.984,
     0.569,
@@ -4983,7 +4983,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_hollow_mourner.fbx",
    "fbxBytes": 409644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.57,
     0.584,
@@ -4999,7 +4999,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_horned_rabbit.fbx",
    "fbxBytes": 229132,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.13,
     0.4,
@@ -5015,7 +5015,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_hornet_lancer.fbx",
    "fbxBytes": 398188,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.384,
     1.373,
@@ -5031,7 +5031,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_hunger_colossus.fbx",
    "fbxBytes": 986300,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     34.214,
     25.046,
@@ -5047,7 +5047,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_hydra.fbx",
    "fbxBytes": 987628,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.264,
     9.0,
@@ -5063,7 +5063,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_ifrit.fbx",
    "fbxBytes": 644028,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.111,
     4.593,
@@ -5079,7 +5079,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_ignivar_the_ember_throne.fbx",
    "fbxBytes": 1054012,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     127.975,
     79.996,
@@ -5095,7 +5095,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_ilyanthe_the_moon_harvester.fbx",
    "fbxBytes": 623484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.67,
     5.486,
@@ -5111,7 +5111,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_imp.fbx",
    "fbxBytes": 413660,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.142,
     0.601,
@@ -5127,7 +5127,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_inquisitor.fbx",
    "fbxBytes": 425804,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.956,
     0.633,
@@ -5143,7 +5143,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_iron_centipede.fbx",
    "fbxBytes": 654524,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.129,
     6.0,
@@ -5159,7 +5159,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_iron_golem.fbx",
    "fbxBytes": 674236,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.824,
     1.585,
@@ -5175,7 +5175,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_iron_prismatic_slime_sovereign.fbx",
    "fbxBytes": 985596,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.974,
     8.515,
@@ -5191,7 +5191,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_jackalope.fbx",
    "fbxBytes": 225820,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.156,
     0.4,
@@ -5207,7 +5207,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_kaelumbra_the_twilight_arbiter.fbx",
    "fbxBytes": 1049484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     240.013,
     150.0,
@@ -5223,7 +5223,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_kijin_warrior.fbx",
    "fbxBytes": 427804,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.34,
     1.127,
@@ -5239,7 +5239,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_killer_ant.fbx",
    "fbxBytes": 424012,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.887,
     1.0,
@@ -5255,7 +5255,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_king_slime.fbx",
    "fbxBytes": 686380,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.353,
     3.22,
@@ -5271,7 +5271,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_miner.fbx",
    "fbxBytes": 428844,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.553,
     1.084,
@@ -5287,7 +5287,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_packleader.fbx",
    "fbxBytes": 416940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.74,
     1.506,
@@ -5303,7 +5303,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_scavenger.fbx",
    "fbxBytes": 431740,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.551,
     1.226,
@@ -5319,7 +5319,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_scavenger_veteran.fbx",
    "fbxBytes": 414060,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.973,
     1.779,
@@ -5335,7 +5335,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_shaman.fbx",
    "fbxBytes": 430380,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.56,
     1.205,
@@ -5351,7 +5351,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_sneak.fbx",
    "fbxBytes": 429484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.491,
     1.084,
@@ -5367,7 +5367,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_trapmaster.fbx",
    "fbxBytes": 426668,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.608,
     1.364,
@@ -5383,7 +5383,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_tunnel_queen.fbx",
    "fbxBytes": 430908,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.984,
     2.186,
@@ -5399,7 +5399,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_tunnel_queen_veteran.fbx",
    "fbxBytes": 685580,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.812,
     3.545,
@@ -5415,7 +5415,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_warlord.fbx",
    "fbxBytes": 426092,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.847,
     1.735,
@@ -5431,7 +5431,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_kobold_warlord_veteran.fbx",
    "fbxBytes": 422940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.376,
     2.418,
@@ -5447,7 +5447,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_kraken_spawn.fbx",
    "fbxBytes": 1034172,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     24.97,
     25.0,
@@ -5463,7 +5463,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_krakenmother_ys_queen_of_the_wreck_tide.fbx",
    "fbxBytes": 1023532,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     39.953,
     40.0,
@@ -5479,7 +5479,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_kurogane_the_oni_warlord.fbx",
    "fbxBytes": 685260,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.586,
     3.667,
@@ -5495,7 +5495,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_labyrinth_hound.fbx",
    "fbxBytes": 427260,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.376,
     1.4,
@@ -5511,7 +5511,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_labyrinth_minotaur.fbx",
    "fbxBytes": 709404,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.747,
     4.216,
@@ -5527,7 +5527,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Serpentfolk/mon_lamia.fbx",
    "fbxBytes": 684028,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.487,
     3.5,
@@ -5543,7 +5543,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_lantern_ghost.fbx",
    "fbxBytes": 395244,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.436,
     0.468,
@@ -5559,7 +5559,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_lantern_leech.fbx",
    "fbxBytes": 397436,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.206,
     0.6,
@@ -5575,7 +5575,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_lantern_moth.fbx",
    "fbxBytes": 213148,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.613,
     0.29,
@@ -5591,7 +5591,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_lesser_demon.fbx",
    "fbxBytes": 426796,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.148,
     1.042,
@@ -5607,7 +5607,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_leviathan.fbx",
    "fbxBytes": 956284,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     214.881,
     600.0,
@@ -5623,7 +5623,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_leviathan_young.fbx",
    "fbxBytes": 952188,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     21.488,
     60.0,
@@ -5639,7 +5639,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_lich.fbx",
    "fbxBytes": 395036,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.63,
     1.719,
@@ -5655,7 +5655,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_lich_emperor.fbx",
    "fbxBytes": 654476,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.543,
     1.589,
@@ -5671,7 +5671,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_living_armor.fbx",
    "fbxBytes": 408764,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.987,
     0.938,
@@ -5687,7 +5687,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_lizardman.fbx",
    "fbxBytes": 433676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.113,
     1.707,
@@ -5703,7 +5703,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_long_neck_lady.fbx",
    "fbxBytes": 410428,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.353,
     1.695,
@@ -5719,7 +5719,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_lumen_eater_the_abyss_angler.fbx",
    "fbxBytes": 950012,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.865,
     12.0,
@@ -5735,7 +5735,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_man_eater_plant.fbx",
    "fbxBytes": 650444,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.979,
     1.19,
@@ -5751,7 +5751,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_mana_fox.fbx",
    "fbxBytes": 428796,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.183,
     0.6,
@@ -5767,7 +5767,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_mandrake.fbx",
    "fbxBytes": 224012,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.219,
     0.129,
@@ -5783,7 +5783,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_mansacor_the_gold_eating_manticore.fbx",
    "fbxBytes": 703436,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.785,
     5.0,
@@ -5799,7 +5799,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_manticore.fbx",
    "fbxBytes": 701900,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.881,
     3.0,
@@ -5815,7 +5815,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_maze_weaver.fbx",
    "fbxBytes": 687020,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.383,
     2.999,
@@ -5831,7 +5831,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_meadow_armor_beetle.fbx",
    "fbxBytes": 427084,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.049,
     1.201,
@@ -5847,7 +5847,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_meadow_dire_wolf.fbx",
    "fbxBytes": 435372,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.501,
     2.0,
@@ -5863,7 +5863,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_meadow_goblin.fbx",
    "fbxBytes": 425708,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.86,
     0.54,
@@ -5879,7 +5879,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_meadow_highwayman_captain.fbx",
    "fbxBytes": 423772,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.96,
     0.839,
@@ -5895,7 +5895,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_meadow_orc_berserker.fbx",
    "fbxBytes": 420876,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.382,
     1.091,
@@ -5911,7 +5911,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_meadow_orc_grunt.fbx",
    "fbxBytes": 426252,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.265,
     0.93,
@@ -5927,7 +5927,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_meadow_orc_lord.fbx",
    "fbxBytes": 666876,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.757,
     1.464,
@@ -5943,7 +5943,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_meadow_slime.fbx",
    "fbxBytes": 224908,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.455,
     0.438,
@@ -5959,7 +5959,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_merfolk_warden.fbx",
    "fbxBytes": 431516,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.369,
     2.2,
@@ -5975,7 +5975,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_metal_slime.fbx",
    "fbxBytes": 224556,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.342,
     0.328,
@@ -5991,7 +5991,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_mimic.fbx",
    "fbxBytes": 388252,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.097,
     1.264,
@@ -6007,7 +6007,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_mimic_king.fbx",
    "fbxBytes": 632652,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     6.582,
     7.597,
@@ -6023,7 +6023,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_mimic_slime.fbx",
    "fbxBytes": 417372,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.125,
     1.08,
@@ -6039,7 +6039,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_minotaur.fbx",
    "fbxBytes": 705468,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.314,
     2.995,
@@ -6055,7 +6055,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_mirror_shade.fbx",
    "fbxBytes": 414476,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.956,
     1.046,
@@ -6071,7 +6071,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_mithril_colossus.fbx",
    "fbxBytes": 958620,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     47.799,
     19.811,
@@ -6087,7 +6087,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_moon_archer.fbx",
    "fbxBytes": 410972,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.306,
     1.303,
@@ -6103,7 +6103,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_moon_beast.fbx",
    "fbxBytes": 709692,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.666,
     2.368,
@@ -6119,7 +6119,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_moon_hare.fbx",
    "fbxBytes": 227516,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.162,
     0.5,
@@ -6135,7 +6135,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_morvane_vanguard_of_the_overlord.fbx",
    "fbxBytes": 686348,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.324,
     1.097,
@@ -6151,7 +6151,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_moss_hobgoblin.fbx",
    "fbxBytes": 421404,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.983,
     0.574,
@@ -6167,7 +6167,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_moss_kitten.fbx",
    "fbxBytes": 222556,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.135,
     0.4,
@@ -6183,7 +6183,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_moss_slime.fbx",
    "fbxBytes": 213852,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.594,
     0.54,
@@ -6199,7 +6199,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_moss_tortoise.fbx",
    "fbxBytes": 404268,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.438,
     0.8,
@@ -6215,7 +6215,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_mother_webcrawler_terror_of_the_small.fbx",
    "fbxBytes": 432108,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.347,
     1.201,
@@ -6231,7 +6231,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_mud_doll.fbx",
    "fbxBytes": 399580,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.459,
     0.363,
@@ -6247,7 +6247,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_mud_hellhound.fbx",
    "fbxBytes": 437644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.39,
     1.5,
@@ -6263,7 +6263,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_mycelia_the_spore_lord.fbx",
    "fbxBytes": 654268,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.746,
     3.218,
@@ -6279,7 +6279,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Serpentfolk/mon_naga_priestess.fbx",
    "fbxBytes": 683164,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.843,
     4.0,
@@ -6295,7 +6295,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Serpentfolk/mon_naga_warrior.fbx",
    "fbxBytes": 709884,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.91,
     4.0,
@@ -6311,7 +6311,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_nameless_abomination.fbx",
    "fbxBytes": 1015724,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     50.661,
     40.197,
@@ -6327,7 +6327,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_needle_wasp.fbx",
    "fbxBytes": 217644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.591,
     0.343,
@@ -6343,7 +6343,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_night_leviathan.fbx",
    "fbxBytes": 951756,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     10.331,
     30.0,
@@ -6359,7 +6359,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_night_sabretooth_king.fbx",
    "fbxBytes": 696780,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.669,
     3.201,
@@ -6375,7 +6375,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Serpentfolk/mon_night_serpent_empress.fbx",
    "fbxBytes": 1023948,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     13.207,
     11.999,
@@ -6391,7 +6391,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_night_silver_fenrir.fbx",
    "fbxBytes": 714076,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.761,
     6.0,
@@ -6407,7 +6407,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_night_slime.fbx",
    "fbxBytes": 222556,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.455,
     0.526,
@@ -6423,7 +6423,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_nightmare_steed.fbx",
    "fbxBytes": 716332,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.522,
     2.5,
@@ -6439,7 +6439,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_nine_tailed_vixen_queen.fbx",
    "fbxBytes": 1035628,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.758,
     8.001,
@@ -6455,7 +6455,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_no_life_king.fbx",
    "fbxBytes": 664940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.985,
     1.034,
@@ -6471,7 +6471,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_nue.fbx",
    "fbxBytes": 707708,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.716,
     3.0,
@@ -6487,7 +6487,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_nythraxa_the_duskwyrm.fbx",
    "fbxBytes": 1046108,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     240.013,
     150.0,
@@ -6503,7 +6503,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_ogre.fbx",
    "fbxBytes": 710060,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.565,
     2.687,
@@ -6519,7 +6519,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_oni.fbx",
    "fbxBytes": 688108,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.661,
     2.784,
@@ -6535,7 +6535,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_oni_warlord.fbx",
    "fbxBytes": 707100,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.683,
     3.679,
@@ -6551,7 +6551,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_orc_berserker.fbx",
    "fbxBytes": 428748,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.487,
     0.859,
@@ -6567,7 +6567,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_orc_disaster.fbx",
    "fbxBytes": 697948,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.764,
     2.405,
@@ -6583,7 +6583,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_orc_grunt.fbx",
    "fbxBytes": 424300,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.261,
     0.99,
@@ -6599,7 +6599,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_orc_lord.fbx",
    "fbxBytes": 663660,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.743,
     1.46,
@@ -6615,7 +6615,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_orc_warrior.fbx",
    "fbxBytes": 419948,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.426,
     1.197,
@@ -6631,7 +6631,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_owlbear.fbx",
    "fbxBytes": 712108,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.093,
     2.6,
@@ -6647,7 +6647,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_pale_herald.fbx",
    "fbxBytes": 665676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.062,
     1.65,
@@ -6663,7 +6663,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_phantom_abyss_slime.fbx",
    "fbxBytes": 671388,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.499,
     5.113,
@@ -6679,7 +6679,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_phantom_abyssal_kraken_queen.fbx",
    "fbxBytes": 1038924,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     163.494,
     199.986,
@@ -6695,7 +6695,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_phantom_bandit_bear.fbx",
    "fbxBytes": 429980,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.851,
     2.2,
@@ -6711,7 +6711,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_phantom_behemoth_ascendant.fbx",
    "fbxBytes": 1015692,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     16.804,
     39.998,
@@ -6727,7 +6727,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_phantom_crimson_choir_seraph.fbx",
    "fbxBytes": 600044,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.955,
     3.772,
@@ -6743,7 +6743,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_phantom_cube_slime.fbx",
    "fbxBytes": 411868,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.9,
     1.035,
@@ -6759,7 +6759,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_phantom_death_knight.fbx",
    "fbxBytes": 391820,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.87,
     1.387,
@@ -6775,7 +6775,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_phantom_dire_wolf.fbx",
    "fbxBytes": 435276,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.501,
     2.0,
@@ -6791,7 +6791,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_phantom_fenrir_blooded_lord.fbx",
    "fbxBytes": 710284,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.243,
     3.045,
@@ -6807,7 +6807,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_phantom_firefly_swarm.fbx",
    "fbxBytes": 207708,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.041,
     0.05,
@@ -6823,7 +6823,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_phantom_glowfin_angler.fbx",
    "fbxBytes": 659452,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.802,
     3.0,
@@ -6839,7 +6839,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_phantom_goblin_archer.fbx",
    "fbxBytes": 429628,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.867,
     0.787,
@@ -6855,7 +6855,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_phantom_goblin_wolf_rider.fbx",
    "fbxBytes": 429212,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.828,
     0.747,
@@ -6871,7 +6871,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_phantom_harpy.fbx",
    "fbxBytes": 399724,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.789,
     1.952,
@@ -6887,7 +6887,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_phantom_ifrit.fbx",
    "fbxBytes": 624508,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.637,
     3.872,
@@ -6903,7 +6903,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_phantom_jackalope.fbx",
    "fbxBytes": 226748,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.128,
     0.4,
@@ -6919,7 +6919,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_phantom_kobold_scavenger.fbx",
    "fbxBytes": 419404,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.558,
     1.073,
@@ -6935,7 +6935,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_phantom_kobold_sneak.fbx",
    "fbxBytes": 423644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.498,
     0.944,
@@ -6951,7 +6951,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_phantom_lantern_ghost.fbx",
    "fbxBytes": 381004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.486,
     0.517,
@@ -6967,7 +6967,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_phantom_leviathan_young.fbx",
    "fbxBytes": 945612,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     16.868,
     60.0,
@@ -6983,7 +6983,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_phantom_moon_beast.fbx",
    "fbxBytes": 707356,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.708,
     2.516,
@@ -6999,7 +6999,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_phantom_moon_hare.fbx",
    "fbxBytes": 226332,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.132,
     0.5,
@@ -7015,7 +7015,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_phantom_nightmare_steed.fbx",
    "fbxBytes": 722748,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.538,
     2.5,
@@ -7031,7 +7031,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_phantom_nine_tailed_vixen_queen.fbx",
    "fbxBytes": 1030076,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.758,
     8.001,
@@ -7047,7 +7047,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_phantom_nue.fbx",
    "fbxBytes": 697196,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.703,
     3.0,
@@ -7063,7 +7063,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_phantom_pale_herald.fbx",
    "fbxBytes": 664092,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.118,
     4.931,
@@ -7079,7 +7079,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_phantom_salamander.fbx",
    "fbxBytes": 430828,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.449,
     1.6,
@@ -7095,7 +7095,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_phantom_skinwalker_mimic.fbx",
    "fbxBytes": 404620,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.438,
     2.73,
@@ -7111,7 +7111,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_phantom_sphinx.fbx",
    "fbxBytes": 680508,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.157,
     6.002,
@@ -7127,7 +7127,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_phantom_sylph.fbx",
    "fbxBytes": 405212,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.796,
     0.871,
@@ -7143,7 +7143,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_phantom_the_many_mouthed.fbx",
    "fbxBytes": 647468,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     5.358,
     6.076,
@@ -7159,7 +7159,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_phantom_thunderhorn_elk.fbx",
    "fbxBytes": 699868,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.649,
     2.8,
@@ -7175,7 +7175,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_phantom_walking_mushroom.fbx",
    "fbxBytes": 405500,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.447,
     0.484,
@@ -7191,7 +7191,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_phantom_werebear.fbx",
    "fbxBytes": 693932,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.487,
     1.97,
@@ -7207,7 +7207,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_phantom_wild_boar.fbx",
    "fbxBytes": 435580,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.49,
     1.4,
@@ -7223,7 +7223,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_phoenix.fbx",
    "fbxBytes": 645820,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.981,
     5.437,
@@ -7239,7 +7239,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_piranha_swarm.fbx",
    "fbxBytes": 208940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.239,
     0.2,
@@ -7255,7 +7255,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_pixie.fbx",
    "fbxBytes": 202028,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.449,
     0.207,
@@ -7271,7 +7271,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_poison_slime.fbx",
    "fbxBytes": 417996,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.675,
     0.648,
@@ -7287,7 +7287,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_primeval_titan_kin.fbx",
    "fbxBytes": 1029084,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     45.528,
     21.974,
@@ -7303,7 +7303,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_primordial_ooze.fbx",
    "fbxBytes": 997980,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     44.992,
     43.219,
@@ -7319,7 +7319,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_prismatic_slime_sovereign.fbx",
    "fbxBytes": 1007820,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.94,
     8.588,
@@ -7335,7 +7335,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_puffcap_mushroom.fbx",
    "fbxBytes": 216412,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.374,
     0.324,
@@ -7351,7 +7351,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_qilin.fbx",
    "fbxBytes": 709004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.74,
     3.001,
@@ -7367,7 +7367,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_quakeback_the_earthshaker_behemoth.fbx",
    "fbxBytes": 997484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.247,
     20.003,
@@ -7383,7 +7383,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_queen_ant.fbx",
    "fbxBytes": 694508,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.111,
     3.5,
@@ -7399,7 +7399,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_queen_s_guard.fbx",
    "fbxBytes": 425260,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.812,
     1.999,
@@ -7415,7 +7415,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_radiant_centipede.fbx",
    "fbxBytes": 663356,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.129,
     6.0,
@@ -7431,7 +7431,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_radiant_killer_ant.fbx",
    "fbxBytes": 424028,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.881,
     1.001,
@@ -7447,7 +7447,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_radiant_oni_warlord.fbx",
    "fbxBytes": 699724,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.691,
     3.68,
@@ -7463,7 +7463,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_radiant_wolf.fbx",
    "fbxBytes": 434892,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.299,
     1.2,
@@ -7479,7 +7479,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_raikaru_the_storm_roc.fbx",
    "fbxBytes": 980028,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     17.265,
     43.302,
@@ -7495,7 +7495,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_rain_hunger_colossus.fbx",
    "fbxBytes": 988444,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     34.311,
     25.117,
@@ -7511,7 +7511,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_rainbow_koi.fbx",
    "fbxBytes": 212636,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.178,
     0.5,
@@ -7527,7 +7527,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_red_slime.fbx",
    "fbxBytes": 223724,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.563,
     0.54,
@@ -7543,7 +7543,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_reef_crab.fbx",
    "fbxBytes": 430876,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.905,
     1.001,
@@ -7559,7 +7559,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_reef_octopus.fbx",
    "fbxBytes": 1049148,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.988,
     10.0,
@@ -7575,7 +7575,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_rime_fluffcap_sheep.fbx",
    "fbxBytes": 440716,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.407,
     1.0,
@@ -7591,7 +7591,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_rime_hatchling.fbx",
    "fbxBytes": 234540,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.8,
     0.5,
@@ -7607,7 +7607,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_rime_ogre.fbx",
    "fbxBytes": 711996,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.555,
     2.677,
@@ -7623,7 +7623,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_rime_wyvern.fbx",
    "fbxBytes": 1049676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     13.121,
     8.001,
@@ -7639,7 +7639,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_river_imp.fbx",
    "fbxBytes": 417276,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.524,
     0.873,
@@ -7655,7 +7655,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_roc.fbx",
    "fbxBytes": 980924,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     14.876,
     36.558,
@@ -7671,7 +7671,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_rogue_knight.fbx",
    "fbxBytes": 423484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.067,
     0.929,
@@ -7687,7 +7687,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_rogue_mage.fbx",
    "fbxBytes": 414972,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.9,
     0.849,
@@ -7703,7 +7703,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_rot_demon_knight.fbx",
    "fbxBytes": 647644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.343,
     1.189,
@@ -7719,7 +7719,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_rot_vampire.fbx",
    "fbxBytes": 392892,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.613,
     0.689,
@@ -7735,7 +7735,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_rot_vampire_lord.fbx",
    "fbxBytes": 412652,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.756,
     0.853,
@@ -7751,7 +7751,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_ruin_abyss_slime.fbx",
    "fbxBytes": 684668,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.499,
     4.322,
@@ -7767,7 +7767,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_ruin_goblin_bomber.fbx",
    "fbxBytes": 427500,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.828,
     0.477,
@@ -7783,7 +7783,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_ruin_goblin_shaman.fbx",
    "fbxBytes": 430540,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.741,
     0.543,
@@ -7799,7 +7799,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_ruin_great_tengu_king.fbx",
    "fbxBytes": 621996,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.723,
     4.976,
@@ -7815,7 +7815,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Gremlins/mon_ruin_gremlin_king.fbx",
    "fbxBytes": 429068,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.599,
     1.06,
@@ -7831,7 +7831,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_ruin_hound.fbx",
    "fbxBytes": 427052,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.373,
     1.4,
@@ -7847,7 +7847,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_ruin_kobold_miner.fbx",
    "fbxBytes": 430540,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.555,
     1.076,
@@ -7863,7 +7863,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_ruin_ooze.fbx",
    "fbxBytes": 417164,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.687,
     1.621,
@@ -7879,7 +7879,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_ruin_vesper_shard_thrall.fbx",
    "fbxBytes": 421052,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.227,
     0.564,
@@ -7895,7 +7895,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_ruin_wall_stalker.fbx",
    "fbxBytes": 405676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.37,
     1.995,
@@ -7911,7 +7911,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Gremlins/mon_saboteur_gremlin.fbx",
    "fbxBytes": 427036,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.362,
     0.648,
@@ -7927,7 +7927,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_sabretooth_king.fbx",
    "fbxBytes": 700364,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.673,
     3.201,
@@ -7943,7 +7943,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_sahuagin.fbx",
    "fbxBytes": 426172,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.04,
     1.725,
@@ -7959,7 +7959,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_salamander.fbx",
    "fbxBytes": 430172,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.449,
     1.6,
@@ -7975,7 +7975,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_salamander_spirit.fbx",
    "fbxBytes": 405996,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.269,
     1.0,
@@ -7991,7 +7991,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_sand_skink.fbx",
    "fbxBytes": 224188,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.151,
     0.5,
@@ -8007,7 +8007,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Sandborne/mon_sandworm.fbx",
    "fbxBytes": 1005644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     13.788,
     40.0,
@@ -8023,7 +8023,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_satyr_reveler.fbx",
    "fbxBytes": 434940,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.895,
     1.297,
@@ -8039,7 +8039,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_scarab_swarm.fbx",
    "fbxBytes": 203132,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.049,
     0.05,
@@ -8055,7 +8055,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_scorpion_rider.fbx",
    "fbxBytes": 707020,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.362,
     3.326,
@@ -8071,7 +8071,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_sea_serpent.fbx",
    "fbxBytes": 999644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.258,
     20.0,
@@ -8087,7 +8087,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Serpentfolk/mon_serpent_empress.fbx",
    "fbxBytes": 1025500,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.526,
     11.999,
@@ -8103,7 +8103,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Centaurs & Taurs/mon_shade_centaur_scout.fbx",
    "fbxBytes": 441260,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.146,
     2.661,
@@ -8119,7 +8119,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_shade_hound.fbx",
    "fbxBytes": 424284,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.35,
     1.4,
@@ -8135,7 +8135,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_shade_knight.fbx",
    "fbxBytes": 406844,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.162,
     1.091,
@@ -8151,7 +8151,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_shade_kobold_warlord.fbx",
    "fbxBytes": 420092,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.843,
     1.62,
@@ -8167,7 +8167,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_shadow_wisp.fbx",
    "fbxBytes": 209276,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.338,
     0.37,
@@ -8183,7 +8183,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_silver_fenrir.fbx",
    "fbxBytes": 714316,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.768,
     6.0,
@@ -8199,7 +8199,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_simurrah.fbx",
    "fbxBytes": 989308,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.93,
     18.038,
@@ -8215,7 +8215,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_siren.fbx",
    "fbxBytes": 432364,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.422,
     2.0,
@@ -8231,7 +8231,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_skarn_the_fire_giant_warlord.fbx",
    "fbxBytes": 1058924,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.928,
     7.685,
@@ -8247,7 +8247,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_skeleton.fbx",
    "fbxBytes": 404092,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.584,
     0.654,
@@ -8263,7 +8263,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_skeleton_knight.fbx",
    "fbxBytes": 401676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.746,
     0.964,
@@ -8279,7 +8279,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_skinchanger.fbx",
    "fbxBytes": 431276,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.464,
     2.015,
@@ -8295,7 +8295,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_skinwalker_mimic.fbx",
    "fbxBytes": 398620,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.116,
     2.157,
@@ -8311,7 +8311,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_sky_arachne_matriarch.fbx",
    "fbxBytes": 1014188,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.037,
     8.0,
@@ -8327,7 +8327,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_sky_mimic_slime.fbx",
    "fbxBytes": 420668,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.125,
     1.287,
@@ -8343,7 +8343,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_sky_snowmole.fbx",
    "fbxBytes": 222588,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.113,
     0.4,
@@ -8359,7 +8359,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_sky_whale.fbx",
    "fbxBytes": 940972,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     27.518,
     80.0,
@@ -8375,7 +8375,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_slaver.fbx",
    "fbxBytes": 417916,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.006,
     0.879,
@@ -8391,7 +8391,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_smiling_scarecrow.fbx",
    "fbxBytes": 409980,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.0,
     0.849,
@@ -8407,7 +8407,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_snow_kobold_sneak.fbx",
    "fbxBytes": 428332,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.474,
     1.027,
@@ -8423,7 +8423,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Familiars & Gentle Creatures/mon_snowmole.fbx",
    "fbxBytes": 223180,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.126,
     0.4,
@@ -8439,7 +8439,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_solvoryn_the_dawnwyrm.fbx",
    "fbxBytes": 1013596,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     315.767,
     150.0,
@@ -8455,7 +8455,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_sphinx.fbx",
    "fbxBytes": 705724,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     6.296,
     5.998,
@@ -8471,7 +8471,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_spirit_king.fbx",
    "fbxBytes": 638380,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.171,
     2.528,
@@ -8487,7 +8487,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_spore_lord.fbx",
    "fbxBytes": 646156,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.258,
     1.93,
@@ -8503,7 +8503,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_starfall_wyrm.fbx",
    "fbxBytes": 1052012,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     95.981,
     59.997,
@@ -8519,7 +8519,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_starmetal_colossus.fbx",
    "fbxBytes": 974588,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     114.9,
     39.634,
@@ -8535,7 +8535,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_steppe_behemoth_calf.fbx",
    "fbxBytes": 692652,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.828,
     4.0,
@@ -8551,7 +8551,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_steppe_fenrir_pup.fbx",
    "fbxBytes": 440204,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.446,
     1.501,
@@ -8567,7 +8567,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_stone_golem.fbx",
    "fbxBytes": 685340,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.875,
     1.431,
@@ -8583,7 +8583,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_storm_djinn.fbx",
    "fbxBytes": 642684,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.061,
     3.338,
@@ -8599,7 +8599,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_storm_grin_in_the_walls.fbx",
    "fbxBytes": 381468,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.097,
     1.266,
@@ -8615,7 +8615,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_storm_slime.fbx",
    "fbxBytes": 417948,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.35,
     1.297,
@@ -8631,7 +8631,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_storm_wisp.fbx",
    "fbxBytes": 211852,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.23,
     0.25,
@@ -8647,7 +8647,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_swamp_toad.fbx",
    "fbxBytes": 223612,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.294,
     0.5,
@@ -8663,7 +8663,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_sylph.fbx",
    "fbxBytes": 417692,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.795,
     0.847,
@@ -8679,7 +8679,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_syndicate_blade.fbx",
    "fbxBytes": 414428,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.962,
     1.084,
@@ -8695,7 +8695,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_syndicate_blade_veteran.fbx",
    "fbxBytes": 667884,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.685,
     1.843,
@@ -8711,7 +8711,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_taurgrim_the_maze_king.fbx",
    "fbxBytes": 716444,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.342,
     5.621,
@@ -8727,7 +8727,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_tengu.fbx",
    "fbxBytes": 384332,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.908,
     1.657,
@@ -8743,7 +8743,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_terragon_the_mountain_that_breathes.fbx",
    "fbxBytes": 1028828,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3200.171,
     2000.0,
@@ -8759,7 +8759,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_the_briar_king_lord_of_the_winter_court.fbx",
    "fbxBytes": 624156,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.707,
     1.921,
@@ -8775,7 +8775,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_the_colossus_of_sunscar_walker_of_the_dunes.fbx",
    "fbxBytes": 987948,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     57.906,
     21.446,
@@ -8791,7 +8791,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_the_drowned_choir_sirens_of_the_canals.fbx",
    "fbxBytes": 429308,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.422,
     2.0,
@@ -8807,7 +8807,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_the_gentle_warden_keeper_of_ashira.fbx",
    "fbxBytes": 401004,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.037,
     2.347,
@@ -8823,7 +8823,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_the_hollow_abbot_choir_of_silence.fbx",
    "fbxBytes": 380300,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.597,
     1.692,
@@ -8839,7 +8839,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_the_hollow_bride_matriarch_of_the_long_necks.fbx",
    "fbxBytes": 398652,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.244,
     2.209,
@@ -8855,7 +8855,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_the_mad_magician_of_aurumdeep_sinker_of_kingdoms.fbx",
    "fbxBytes": 398060,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.694,
     1.051,
@@ -8871,7 +8871,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_the_many_mouthed.fbx",
    "fbxBytes": 657452,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.677,
     4.149,
@@ -8887,7 +8887,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_the_nameless_tide_a_serpent_without_a_name.fbx",
    "fbxBytes": 999612,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     10.901,
     30.0,
@@ -8903,7 +8903,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_the_nightmother_queen_of_the_nightshifters.fbx",
    "fbxBytes": 416668,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.731,
     1.851,
@@ -8919,7 +8919,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_the_tithe_colossus_hunger_of_the_foundation_stones.fbx",
    "fbxBytes": 682764,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     6.797,
     3.072,
@@ -8935,7 +8935,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_thorn_fenrir_pup.fbx",
    "fbxBytes": 434652,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.448,
     1.501,
@@ -8951,7 +8951,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_thorn_imp.fbx",
    "fbxBytes": 399436,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.144,
     0.604,
@@ -8967,7 +8967,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_thorn_killer_ant.fbx",
    "fbxBytes": 418076,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.894,
     1.001,
@@ -8983,7 +8983,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_thornvine.fbx",
    "fbxBytes": 653532,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.176,
     1.269,
@@ -8999,7 +8999,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_thousand_eyed_watcher.fbx",
    "fbxBytes": 641340,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     5.026,
     5.348,
@@ -9015,7 +9015,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_thrakka_sabretooth_khan_of_the_steppe_horde.fbx",
    "fbxBytes": 699484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.84,
     4.001,
@@ -9031,7 +9031,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_thunder_drake.fbx",
    "fbxBytes": 678508,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.903,
     3.0,
@@ -9047,7 +9047,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_thunder_fenrir_blooded_lord.fbx",
    "fbxBytes": 708924,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.214,
     3.397,
@@ -9063,7 +9063,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_thunder_floor_crawler.fbx",
    "fbxBytes": 417212,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.247,
     0.8,
@@ -9079,7 +9079,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_thunder_worldroot_behemoth.fbx",
    "fbxBytes": 983180,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     53.798,
     37.645,
@@ -9095,7 +9095,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_thunderbird.fbx",
    "fbxBytes": 981612,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.858,
     6.982,
@@ -9111,7 +9111,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_thunderhorn_elk.fbx",
    "fbxBytes": 704700,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.776,
     2.8,
@@ -9127,7 +9127,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_tide_arachne.fbx",
    "fbxBytes": 702572,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.368,
     3.0,
@@ -9143,7 +9143,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_tide_bandit.fbx",
    "fbxBytes": 418876,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.972,
     1.095,
@@ -9159,7 +9159,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_tide_banshee.fbx",
    "fbxBytes": 383644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.437,
     1.536,
@@ -9175,7 +9175,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_tide_elder_treant.fbx",
    "fbxBytes": 969884,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     8.118,
     5.782,
@@ -9191,7 +9191,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_tide_starmetal_colossus.fbx",
    "fbxBytes": 961532,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     115.022,
     41.258,
@@ -9207,7 +9207,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_tide_thunderbird.fbx",
    "fbxBytes": 977372,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.98,
     9.844,
@@ -9223,7 +9223,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_titan_of_the_first_age.fbx",
    "fbxBytes": 1007804,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     478.646,
     183.461,
@@ -9239,7 +9239,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_titan_remnant.fbx",
    "fbxBytes": 1016316,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     340.499,
     161.421,
@@ -9255,7 +9255,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_treant_sapling.fbx",
    "fbxBytes": 399644,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.342,
     0.923,
@@ -9271,7 +9271,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_troll.fbx",
    "fbxBytes": 694748,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.119,
     1.889,
@@ -9287,7 +9287,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_tunnel_centipede.fbx",
    "fbxBytes": 668828,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.129,
     6.0,
@@ -9303,7 +9303,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_ukhu_tal_stone_giant_of_the_first_making.fbx",
    "fbxBytes": 1025980,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     28.52,
     14.087,
@@ -9319,7 +9319,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_umbrael_the_hollow_star.fbx",
    "fbxBytes": 1036732,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     160.009,
     100.0,
@@ -9335,7 +9335,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_umbral_reaper.fbx",
    "fbxBytes": 631884,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.875,
     1.897,
@@ -9351,7 +9351,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_umbrella_spirit.fbx",
    "fbxBytes": 402380,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.5,
     0.569,
@@ -9367,7 +9367,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_undine.fbx",
    "fbxBytes": 419196,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.851,
     0.437,
@@ -9383,7 +9383,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_unicorn.fbx",
    "fbxBytes": 439532,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.475,
     2.0,
@@ -9399,7 +9399,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_vampire.fbx",
    "fbxBytes": 394716,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.61,
     0.693,
@@ -9415,7 +9415,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_vampire_lord.fbx",
    "fbxBytes": 415404,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.748,
     0.847,
@@ -9431,7 +9431,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Demons/mon_varos_herald_of_the_red_gate.fbx",
    "fbxBytes": 702540,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.523,
     2.205,
@@ -9447,7 +9447,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_varrick_kade_the_slaver_lord.fbx",
    "fbxBytes": 421692,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.007,
     0.881,
@@ -9463,7 +9463,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_vel_thara_the_web_queen.fbx",
    "fbxBytes": 689404,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.54,
     4.0,
@@ -9479,7 +9479,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_venom_blood_vesper_alpha.fbx",
    "fbxBytes": 689148,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.924,
     2.698,
@@ -9495,7 +9495,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_venom_bone_weevil.fbx",
    "fbxBytes": 421436,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.905,
     0.999,
@@ -9511,7 +9511,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_venom_elemental_sovereign.fbx",
    "fbxBytes": 972684,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     16.35,
     11.587,
@@ -9527,7 +9527,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_venom_spider.fbx",
    "fbxBytes": 433228,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.572,
     1.4,
@@ -9543,7 +9543,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_vesper_harvester.fbx",
    "fbxBytes": 625884,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     4.811,
     5.856,
@@ -9559,7 +9559,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_vesper_shard_thrall.fbx",
    "fbxBytes": 408892,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.239,
     0.919,
@@ -9575,7 +9575,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_vesper_touched_armor_beetle.fbx",
    "fbxBytes": 435212,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.124,
     1.199,
@@ -9591,7 +9591,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_vesper_touched_bone_crawler.fbx",
    "fbxBytes": 412780,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.743,
     1.249,
@@ -9607,7 +9607,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_vesper_touched_calf_minotaur.fbx",
    "fbxBytes": 445932,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.868,
     2.027,
@@ -9623,7 +9623,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_vesper_touched_cave_spider.fbx",
    "fbxBytes": 434284,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.62,
     0.7,
@@ -9639,7 +9639,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_vesper_touched_cockatrice.fbx",
    "fbxBytes": 417052,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.38,
     1.025,
@@ -9655,7 +9655,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_vesper_touched_crystal_golem.fbx",
    "fbxBytes": 697612,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.671,
     1.495,
@@ -9671,7 +9671,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_vesper_touched_cyclops.fbx",
    "fbxBytes": 705532,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     6.385,
     4.7,
@@ -9687,7 +9687,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_vesper_touched_door_mimic.fbx",
    "fbxBytes": 400140,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.303,
     2.747,
@@ -9703,7 +9703,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_vesper_touched_drake_lord.fbx",
    "fbxBytes": 1040460,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     16.405,
     10.0,
@@ -9719,7 +9719,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_vesper_touched_dullahan.fbx",
    "fbxBytes": 686972,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.745,
     0.797,
@@ -9735,7 +9735,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_vesper_touched_faceless_one.fbx",
    "fbxBytes": 423340,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.455,
     2.226,
@@ -9751,7 +9751,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_vesper_touched_frost_giant.fbx",
    "fbxBytes": 1040556,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     9.13,
     5.044,
@@ -9767,7 +9767,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_vesper_touched_frost_slime.fbx",
    "fbxBytes": 228204,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.602,
     0.525,
@@ -9783,7 +9783,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_vesper_touched_ghost.fbx",
    "fbxBytes": 393548,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.332,
     1.302,
@@ -9799,7 +9799,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_vesper_touched_ghoul.fbx",
    "fbxBytes": 425196,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.529,
     0.347,
@@ -9815,7 +9815,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_vesper_touched_goblin_bomber.fbx",
    "fbxBytes": 435580,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.849,
     0.523,
@@ -9831,7 +9831,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_vesper_touched_goblin_champion.fbx",
    "fbxBytes": 433580,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.017,
     0.817,
@@ -9847,7 +9847,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_vesper_touched_goblin_general.fbx",
    "fbxBytes": 439116,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.247,
     0.777,
@@ -9863,7 +9863,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_vesper_touched_green_slime.fbx",
    "fbxBytes": 228380,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.441,
     0.487,
@@ -9879,7 +9879,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_vesper_touched_griffon.fbx",
    "fbxBytes": 681676,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.469,
     2.999,
@@ -9895,7 +9895,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_vesper_touched_headless_rider.fbx",
    "fbxBytes": 671724,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.513,
     1.229,
@@ -9911,7 +9911,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_vesper_touched_hill_giant.fbx",
    "fbxBytes": 710252,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.022,
     4.216,
@@ -9927,7 +9927,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_vesper_touched_hobgoblin.fbx",
    "fbxBytes": 429068,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.977,
     0.429,
@@ -9943,7 +9943,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_vesper_touched_hollow_mourner.fbx",
    "fbxBytes": 423036,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.585,
     0.371,
@@ -9959,7 +9959,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_vesper_touched_kobold_packleader.fbx",
    "fbxBytes": 429932,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.727,
     1.354,
@@ -9975,7 +9975,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_vesper_touched_kobold_trapmaster.fbx",
    "fbxBytes": 433436,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.607,
     1.24,
@@ -9991,7 +9991,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Kobolds/mon_vesper_touched_kobold_tunnel_queen.fbx",
    "fbxBytes": 430268,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.996,
     1.89,
@@ -10007,7 +10007,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_vesper_touched_kraken_spawn.fbx",
    "fbxBytes": 1058300,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     24.97,
     25.0,
@@ -10023,7 +10023,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Minotaurs & Beastmen/mon_vesper_touched_labyrinth_minotaur.fbx",
    "fbxBytes": 718220,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.759,
     4.092,
@@ -10039,7 +10039,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_vesper_touched_long_neck_lady.fbx",
    "fbxBytes": 429324,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.407,
     1.528,
@@ -10055,7 +10055,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_vesper_touched_manticore.fbx",
    "fbxBytes": 716716,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.88,
     3.0,
@@ -10071,7 +10071,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_vesper_touched_metal_slime.fbx",
    "fbxBytes": 227436,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.329,
     0.295,
@@ -10087,7 +10087,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_vesper_touched_moon_archer.fbx",
    "fbxBytes": 419436,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.419,
     1.179,
@@ -10103,7 +10103,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_vesper_touched_oni.fbx",
    "fbxBytes": 695308,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.664,
     2.607,
@@ -10119,7 +10119,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_vesper_touched_orc_warrior.fbx",
    "fbxBytes": 419852,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.416,
     1.025,
@@ -10135,7 +10135,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_vesper_touched_owlbear.fbx",
    "fbxBytes": 726028,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.171,
     2.6,
@@ -10151,7 +10151,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Avians/mon_vesper_touched_phoenix.fbx",
    "fbxBytes": 653724,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.95,
     5.319,
@@ -10167,7 +10167,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_vesper_touched_poison_slime.fbx",
    "fbxBytes": 430700,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.648,
     0.582,
@@ -10183,7 +10183,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_vesper_touched_red_slime.fbx",
    "fbxBytes": 227420,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.624,
     0.527,
@@ -10199,7 +10199,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_vesper_touched_river_imp.fbx",
    "fbxBytes": 431740,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.542,
     0.926,
@@ -10215,7 +10215,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Gremlins/mon_vesper_touched_saboteur_gremlin.fbx",
    "fbxBytes": 433388,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.363,
     0.535,
@@ -10231,7 +10231,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_vesper_touched_sahuagin.fbx",
    "fbxBytes": 426348,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.075,
     1.548,
@@ -10247,7 +10247,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_vesper_touched_scarab_swarm.fbx",
    "fbxBytes": 213116,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.056,
     0.05,
@@ -10263,7 +10263,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_vesper_touched_shade_knight.fbx",
    "fbxBytes": 417276,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.121,
     0.559,
@@ -10279,7 +10279,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_vesper_touched_shadow_wisp.fbx",
    "fbxBytes": 214396,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.314,
     0.334,
@@ -10295,7 +10295,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_vesper_touched_spirit_king.fbx",
    "fbxBytes": 641836,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.24,
     4.007,
@@ -10311,7 +10311,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_vesper_touched_tengu.fbx",
    "fbxBytes": 397692,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.911,
     1.654,
@@ -10327,7 +10327,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_vesper_touched_thornvine.fbx",
    "fbxBytes": 659596,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.313,
     1.271,
@@ -10343,7 +10343,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_vesper_touched_umbrella_spirit.fbx",
    "fbxBytes": 414556,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.504,
     0.59,
@@ -10359,7 +10359,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_vesper_touched_werebear.fbx",
    "fbxBytes": 711260,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.388,
     1.193,
@@ -10375,7 +10375,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_vesper_touched_will_o_wisp.fbx",
    "fbxBytes": 213468,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.241,
     0.257,
@@ -10391,7 +10391,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_vesper_touched_wraith.fbx",
    "fbxBytes": 393916,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.737,
     1.667,
@@ -10407,7 +10407,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_vesper_touched_young_dragon.fbx",
    "fbxBytes": 1054812,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     19.201,
     12.0,
@@ -10423,7 +10423,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_vesper_touched_zombie.fbx",
    "fbxBytes": 400876,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.619,
     0.577,
@@ -10439,7 +10439,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_vine_hive_tyrant.fbx",
    "fbxBytes": 686732,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     11.195,
     7.0,
@@ -10455,7 +10455,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Serpentfolk/mon_vine_lamia.fbx",
    "fbxBytes": 688332,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.487,
     3.5,
@@ -10471,7 +10471,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_vine_man_eater_plant.fbx",
    "fbxBytes": 652700,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.968,
     1.201,
@@ -10487,7 +10487,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_volt_smiling_scarecrow.fbx",
    "fbxBytes": 410012,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.02,
     0.846,
@@ -10503,7 +10503,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_vyrmax_the_drake_lord.fbx",
    "fbxBytes": 1028492,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     22.961,
     14.001,
@@ -10519,7 +10519,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_walking_mushroom.fbx",
    "fbxBytes": 399740,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.443,
     0.386,
@@ -10535,7 +10535,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_wall_stalker.fbx",
    "fbxBytes": 408044,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.507,
     1.851,
@@ -10551,7 +10551,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Shadows/mon_war_shadow.fbx",
    "fbxBytes": 415132,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.13,
     1.367,
@@ -10567,7 +10567,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_werebear.fbx",
    "fbxBytes": 697868,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.55,
     1.243,
@@ -10583,7 +10583,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_wererat.fbx",
    "fbxBytes": 419036,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.812,
     1.342,
@@ -10599,7 +10599,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Lycanthropes/mon_werewolf.fbx",
    "fbxBytes": 435548,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.328,
     1.856,
@@ -10615,7 +10615,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_wild_boar.fbx",
    "fbxBytes": 439100,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.573,
     1.4,
@@ -10631,7 +10631,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_will_o_wisp.fbx",
    "fbxBytes": 211436,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.27,
     0.282,
@@ -10647,7 +10647,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Elementals & Spirits/mon_wisp.fbx",
    "fbxBytes": 206764,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.244,
     0.258,
@@ -10663,7 +10663,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_worldroot_behemoth.fbx",
    "fbxBytes": 961884,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     54.138,
     39.809,
@@ -10679,7 +10679,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_wraith.fbx",
    "fbxBytes": 384476,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.554,
     1.648,
@@ -10695,7 +10695,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Yokai-Inspired Spirits/mon_wuxiang_the_hunger_colossus.fbx",
    "fbxBytes": 997036,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     34.382,
     25.167,
@@ -10711,7 +10711,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_wyvern.fbx",
    "fbxBytes": 1050060,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     13.121,
     8.001,
@@ -10727,7 +10727,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_xibalbar_the_hydra_of_the_mire.fbx",
    "fbxBytes": 983932,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     3.634,
     10.0,
@@ -10743,7 +10743,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_ymgrir_the_frost_sovereign.fbx",
    "fbxBytes": 1023324,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     11.075,
     5.427,
@@ -10759,7 +10759,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_young_dragon.fbx",
    "fbxBytes": 1057484,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     19.196,
     11.999,
@@ -10775,7 +10775,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Aquatic/mon_ysgrath_the_ice_jaw_leviathan.fbx",
    "fbxBytes": 944716,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     16.116,
     45.0,
@@ -10791,7 +10791,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Orcs, Ogres & Giants/mon_zahhar_king_of_the_divs.fbx",
    "fbxBytes": 1020924,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     7.407,
     3.679,
@@ -10807,7 +10807,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Goblinoids/mon_zephyr_goblin_king.fbx",
    "fbxBytes": 698092,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.02,
     2.211,
@@ -10823,7 +10823,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Killer Insects/mon_zephyr_hornet_lancer.fbx",
    "fbxBytes": 395196,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     2.519,
     1.339,
@@ -10839,7 +10839,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_zephyr_rogue_knight.fbx",
    "fbxBytes": 406236,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     1.061,
     1.599,
@@ -10855,7 +10855,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_zephyros_the_endless_sky.fbx",
    "fbxBytes": 1045852,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     144.008,
     90.0,
@@ -10871,7 +10871,7 @@
    "fbx": "Game/Assets/_Game/Art/Models/Monsters/Undead/mon_zombie.fbx",
    "fbxBytes": 412876,
    "notes": "batch re-export",
-   "provider": "ascend_creatures",
+   "provider": "aethwyrd_creatures",
    "sizeM": [
     0.585,
     0.658,

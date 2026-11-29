@@ -11,7 +11,7 @@ tags: [monster, vesperites-moon-raiders]
 ![[mon_vesper_shard_thrall_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_vesper_shard_thrall_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 1.239 × 0.919 × 1.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_vesper_shard_thrall.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 1.239 × 0.919 × 1.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/Vesperites (Moon Raiders)/mon_vesper_shard_thrall.fbx`
 
 > The Vesper Shard-Thrall is a person-sized creature with an upright humanoid build, about 1.8 m tall. Its porcelain shell is patchy and subtly wrong, as if assembled from memory, colored in dusk violet, with crimson markings. Guild sketches always show porcelain skin cracked with red light. It has eyes that never blink. Battle-worn plates and trophies hang from its body. It moves in jerky stop-motion bursts, surrounded by a faint red mist that smells of iron.
 

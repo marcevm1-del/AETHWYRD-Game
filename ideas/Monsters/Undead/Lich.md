@@ -11,7 +11,7 @@ tags: [monster, undead]
 ![[mon_lich_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_lich_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 1.63 × 1.719 × 2.2 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_lich.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 1.63 × 1.719 × 2.2 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_lich.fbx`
 
 > The Lich is a person-sized creature with a bodiless, glowing form, about 2.2 m tall. Its flesh and bone are patchy and subtly wrong, as if assembled from memory, colored in bleached bone and grave-cloth, with frost-blue markings. Look for a crowned skull with a phylactery chained to its chest. It has eyes set slightly too far apart. An elegant crest and glowing veins of mana mark it as a champion of its kind. It moves in jerky stop-motion bursts, surrounded by falling snow motes and frosted ground where it steps.
 
