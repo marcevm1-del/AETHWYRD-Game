@@ -11,7 +11,7 @@ tags: [monster, reptiles, tyrant, unique]
 ![[mon_xibalbar_the_hydra_of_the_mire_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_xibalbar_the_hydra_of_the_mire_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 3.634 × 10 × 5.397 m · local file `Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_xibalbar_the_hydra_of_the_mire.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 3.634 × 10 × 5.397 m · local file `Game/Assets/_Game/Art/Models/Monsters/Reptiles/mon_xibalbar_the_hydra_of_the_mire.fbx`
 
 > The Xibalbar, the Hydra of the Mire is a huge creature with a coiling, legless body, about 10 m long. Its scales are patchy and subtly wrong, as if assembled from memory, colored in teal-grey, with sickly green markings. Its most striking feature is seven heads, each wearing a feathered mask stolen from a temple. It has eyes that never blink. Faint runes glow along its body when it fights. It moves in jerky stop-motion bursts, surrounded by a low toxic haze that clings to the ground.
 

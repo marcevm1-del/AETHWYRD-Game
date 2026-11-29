@@ -11,7 +11,7 @@ tags: [monster, beasts]
 ![[mon_behemoth_ascendant_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_behemoth_ascendant_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 17.683 × 40.003 × 28.111 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_behemoth_ascendant.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 17.683 × 40.003 × 28.111 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_behemoth_ascendant.fbx`
 
 > The Behemoth Ascendant is a colossal creature with a heavy, muscular quadruped frame, about 40 m long. Its coat is rough, scarred and spiked, colored in cream, with ochre markings. Guild sketches always show a back that carries the ruins of a fortress it once trampled. It has burning slit pupils. Its outline is crowned by slowly turning rings of light; lesser monsters flee from it. It strides with heavy steps, surrounded by pebbles that tremble and float near it.
 

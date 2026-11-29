@@ -11,7 +11,7 @@ tags: [monster, avians, tyrant, unique]
 ![[mon_aquilon_the_roc_sovereign_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_aquilon_the_roc_sovereign_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 19.144 × 35.041 × 40 m · local file `Game/Assets/_Game/Art/Models/Monsters/Avians/mon_aquilon_the_roc_sovereign.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 19.144 × 35.041 × 40 m · local file `Game/Assets/_Game/Art/Models/Monsters/Avians/mon_aquilon_the_roc_sovereign.fbx`
 
 > The Aquilon, the Roc Sovereign is a colossal creature with a feathered avian body, about 40 m tall. Its plumage is rough, scarred and spiked, colored in crow-black, with pale jade markings. Look for a shadow as big as a cloud over the plateau. It has eyes that catch torchlight like coins. Its regal silhouette is crowned by a halo-like ring of aura. It circles its prey, surrounded by swirling leaves and a constant breeze.
 

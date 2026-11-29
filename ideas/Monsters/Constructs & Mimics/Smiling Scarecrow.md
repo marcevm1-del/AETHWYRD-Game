@@ -11,7 +11,7 @@ tags: [monster, constructs-mimics]
 ![[mon_smiling_scarecrow_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_smiling_scarecrow_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 1 × 0.849 × 2 m · local file `Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_smiling_scarecrow.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 1 × 0.849 × 2 m · local file `Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_smiling_scarecrow.fbx`
 
 > The Smiling Scarecrow is a person-sized creature with a broad-shouldered humanoid build, about 2 m tall. Its surface is stretched, stitched and constantly shifting, colored in bronze. Look for a stitched sack face with a painted smile that is never in the same field twice. It has a human-like face in the wrong place. It has no ornament at all: simple, readable shapes. It crawls across ceilings. It has no visible aura; you hear its breathing before you see it.
 

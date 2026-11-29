@@ -11,7 +11,7 @@ tags: [monster, demons]
 ![[mon_hellhound_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_hellhound_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 11,990 tris · 0.395 × 1.5 × 0.949 m · local file `Game/Assets/_Game/Art/Models/Monsters/Demons/mon_hellhound.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 11,990 tris · 0.395 × 1.5 × 0.949 m · local file `Game/Assets/_Game/Art/Models/Monsters/Demons/mon_hellhound.fbx`
 
 > The Hellhound is a person-sized creature with a heavy, muscular quadruped frame, about 1.5 m long. Its hide is rough, scarred and spiked, colored in char-black, with ember-orange markings. Guild sketches always show a dog with a furnace glow inside its ribs. It has narrow glowing eyes. A distinctive marking runs along its back. It strides with heavy steps, surrounded by heat-shimmer and drifting sparks.
 

@@ -11,7 +11,7 @@ tags: [monster, beasts]
 ![[mon_meadow_dire_wolf_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_meadow_dire_wolf_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 11,994 tris · 0.501 × 2 × 1.207 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_meadow_dire_wolf.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 11,994 tris · 0.501 × 2 × 1.207 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_meadow_dire_wolf.fbx`
 
 > The Meadow Dire Wolf is a person-sized creature with a powerful four-legged hunter's body, about 2 m long. Its coat is rough, scarred and spiked, colored in cream, with pale jade markings. Its most striking feature is a horse-sized frame and a jaw full of jagged fangs. It has burning slit pupils. A distinctive marking runs along its back. It strides with heavy steps, surrounded by swirling leaves and a constant breeze. Adapted to plains lands, it has golden, grass-toned coloring.
 

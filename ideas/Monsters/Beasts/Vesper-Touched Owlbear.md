@@ -11,7 +11,7 @@ tags: [monster, beasts]
 ![[mon_vesper_touched_owlbear_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_vesper_touched_owlbear_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 1.171 × 2.6 × 1.876 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_vesper_touched_owlbear.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 1.171 × 2.6 × 1.876 m · local file `Game/Assets/_Game/Art/Models/Monsters/Beasts/mon_vesper_touched_owlbear.fbx`
 
 > The Vesper-Touched Owlbear is a large creature with a long-legged predatory quadruped build, about 2.6 m long. Its coat is patchy and subtly wrong, as if assembled from memory, colored in warm brown, with crimson markings. Guild sketches always show an owl's feathered face on a bear's muscled body. It has pale, pupil-less eyes. Battle-worn plates and trophies hang from its body. It moves in jerky stop-motion bursts, surrounded by a faint red mist that smells of iron. Red veins of Vesper light crawl under its skin, its eyes glow crimson, and it grows bolder under the red moon.
 

@@ -11,7 +11,7 @@ tags: [monster, slimes]
 ![[mon_deep_king_slime_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_deep_king_slime_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 3.353 × 3.22 × 3 m · local file `Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_deep_king_slime.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 3.353 × 3.22 × 3 m · local file `Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_deep_king_slime.fbx`
 
 > The Deep King Slime is a large creature with a dome-shaped gelatinous body, about 3 m tall. Its gel is weathered and natural, colored in ink black with bruised violet. Its most striking feature is a crown made of smaller slimes fused together. It has amber predator eyes. Battle-worn plates and trophies hang from its body. It prowls, surrounded by shadows that lean toward it. Adapted to underworld lands, it has bioluminescent spots along its body.
 

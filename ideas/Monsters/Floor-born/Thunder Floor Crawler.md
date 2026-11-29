@@ -11,7 +11,7 @@ tags: [monster, floor-born]
 ![[mon_thunder_floor_crawler_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_thunder_floor_crawler_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 11,994 tris · 0.247 × 0.8 × 0.173 m · local file `Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_thunder_floor_crawler.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 11,994 tris · 0.247 × 0.8 × 0.173 m · local file `Game/Assets/_Game/Art/Models/Monsters/Floor-born/mon_thunder_floor_crawler.fbx`
 
 > The Thunder Floor Crawler is a small creature with a low, springy quadruped build, about 0.8 m long. Its stone-like hide is rough, scarred and spiked, colored in dungeon stone, with electric-yellow markings. Survivors describe stone-colored skin that matches the walls it was born from. It has narrow glowing eyes. It has no ornament at all: simple, readable shapes. It charges without hesitation, surrounded by crackling arcs that jump across its body. This Lightning-attuned variant carries one extra elemental feature, like glowing vein-lines, in its element's colors.
 

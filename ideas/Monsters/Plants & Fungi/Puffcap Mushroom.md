@@ -11,7 +11,7 @@ tags: [monster, plants-fungi]
 ![[mon_puffcap_mushroom_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_puffcap_mushroom_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 6,000 tris · 0.374 × 0.324 × 0.501 m · local file `Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_puffcap_mushroom.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 6,000 tris · 0.374 × 0.324 × 0.501 m · local file `Game/Assets/_Game/Art/Models/Monsters/Plants & Fungi/mon_puffcap_mushroom.fbx`
 
 > The Puffcap Mushroom is a small creature with a mushroom-capped walking body, about 0.5 m tall. Its bark and leaves are smooth and clean, colored in warm brown, with leaf-green markings. Look for a spotted cap that sneezes giggle-spores. It has wide curious eyes with star-shaped highlights. It has no ornament at all: simple, readable shapes. It waddles, surrounded by drifting pollen and tiny blossoms.
 

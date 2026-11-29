@@ -11,7 +11,7 @@ tags: [monster, insects-arachnids]
 ![[mon_cave_spider_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_cave_spider_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.771 × 0.7 × 0.382 m · local file `Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_cave_spider.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.771 × 0.7 × 0.382 m · local file `Game/Assets/_Game/Art/Models/Monsters/Insects & Arachnids/mon_cave_spider.fbx`
 
 > The Cave Spider is a small creature with an eight-legged arachnid body, about 0.7 m long. Its chitin is rough, scarred and spiked, colored in glossy brown, with sickly green markings. Look for a pale body that glows faintly in the dark. It has eyes that catch torchlight like coins. It has no ornament at all: simple, readable shapes. It circles its prey, surrounded by a low toxic haze that clings to the ground.
 

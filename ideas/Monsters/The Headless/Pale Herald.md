@@ -11,7 +11,7 @@ tags: [monster, the-headless]
 ![[mon_pale_herald_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_pale_herald_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 2.062 × 1.65 × 3.5 m · local file `Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_pale_herald.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 2.062 × 1.65 × 3.5 m · local file `Game/Assets/_Game/Art/Models/Monsters/The Headless/mon_pale_herald.fbx`
 
 > The Pale Herald is a large creature with a tall, headless knightly build, about 3.5 m tall. Its armor is patchy and subtly wrong, as if assembled from memory, colored in violet-black, with violet-edged markings. Guild sketches always show a cape of fog trailing behind a headless knight. It has eyes set slightly too far apart. Its regal silhouette is crowned by a halo-like ring of aura. It glides without moving its legs, surrounded by warped air, as if space bends around it.
 

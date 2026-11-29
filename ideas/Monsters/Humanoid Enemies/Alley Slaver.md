@@ -11,7 +11,7 @@ tags: [monster, humanoid-enemies]
 ![[mon_alley_slaver_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_alley_slaver_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.941 × 0.887 × 1.9 m · local file `Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_alley_slaver.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.941 × 0.887 × 1.9 m · local file `Game/Assets/_Game/Art/Models/Monsters/Humanoid Enemies/mon_alley_slaver.fbx`
 
 > The Alley Slaver is a person-sized creature with an upright humanoid build, about 1.9 m tall. Its clothing and gear are rough, scarred and spiked, colored in leather browns and dull steel. Guild sketches always show chains on its belt and a cruel smile. It has eyes that catch torchlight like coins. A distinctive marking runs along its back. It circles its prey. It has no visible aura; you hear its breathing before you see it. Adapted to city lands, it has soot-stained hide and scavenged scraps.
 

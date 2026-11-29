@@ -11,7 +11,7 @@ tags: [monster, chimeras-mythic-beasts]
 ![[mon_manticore_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_manticore_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 2.881 × 3 × 1.898 m · local file `Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_manticore.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 2.881 × 3 × 1.898 m · local file `Game/Assets/_Game/Art/Models/Monsters/Chimeras & Mythic Beasts/mon_manticore.fbx`
 
 > The Manticore is a large creature with a long-legged predatory quadruped build, about 3 m long. Its hide is rough, scarred and spiked, colored in lion-tawny, with sickly green markings. Guild sketches always show a lion's body, a scorpion tail and a too-human smile. It has burning slit pupils. Faint runes glow along its body when it fights. It charges without hesitation, surrounded by a low toxic haze that clings to the ground.
 

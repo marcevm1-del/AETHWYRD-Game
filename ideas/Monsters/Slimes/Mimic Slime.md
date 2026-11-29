@@ -11,7 +11,7 @@ tags: [monster, slimes]
 ![[mon_mimic_slime_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_mimic_slime_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 1.125 × 1.08 × 1 m · local file `Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_mimic_slime.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 1.125 × 1.08 × 1 m · local file `Game/Assets/_Game/Art/Models/Monsters/Slimes/mon_mimic_slime.fbx`
 
 > The Mimic Slime is a small creature with a wobbling mound of translucent gel, about 1 m tall. Its gel is patchy and subtly wrong, as if assembled from memory, colored in muted greys and dusty browns. Survivors describe a surface that ripples into the shape of whatever it last ate. It has eyes that never blink. A distinctive marking runs along its back. It glides without moving its legs. It has no visible aura; you hear its breathing before you see it.
 

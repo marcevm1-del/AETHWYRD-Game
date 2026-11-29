@@ -11,7 +11,7 @@ tags: [monster, aberrations]
 ![[mon_skinwalker_mimic_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_skinwalker_mimic_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 2.116 × 2.157 × 1.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_skinwalker_mimic.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 2.116 × 2.157 × 1.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/Aberrations/mon_skinwalker_mimic.fbx`
 
 > The Skinwalker Mimic is a person-sized creature with an asymmetric body with too many limbs, about 1.8 m tall. Its skin is stretched, stitched and constantly shifting, colored in mauve, with violet markings. It calls you in your companion's voice. It has too many eyes, opening one after another. It has no ornament at all: simple, readable shapes. It crawls across ceilings, surrounded by shadows that lean toward it.
 

@@ -11,7 +11,7 @@ tags: [monster, constructs-mimics]
 ![[mon_ancient_mithril_colossus_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_ancient_mithril_colossus_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 73.978 × 30.531 × 75.009 m · local file `Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_ancient_mithril_colossus.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 73.978 × 30.531 × 75.009 m · local file `Game/Assets/_Game/Art/Models/Monsters/Constructs & Mimics/mon_ancient_mithril_colossus.fbx`
 
 > The Ancient Mithril Colossus is a colossal creature with a blocky construct body, about 75 m tall. Its surface is weathered and natural, colored in weathered stone, with gold markings. Look for silver plating and a face like a temple mask. It has alert animal eyes. The air distorts slightly around its outline. It lopes in long strides, surrounded by soft radiance and floating motes of light. Moss, crystals and centuries-old scars cover its body; it has outlived every hunter sent after it.
 

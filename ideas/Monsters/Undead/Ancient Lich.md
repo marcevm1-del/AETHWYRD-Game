@@ -11,7 +11,7 @@ tags: [monster, undead]
 ![[mon_ancient_lich_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_ancient_lich_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 2.782 × 1.834 × 3.3 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_ancient_lich.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 2.782 × 1.834 × 3.3 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_ancient_lich.fbx`
 
 > The Ancient Lich is a large creature with a drifting, half-formed body, about 3.3 m tall. Its flesh and bone are patchy and subtly wrong, as if assembled from memory, colored in bleached bone and grave-cloth, with frost-blue markings. Look for a crowned skull with a phylactery chained to its chest. It has eyes that never blink. Its regal silhouette is crowned by a halo-like ring of aura. It freezes whenever it is looked at, surrounded by falling snow motes and frosted ground where it steps. Moss, crystals and centuries-old scars cover its body; it has outlived every hunter sent after it.
 

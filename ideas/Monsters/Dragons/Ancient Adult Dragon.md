@@ -11,7 +11,7 @@ tags: [monster, dragons]
 ![[mon_ancient_adult_dragon_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_ancient_adult_dragon_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 30,000 tris · 59.988 × 37.498 × 26.75 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_ancient_adult_dragon.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 30,000 tris · 59.988 × 37.498 × 26.75 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_ancient_adult_dragon.fbx`
 
 > The Ancient Adult Dragon is a colossal creature with an ancient, serpentine dragon body, about 37.5 m long. Its scales are rough, scarred and spiked, colored in iron-grey, with electric-yellow markings. Look for cathedral wings and a voice that shakes stone. It has narrow glowing eyes. The air distorts slightly around its outline. It charges without hesitation, surrounded by crackling arcs that jump across its body. Moss, crystals and centuries-old scars cover its body; it has outlived every hunter sent after it.
 

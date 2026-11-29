@@ -11,7 +11,7 @@ tags: [monster, undead]
 ![[mon_lich_emperor_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_lich_emperor_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 2.543 × 1.589 × 3 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_lich_emperor.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 2.543 × 1.589 × 3 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_lich_emperor.fbx`
 
 > The Lich Emperor is a large creature with a bodiless, glowing form, about 3 m tall. Its flesh and bone are patchy and subtly wrong, as if assembled from memory, colored in bleached bone and grave-cloth, with frost-blue markings. Survivors describe a crown of frozen souls and a phylactery the size of a castle tower. It has eyes set slightly too far apart. Its outline is crowned by slowly turning rings of light; lesser monsters flee from it. It freezes whenever it is looked at, surrounded by falling snow motes and frosted ground where it steps.
 

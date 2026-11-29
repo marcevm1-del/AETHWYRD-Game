@@ -11,7 +11,7 @@ tags: [monster, demons]
 ![[mon_abyss_prince_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_abyss_prince_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 20,000 tris · 4.969 × 2.511 × 4 m · local file `Game/Assets/_Game/Art/Models/Monsters/Demons/mon_abyss_prince.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 20,000 tris · 4.969 × 2.511 × 4 m · local file `Game/Assets/_Game/Art/Models/Monsters/Demons/mon_abyss_prince.fbx`
 
 > The Abyss Prince is a large creature with an upright humanoid build, about 4 m tall. Its hide is rough, scarred and spiked, colored in char-black, with violet-edged markings. Survivors describe a crown of black flame and wings of torn night. It has narrow glowing eyes. Its outline is crowned by slowly turning rings of light; lesser monsters flee from it. It circles its prey, surrounded by warped air, as if space bends around it.
 

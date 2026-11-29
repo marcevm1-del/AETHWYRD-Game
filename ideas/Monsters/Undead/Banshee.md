@@ -11,7 +11,7 @@ tags: [monster, undead]
 ![[mon_banshee_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_banshee_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 1.493 × 1.553 × 1.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_banshee.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 1.493 × 1.553 × 1.8 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_banshee.fbx`
 
 > The Banshee is a person-sized creature with a bodiless, glowing form, about 1.8 m tall. Its flesh and bone are patchy and subtly wrong, as if assembled from memory, colored in dusk-violet, with pale jade markings. Look for long white hair and a mouth that opens far too wide. It has pale, pupil-less eyes. Battle-worn plates and trophies hang from its body. It moves in jerky stop-motion bursts, surrounded by swirling leaves and a constant breeze.
 

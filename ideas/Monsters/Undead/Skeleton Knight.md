@@ -11,7 +11,7 @@ tags: [monster, undead]
 ![[mon_skeleton_knight_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_skeleton_knight_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 12,000 tris · 0.746 × 0.964 × 2 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_skeleton_knight.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 12,000 tris · 0.746 × 0.964 × 2 m · local file `Game/Assets/_Game/Art/Models/Monsters/Undead/mon_skeleton_knight.fbx`
 
 > The Skeleton Knight is a person-sized creature with a lean humanoid frame, about 2 m tall. Its flesh and bone are rough, scarred and spiked, colored in bleached bone and grave-cloth, with violet markings. Look for rusted plate armor and a shield it still keeps polished. It has eyes that catch torchlight like coins. A distinctive marking runs along its back. It strides with heavy steps, surrounded by shadows that lean toward it.
 

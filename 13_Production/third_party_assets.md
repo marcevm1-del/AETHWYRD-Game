@@ -17,6 +17,25 @@ All of these are extracted into `Art/ThirdParty/` and imported as Blender assets
 
 Kenney UI borders (`kenney_fantasy-ui-borders.zip`, CC0) are 2D UI art and are left for the HUD work.
 
+## Ring 0 downloads (owner approved 2026-11-30)
+
+The owner approved these downloads ("Yes, download 17") and their ingest. Each licence was read on the source's own page on 2026-11-29 and read again just before download on 2026-11-30. The evidence (licence text, URL, date) is in `Resources/Asset-Library/_ring0_scan/licences/<ID>.txt`, and each download's SHA-256 is in `Resources/Asset-Library/_incoming/DOWNLOADS.md`. Both are local, outside git.
+
+The files are extracted into `Art/ThirdParty/<folder>/`, which is local and not in git; each folder has a `PROVENANCE.txt`. Extraction ran in a fresh temp folder, rejected unsafe paths and links, and kept only models, textures, icons, fonts, audio and licence files. These packs contained no scripts, DLLs or `.unitypackage` files. Nothing is imported into Blender or `Game/` yet; the polycounts still have to be checked against the budgets in `art_direction.md` §12.
+
+| Pack (ID) | Folder | Licence evidence | Author | Credit | Notes |
+|---|---|---|---|---|---|
+| Fantasy Props MegaKit, free Standard tier (A1) | `quaternius_fantasy_props_megakit` | OGA page CC0 + quaternius.com "CC0 License" + `License_Standard.txt` | Quaternius | Not required | 94 props in FBX, OBJ and glTF; 74 MB zip |
+| Medieval Village MegaKit, free Standard tier (A2) | `quaternius_medieval_village_megakit` | OGA page CC0 + `License_Standard.txt` (CC0 1.0) | Quaternius | Not required | 176 pieces; 100 MB zip. Overlaps the Brindlewick kit, so watch for a style mix |
+| LowPoly Modular Dungeon Pack, May 2019 (A3) | `quaternius_modular_dungeon` | OGA page CC0 + `License.txt` | Quaternius | Not required | 48 pieces in FBX, OBJ and Blend (open with `--factory-startup`) |
+| game-icons.net SVG archive (I1) | `game_icons` | game-icons.net/about: CC BY 3.0 + `icons/license.txt` | Per icon (Lorc, Delapouite and others) | **Required:** "Icons made by {author}. Available on https://game-icons.net" for every author used | 4,180 white SVG icons; restyle for the System window |
+| Cinzel, EB Garamond, Almendra (F1) | `fonts_ofl` | `OFL.txt` per family (SIL OFL 1.1) | Natanael Gama; Georg Duffner and Octavio Pardo; Ana Sanfelippo | Ship each `OFL.txt` with the font | Almendra has a Reserved Font Name, so a modified copy may not be called Almendra |
+| 3 CC0 music tracks (M2) | `music_cc0` | CC0 on each OGA track page | codemanu (A Legend Will Rise), randommind (The Old Tower Inn), tad (Once Upon a Time) | Not required | Placeholder music only |
+
+**Downloaded but held (reference only, not for ingest until the owner decides):** the Quaternius RPG Characters (A4), 4 Poly Haven HDRIs (A8), 6 Poly Haven texture sets (A9) and 6 ambientCG materials (A10). All are CC0 and sit in `Resources/Asset-Library/_incoming/_held/`. They conflict with `art_direction.md` §3 (painted sky, no PBR) and with the rule that human bodies come from `aethwyrd_characters`.
+
+**Owner downloads still to do:** RPG Orchestral Essentials (CC BY 4.0; credit `"<Track>" Composed by Jonathan Shaw ( www.jshaw.co.uk )`), the Kenney kits and sounds, Mixamo, Sonniss and the Asset Store packs. Steps are in `Resources/Asset-Library/_ring0_scan/MANUAL_STEPS.md`.
+
 ## Not imported until their licence is confirmed
 
 None of these archives includes a licence file. Before any of them goes in, find each on its download page (most look like OpenGameArt uploads) and record the licence here.
@@ -37,6 +56,8 @@ None of these archives includes a licence file. Before any of them goes in, find
 | `rea.zip` | "Reverse Engineer Anything", an MCP for reverse-engineering binaries. Taking code or data from other studios' games is ruled out, so it isn't used |
 | `tripo-ai-docs.zip`, the two `tripo-showcase-*.mp4` videos | Tripo's blog, SDK notes and two showcase turntables (an orc warrior, a moss-backed turtle) of the sculpted, stylised quality we're aiming for. Reference only |
 | `TripoSG.zip` (MIT) | Open-source image-to-3D model. Running it locally means installing PyTorch and downloading model weights. Not done; `localfit` in the AI Game Toolkit already wraps it. `TripoSR` was decided on 2026-11-08, see "AI generation tools" below |
+| URPSimpleGenshinShaders (NoiRC256, MIT) | The repo ships five Genshin Impact face-lightmap textures (`Textures/Avatar_*_Tex_FaceLightmap.png`), which is another studio's game data. We have our own `Ascend/Toon` shader, so only the face-SDF idea is used. Checked 2026-11-29 |
+| lilToon, UniVRM, VRoid (MIT / per-model terms) | Not added: they would duplicate `Ascend/Toon` and the Blender character pipeline (D-03). `ring0_plan.md` still mentions VRoid, so that is for the owner to settle |
 | `asset-sources-and-links.txt` | Bookmarks (Tripo Studio, Sketchfab, Fab, CGTrader, Poly Haven, Freesound, itch.io). Check each asset's licence there before downloading |
 
 ## AI generation tools (decided 2026-11-08)

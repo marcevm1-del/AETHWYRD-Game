@@ -11,7 +11,7 @@ tags: [monster, dragons]
 ![[mon_hatchling_sheet.jpg]]
 *Blockout turnaround: front, side, back (views: `mon_hatchling_front/side/back.jpg`).*
 
-> [!success] 3D model: generated 2026-11-22 with ascend_creatures · 6,000 tris · 0.8 × 0.5 × 0.357 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_hatchling.fbx`
+> [!success] 3D model: generated 2026-11-22 with aethwyrd_creatures · 6,000 tris · 0.8 × 0.5 × 0.357 m · local file `Game/Assets/_Game/Art/Models/Monsters/Dragons/mon_hatchling.fbx`
 
 > The Hatchling is a small creature with an ancient, serpentine dragon body, about 0.5 m long. Its scales are smooth and clean, colored in crimson, with ember-orange markings. Look for a too-big head and wings it can't use yet. It has big round glossy eyes. It has no ornament at all: simple, readable shapes. It hops in little bursts, surrounded by heat-shimmer and drifting sparks.
 
