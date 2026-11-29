@@ -125,7 +125,8 @@ namespace Ascend.EditorTools
             {
                 if (part == AvatarMaskBodyPart.LastBodyPart) continue;
                 mask.SetHumanoidBodyPartActive(part, part == AvatarMaskBodyPart.Body || part == AvatarMaskBodyPart.Head
-                                                     || part == AvatarMaskBodyPart.LeftArm || part == AvatarMaskBodyPart.RightArm);
+                                                     || part == AvatarMaskBodyPart.LeftArm || part == AvatarMaskBodyPart.RightArm
+                                                     || part == AvatarMaskBodyPart.LeftHandIK || part == AvatarMaskBodyPart.RightHandIK);
             }
             EditorUtility.SetDirty(mask);
             return mask;

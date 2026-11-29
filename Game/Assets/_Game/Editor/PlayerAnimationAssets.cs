@@ -530,6 +530,7 @@ namespace Ascend.EditorTools
             layers[0].iKPass = humanoid;   // FootIK.OnAnimatorIK only runs on a layer with IK Pass ticked
             layers[1].defaultWeight = 0f;
             layers[1].blendingMode = AnimatorLayerBlendingMode.Override;
+            layers[1].iKPass = humanoid;   // SwingIK steers the hands through each swing in this layer's IK pass
             ctrl.layers = layers;
 
             BuildBaseLayer(ctrl, ctrl.layers[0].stateMachine, clips, thr);

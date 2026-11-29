@@ -224,6 +224,7 @@ namespace Ascend.Game
 
         void OnAnimatorIK(int layerIndex)
         {
+            if (layerIndex != 0) return;   // the combat layer has its own IK pass (SwingIK); feet belong to the base layer
             if (!_resolved) Resolve();
             if (!_ready || !_humanoid || _animator == null) return;
 

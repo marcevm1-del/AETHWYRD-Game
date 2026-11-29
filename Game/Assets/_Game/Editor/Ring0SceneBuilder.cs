@@ -171,6 +171,7 @@ namespace Ascend.EditorTools
             p.AddComponent<CombatAnimationBridge>();
             p.AddComponent<FootIK>();
             p.AddComponent<PlayerAnimationDriver>();
+            p.AddComponent<SwingIK>();   // hands follow each sword swing's arc (Runtime/Player/SwingIK.cs)
             p.AddComponent<PlayerDefense>();
             p.AddComponent<LockOn>();
             p.AddComponent<PlayerInventory>();
