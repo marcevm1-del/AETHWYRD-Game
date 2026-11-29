@@ -2,6 +2,12 @@
 
 Newest first. Each entry is one push to GitHub; the vault copy is pulled right after. Test counts are Core rules + Unity PlayMode. The milestone table and controls are in [[ring0_plan]].
 
+## 2026-11-29
+
+| Commit | What changed | Tests |
+|---|---|---|
+| PR 31, sword in hand | The starter sword (256 tris) in the player's right hand, parented to the hand bone, toon-shaded. Unity `verify_2026-11-29_2344` (`21da15ae`, dirty-tree label): player built, PlayMode 233 of 233; the sword is visible in the right hand in the plaza screenshot. Grip angle is an estimate; attack animation unchanged. Not tried by hand | 825 + 233/233 |
+
 ## 2026-11-24
 
 | Commit | What changed | Tests |
