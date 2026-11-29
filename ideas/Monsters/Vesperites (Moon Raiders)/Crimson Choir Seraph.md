@@ -26,7 +26,7 @@ tags: [monster, vesperites-moon-raiders]
 | HP · ATK · DEF · MATK · MDEF · SPD | 19462 · 356 · 416 · 832 · 772 · 90 |
 | XP · gold | 8719 · 1611 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_floating` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_floating` |
 | Habitats | [[Regions/Sunscar\|Sunscar]], [[Regions/Lustrine Shores\|Lustrine Shores]] |
 | Genre | Cosmic Fantasy |
 | Trope | Serene moon-raiders harvesting gem people (Land of the Lustrous) |
@@ -35,7 +35,7 @@ tags: [monster, vesperites-moon-raiders]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (rigId); animation set `anim_floating`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (rigId); animation set `anim_floating`.
 - **Dimensions:** 3.5 m high × 1.05 m long × 2.24 m wide; prefab scale 3.5.
 - **Physics:** 4.7 kg, gravity ×0, poise 52, knockback resistance 0.15, death style `dissolve_into_motes`.
 - **Navigation:** speed 11.16 m/s, turn 385°/s, stopping distance 1.27 m.

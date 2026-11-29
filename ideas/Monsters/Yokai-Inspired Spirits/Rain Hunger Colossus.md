@@ -27,7 +27,7 @@ tags: [monster, yokai-inspired-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 70446 · 646 · 969 · 388 · 646 · 70 |
 | XP · gold | 9993 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_large_biped` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_large_biped` |
 | Habitats | [[Regions/Kitsune Isles\|Kitsune Isles]], [[Regions/Hoshizora\|Hoshizora]] |
 | Genre | Japanese Folklore |
 | Trope | Gentle and terrifying spirits (Natsume's Book of Friends, Mushishi, Inuyasha) |
@@ -36,7 +36,7 @@ tags: [monster, yokai-inspired-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (rigId); animation set `anim_large_biped`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (rigId); animation set `anim_large_biped`.
 - **Dimensions:** 30 m high × 9 m long × 12.6 m wide; prefab scale 8.571.
 - **Physics:** 510300 kg, gravity ×1.3, poise 717, knockback resistance 0.9, death style `heavy_fall_dust`.
 - **Navigation:** speed 17.54 m/s, turn 69°/s, stopping distance 6.4 m.

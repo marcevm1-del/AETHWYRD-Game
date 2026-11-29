@@ -26,7 +26,7 @@ tags: [monster, humanoid-enemies, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 24719 · 775 · 646 · 517 · 581 · 100 |
 | XP · gold | 199864 · 1815 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Cinderhole\|Cinderhole]] |
 | Tyrant | Yes |
 | Genre | Low Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, humanoid-enemies, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 1.9 m high × 0.57 m long × 0.61 m wide; prefab scale 1.056.
 - **Physics:** 89.2 kg, gravity ×1.5, poise 103, knockback resistance 0.45, death style `ragdoll`.
 - **Navigation:** speed 5.58 m/s, turn 290°/s, stopping distance 0.72 m.

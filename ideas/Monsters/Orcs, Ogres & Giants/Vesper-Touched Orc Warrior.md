@@ -27,7 +27,7 @@ tags: [monster, orcs-ogres-giants]
 | HP · ATK · DEF · MATK · MDEF · SPD | 6749 · 324 · 270 · 216 · 243 · 100 |
 | XP · gold | 2395 · 521 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Strife Marches\|Strife Marches]], [[Regions/Aldmere\|Aldmere]] |
 | Genre | Classic Fantasy |
 | Trope | Orc warbands and the Orc Disaster that devours its way to power (Tensura) |
@@ -36,7 +36,7 @@ tags: [monster, orcs-ogres-giants]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 2.1 m high × 0.63 m long × 0.67 m wide; prefab scale 1.167.
 - **Physics:** 132.4 kg, gravity ×1.5, poise 78, knockback resistance 0.39, death style `ragdoll`.
 - **Navigation:** speed 5.33 m/s, turn 276°/s, stopping distance 0.76 m.

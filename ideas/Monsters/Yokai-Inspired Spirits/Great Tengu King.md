@@ -26,7 +26,7 @@ tags: [monster, yokai-inspired-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 65435 · 1134 · 907 · 794 · 907 · 135 |
 | XP · gold | 24842 · 4024 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/avian\|avian]] · `anim_avian` |
+| Rig · animation | [[Systems/Rigs/Avian\|avian]] · `anim_avian` |
 | Habitats | [[Regions/Shen-Lu\|Shen-Lu]], [[Regions/Everdusk\|Everdusk]] |
 | Genre | Japanese Folklore |
 | Trope | Gentle and terrifying spirits (Natsume's Book of Friends, Mushishi, Inuyasha) |
@@ -35,7 +35,7 @@ tags: [monster, yokai-inspired-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/avian|avian]] (rigId); animation set `anim_avian`.
+- **Rig:** [[Systems/Rigs/Avian|avian]] (rigId); animation set `anim_avian`.
 - **Dimensions:** 2.76 m high × 6 m long × 10.32 m wide; prefab scale 10.
 - **Physics:** 2721.6 kg, gravity ×0.8, poise 1009, knockback resistance 0.29, death style `tumble_feathers_burst`.
 - **Navigation:** speed 7.18 m/s, turn 245°/s, stopping distance 1.6 m.

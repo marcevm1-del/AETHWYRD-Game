@@ -26,7 +26,7 @@ tags: [monster, demons, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 27514 · 775 · 646 · 517 · 581 · 100 |
 | XP · gold | 199864 · 1815 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Vharlen\|Vharlen]] |
 | Tyrant | Yes |
 | Genre | Abyssal |
@@ -36,7 +36,7 @@ tags: [monster, demons, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 2.6 m high × 0.78 m long × 0.83 m wide; prefab scale 1.444.
 - **Physics:** 228.5 kg, gravity ×1.5, poise 121, knockback resistance 0.45, death style `ragdoll`.
 - **Navigation:** speed 6.85 m/s, turn 248°/s, stopping distance 0.84 m.

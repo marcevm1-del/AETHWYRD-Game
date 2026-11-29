@@ -26,7 +26,7 @@ tags: [monster, yokai-inspired-spirits, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 41992 · 646 · 969 · 388 · 646 · 70 |
 | XP · gold | 199864 · 1815 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_large_biped` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_large_biped` |
 | Habitats | [[Regions/Hoshizora\|Hoshizora]] |
 | Tyrant | Yes |
 | Genre | Japanese Folklore |
@@ -36,7 +36,7 @@ tags: [monster, yokai-inspired-spirits, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (rigId); animation set `anim_large_biped`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (rigId); animation set `anim_large_biped`.
 - **Dimensions:** 4.5 m high × 1.35 m long × 1.89 m wide; prefab scale 1.286.
 - **Physics:** 1640.3 kg, gravity ×1.3, poise 319, knockback resistance 0.9, death style `heavy_fall_dust`.
 - **Navigation:** speed 7.12 m/s, turn 179°/s, stopping distance 1.3 m.

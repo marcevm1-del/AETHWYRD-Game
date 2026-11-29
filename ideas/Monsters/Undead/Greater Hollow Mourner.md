@@ -27,7 +27,7 @@ tags: [monster, undead]
 | HP · ATK · DEF · MATK · MDEF · SPD | 1929 · 137 · 114 · 91 · 103 · 100 |
 | XP · gold | 559 · 147 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]], [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]] |
 | Genre | Gothic Horror |
 | Trope | Graveyard night threats; the lich and its phylactery; the vampire noble |
@@ -36,7 +36,7 @@ tags: [monster, undead]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 2.7 m high × 0.81 m long × 0.86 m wide; prefab scale 1.5.
 - **Physics:** 255.9 kg, gravity ×1.5, poise 70, knockback resistance 0.33, death style `ragdoll`.
 - **Navigation:** speed 5.44 m/s, turn 243°/s, stopping distance 0.86 m.

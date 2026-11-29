@@ -27,7 +27,7 @@ tags: [monster, orcs-ogres-giants, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 213715 · 1210 · 1815 · 726 · 1210 · 70 |
 | XP · gold | 551660 · 4409 |
 | Ring | 9 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_large_biped` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_large_biped` |
 | Habitats | [[Regions/Nox Dominion\|Nox Dominion]] |
 | Genre | Classic Fantasy |
 | Trope | Orc warbands and the Orc Disaster that devours its way to power (Tensura) |
@@ -36,7 +36,7 @@ tags: [monster, orcs-ogres-giants, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (rigId); animation set `anim_large_biped`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (rigId); animation set `anim_large_biped`.
 - **Dimensions:** 64 m high × 19.2 m long × 26.88 m wide; prefab scale 18.286.
 - **Physics:** 6134169.6 kg, gravity ×1.43, poise 1618, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 27.22 m/s, turn 60°/s, stopping distance 12.4 m.

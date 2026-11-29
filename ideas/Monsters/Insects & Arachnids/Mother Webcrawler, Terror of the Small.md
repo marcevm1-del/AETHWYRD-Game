@@ -26,7 +26,7 @@ tags: [monster, insects-arachnids, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 6533 · 354 · 283 · 248 · 283 · 135 |
 | XP · gold | 74865 · 769 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/arachnid\|arachnid]] · `anim_octopod` |
+| Rig · animation | [[Systems/Rigs/Arachnid\|arachnid]] · `anim_octopod` |
 | Habitats | [[Regions/Mossdeep\|Mossdeep]] |
 | Tyrant | Yes |
 | Genre | Classic Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, insects-arachnids, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/arachnid|arachnid]] (rigId); animation set `anim_octopod`.
+- **Rig:** [[Systems/Rigs/Arachnid|arachnid]] (rigId); animation set `anim_octopod`.
 - **Dimensions:** 0.34 m high × 1.2 m long × 0.82 m wide; prefab scale 1.2.
 - **Physics:** 57 kg, gravity ×1.4, poise 69, knockback resistance 0.29, death style `flip_legs_curl`.
 - **Navigation:** speed 5.16 m/s, turn 548°/s, stopping distance 0.7 m.

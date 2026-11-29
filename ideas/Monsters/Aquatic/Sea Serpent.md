@@ -26,7 +26,7 @@ tags: [monster, aquatic]
 | HP · ATK · DEF · MATK · MDEF · SPD | 12935 · 314 · 251 · 220 · 251 · 135 |
 | XP · gold | 3073 · 648 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/serpent\|serpent]] · `anim_serpent` |
+| Rig · animation | [[Systems/Rigs/Serpent\|serpent]] · `anim_serpent` |
 | Habitats | [[Regions/Goldmere Coast\|Goldmere Coast]], [[Regions/True-Name Isles\|True-Name Isles]], [[Regions/Hoshizora\|Hoshizora]], [[Regions/Lirian\|Lirian]], [[Regions/Greymoor\|Greymoor]] |
 | Genre | Seafaring |
 | Trope | Sea kings and krakens (One Piece), sirens and merfolk |
@@ -35,7 +35,7 @@ tags: [monster, aquatic]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/serpent|serpent]] (rigId); animation set `anim_serpent`.
+- **Rig:** [[Systems/Rigs/Serpent|serpent]] (rigId); animation set `anim_serpent`.
 - **Dimensions:** 0.8 m high × 20 m long × 2 m wide; prefab scale 5.
 - **Physics:** 19320 kg, gravity ×1.2, poise 937, knockback resistance 0.49, death style `limp_chain`.
 - **Navigation:** speed 13.1 m/s, turn 67°/s, stopping distance 1.1 m.

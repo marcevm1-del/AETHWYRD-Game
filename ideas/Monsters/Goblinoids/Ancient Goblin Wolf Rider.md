@@ -27,7 +27,7 @@ tags: [monster, goblinoids]
 | HP · ATK · DEF · MATK · MDEF · SPD | 5861 · 314 · 251 · 154 · 251 · 135 |
 | XP · gold | 3073 · 648 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/small_biped\|small_biped]] · `anim_small_biped` |
+| Rig · animation | [[Systems/Rigs/Small Biped\|small_biped]] · `anim_small_biped` |
 | Habitats | [[Regions/Moraveil\|Moraveil]], [[Regions/Aldmere\|Aldmere]], [[Regions/Strife Marches\|Strife Marches]] |
 | Genre | Dark Fantasy |
 | Trope | Goblins as horror in numbers (Goblin Slayer); hobgoblin → champion → king evolution |
@@ -36,7 +36,7 @@ tags: [monster, goblinoids]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/small_biped|small_biped]] (rigId); animation set `anim_small_biped`.
+- **Rig:** [[Systems/Rigs/Small Biped|small_biped]] (rigId); animation set `anim_small_biped`.
 - **Dimensions:** 1.5 m high × 0.45 m long × 0.6 m wide; prefab scale 1.364.
 - **Physics:** 54 kg, gravity ×1.5, poise 51, knockback resistance 0.24, death style `ragdoll_crumple`.
 - **Navigation:** speed 6.22 m/s, turn 343°/s, stopping distance 0.7 m.

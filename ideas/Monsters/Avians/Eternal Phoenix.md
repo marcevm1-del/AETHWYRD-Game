@@ -26,7 +26,7 @@ tags: [monster, avians]
 | HP · ATK · DEF · MATK · MDEF · SPD | 100296 · 1134 · 907 · 794 · 907 · 135 |
 | XP · gold | 24842 · 4024 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/avian\|avian]] · `anim_avian` |
+| Rig · animation | [[Systems/Rigs/Avian\|avian]] · `anim_avian` |
 | Habitats | [[Regions/Moraveil\|Moraveil]], [[Regions/Sky Archipelago\|Sky Archipelago]] |
 | Genre | High Fantasy |
 | Trope | Griffons, harpies and phoenixes of classic fantasy |
@@ -35,7 +35,7 @@ tags: [monster, avians]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/avian|avian]] (rigId); animation set `anim_avian`.
+- **Rig:** [[Systems/Rigs/Avian|avian]] (rigId); animation set `anim_avian`.
 - **Dimensions:** 13.8 m high × 30 m long × 51.6 m wide; prefab scale 50.
 - **Physics:** 378000 kg, gravity ×1, poise 12710, knockback resistance 0.29, death style `tumble_feathers_burst`.
 - **Navigation:** speed 14.04 m/s, turn 110°/s, stopping distance 6.4 m.

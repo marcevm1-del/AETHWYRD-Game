@@ -26,7 +26,7 @@ tags: [monster, insects-arachnids, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 16120 · 490 · 392 · 343 · 392 · 135 |
 | XP · gold | 127464 · 1225 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/arachnid\|arachnid]] · `anim_octopod` |
+| Rig · animation | [[Systems/Rigs/Arachnid\|arachnid]] · `anim_octopod` |
 | Habitats | [[Regions/Umbravel\|Umbravel]] |
 | Tyrant | Yes |
 | Genre | Classic Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, insects-arachnids, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/arachnid|arachnid]] (rigId); animation set `anim_octopod`.
+- **Rig:** [[Systems/Rigs/Arachnid|arachnid]] (rigId); animation set `anim_octopod`.
 - **Dimensions:** 1.12 m high × 4 m long × 2.74 m wide; prefab scale 4.
 - **Physics:** 2112 kg, gravity ×1.4, poise 489, knockback resistance 0.32, death style `flip_legs_curl`.
 - **Navigation:** speed 10.19 m/s, turn 300°/s, stopping distance 1.4 m.

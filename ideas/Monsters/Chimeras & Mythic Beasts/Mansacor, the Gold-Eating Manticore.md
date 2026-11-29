@@ -26,7 +26,7 @@ tags: [monster, chimeras-mythic-beasts, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 34118 · 775 · 646 · 517 · 581 · 100 |
 | XP · gold | 199864 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Zaruma\|Zaruma]] |
 | Tyrant | Yes |
 | Genre | World Myth |
@@ -36,7 +36,7 @@ tags: [monster, chimeras-mythic-beasts, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 3.25 m high × 5 m long × 0.8 m wide; prefab scale 1.25.
 - **Physics:** 3250 kg, gravity ×1.32, poise 158, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 7.94 m/s, turn 143°/s, stopping distance 1.4 m.

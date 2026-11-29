@@ -26,7 +26,7 @@ tags: [monster, killer-insects]
 | HP · ATK · DEF · MATK · MDEF · SPD | 5906 · 234 · 187 · 164 · 187 · 135 |
 | XP · gold | 1888 · 423 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/serpent\|serpent]] · `anim_serpent` |
+| Rig · animation | [[Systems/Rigs/Serpent\|serpent]] · `anim_serpent` |
 | Habitats | [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]], [[Regions/Umbravel\|Umbravel]], [[Regions/Moraveil\|Moraveil]] |
 | Genre | Dungeon Crawl |
 | Trope | The rookie-killing ants of the early dungeon floors (DanMachi) |
@@ -35,7 +35,7 @@ tags: [monster, killer-insects]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/serpent|serpent]] (rigId); animation set `anim_serpent`.
+- **Rig:** [[Systems/Rigs/Serpent|serpent]] (rigId); animation set `anim_serpent`.
 - **Dimensions:** 0.24 m high × 6 m long × 0.6 m wide; prefab scale 1.5.
 - **Physics:** 496.8 kg, gravity ×1.2, poise 127, knockback resistance 0.46, death style `limp_chain`.
 - **Navigation:** speed 6.63 m/s, turn 122°/s, stopping distance 0.61 m.

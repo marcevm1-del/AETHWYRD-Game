@@ -26,7 +26,7 @@ tags: [monster, chimeras-mythic-beasts]
 | HP · ATK · DEF · MATK · MDEF · SPD | 34118 · 775 · 646 · 517 · 581 · 100 |
 | XP · gold | 9993 · 1815 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Zarvan\|Zarvan]], [[Regions/Nox Dominion\|Nox Dominion]], [[Regions/Sunscar\|Sunscar]], [[Regions/Zaruma\|Zaruma]], [[Regions/Iron Hold\|Iron Hold]] |
 | Genre | World Myth |
 | Trope | Greek, Persian and East Asian mythic beasts |
@@ -35,7 +35,7 @@ tags: [monster, chimeras-mythic-beasts]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 3.25 m high × 5 m long × 0.8 m wide; prefab scale 1.25.
 - **Physics:** 2500 kg, gravity ×1.2, poise 137, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 9.06 m/s, turn 143°/s, stopping distance 1.4 m.

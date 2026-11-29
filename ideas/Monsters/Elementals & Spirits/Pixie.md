@@ -26,7 +26,7 @@ tags: [monster, elementals-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 712 · 114 · 91 · 80 · 91 · 135 |
 | XP · gold | 559 · 147 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_flyer_small` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_flyer_small` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]], [[Regions/Mossdeep\|Mossdeep]], [[Regions/Sylvaran\|Sylvaran]] |
 | Genre | Spirit Realm |
 | Trope | Spirits you can contract with; elemental kings |
@@ -35,7 +35,7 @@ tags: [monster, elementals-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (override); animation set `anim_flyer_small`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (override); animation set `anim_flyer_small`.
 - **Dimensions:** 0.2 m high × 0.06 m long × 0.13 m wide; prefab scale 0.2.
 - **Physics:** 0.5 kg, gravity ×0, poise 4, knockback resistance 0.03, death style `dissolve_into_motes`.
 - **Navigation:** speed 2.24 m/s, turn 900°/s, stopping distance 0.5 m.

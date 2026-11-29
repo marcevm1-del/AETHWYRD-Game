@@ -27,7 +27,7 @@ tags: [monster, lycanthropes]
 | HP · ATK · DEF · MATK · MDEF · SPD | 30683 · 775 · 646 · 517 · 581 · 100 |
 | XP · gold | 9993 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Shen-Lu\|Shen-Lu]], [[Regions/Hoshizora\|Hoshizora]] |
 | Genre | Gothic Horror |
 | Trope | Moon-cursed transformation horror |
@@ -36,7 +36,7 @@ tags: [monster, lycanthropes]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 3.6 m high × 1.08 m long × 1.15 m wide; prefab scale 2.
 - **Physics:** 576.2 kg, gravity ×1.35, poise 124, knockback resistance 0.45, death style `ragdoll`.
 - **Navigation:** speed 7.31 m/s, turn 211°/s, stopping distance 1.01 m.

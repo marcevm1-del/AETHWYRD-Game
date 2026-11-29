@@ -13,7 +13,7 @@ tags: [quest, main]
 | Rank · type | F · Main |
 | Giver | [[NPCs/Marta Gruel\|Marta Gruel]] |
 | Region | [[Regions/Whisperwood\|Whisperwood]] |
-| Prerequisites | quest [[Quests/The Wooden Card\|The Wooden Card]]; flag [[Systems/Flags/guild_registered\|guild_registered]]; Act 1 |
+| Prerequisites | quest [[Quests/The Wooden Card\|The Wooden Card]]; flag [[Systems/Flags/Guild Registered\|guild_registered]]; Act 1 |
 | Rewards | 40 XP |
 
 ## Objectives
@@ -28,4 +28,4 @@ tags: [quest, main]
 3. **Investigate and act:** follow the objectives; where permitted, support combat with tracking, conversation, stealth, crafting or monster knowledge.
 4. **Return and resolve:** claim the listed rewards and apply only the story flags or world-state changes recorded in source data.
 
-**Flags set:** [[Systems/Flags/met_brother_caspian|met_brother_caspian]]
+**Flags set:** [[Systems/Flags/Met Brother Caspian|met_brother_caspian]]

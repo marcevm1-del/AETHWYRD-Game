@@ -26,7 +26,7 @@ tags: [monster, undead]
 | HP · ATK · DEF · MATK · MDEF · SPD | 16640 · 356 · 416 · 832 · 772 · 90 |
 | XP · gold | 8719 · 1611 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_floating` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_floating` |
 | Habitats | [[Regions/Zarvan\|Zarvan]], [[Regions/Gearholm\|Gearholm]], [[Regions/Sunscar\|Sunscar]], [[Regions/Haneul\|Haneul]], [[Regions/Vharlen\|Vharlen]] |
 | Genre | Gothic Horror |
 | Trope | Graveyard night threats; the lich and its phylactery; the vampire noble |
@@ -35,7 +35,7 @@ tags: [monster, undead]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (rigId); animation set `anim_floating`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (rigId); animation set `anim_floating`.
 - **Dimensions:** 2.2 m high × 0.66 m long × 1.41 m wide; prefab scale 2.2.
 - **Physics:** 1.2 kg, gravity ×0, poise 26, knockback resistance 0.15, death style `dissolve_into_motes`.
 - **Navigation:** speed 8.14 m/s, turn 485°/s, stopping distance 0.95 m.

@@ -27,7 +27,7 @@ tags: [monster, shadows]
 | HP · ATK · DEF · MATK · MDEF · SPD | 10227 · 425 · 354 · 283 · 319 · 100 |
 | XP · gold | 3743 · 769 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]], [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]], [[Regions/Umbravel\|Umbravel]] |
 | Genre | Dungeon Crawl |
 | Trope | Dungeon-born shadow warriors (DanMachi War Shadows) |
@@ -36,7 +36,7 @@ tags: [monster, shadows]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 1.37 m high × 2.1 m long × 0.34 m wide; prefab scale 0.525.
 - **Physics:** 185.2 kg, gravity ×1.2, poise 74, knockback resistance 0.94, death style `heavy_fall_dust`.
 - **Navigation:** speed 6.15 m/s, turn 221°/s, stopping distance 0.82 m.

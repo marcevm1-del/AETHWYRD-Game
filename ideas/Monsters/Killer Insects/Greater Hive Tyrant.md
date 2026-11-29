@@ -27,7 +27,7 @@ tags: [monster, killer-insects]
 | HP · ATK · DEF · MATK · MDEF · SPD | 55622 · 914 · 762 · 610 · 686 · 100 |
 | XP · gold | 13063 · 2293 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/wyvern\|wyvern]] · `anim_wyvern` |
+| Rig · animation | [[Systems/Rigs/Wyvern\|wyvern]] · `anim_wyvern` |
 | Habitats | [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]], [[Regions/Great Labyrinth (Floors 91-120)\|Great Labyrinth (Floors 91-120)]] |
 | Genre | Dungeon Crawl |
 | Trope | The rookie-killing ants of the early dungeon floors (DanMachi) |
@@ -36,7 +36,7 @@ tags: [monster, killer-insects]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
+- **Rig:** [[Systems/Rigs/Wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
 - **Dimensions:** 5.6 m high × 11.2 m long × 17.09 m wide; prefab scale 1.867.
 - **Physics:** 6462.7 kg, gravity ×1, poise 511, knockback resistance 0.98, death style `crash_slide`.
 - **Navigation:** speed 8.22 m/s, turn 179°/s, stopping distance 1.3 m.

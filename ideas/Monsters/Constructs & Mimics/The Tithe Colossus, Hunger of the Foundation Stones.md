@@ -26,7 +26,7 @@ tags: [monster, constructs-mimics, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 31630 · 490 · 735 · 294 · 490 · 70 |
 | XP · gold | 127464 · 1225 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/golem\|golem]] · `anim_golem` |
+| Rig · animation | [[Systems/Rigs/Golem\|golem]] · `anim_golem` |
 | Habitats | [[Regions/Velmark\|Velmark]] |
 | Tyrant | Yes |
 | Genre | Ancient Ruins |
@@ -36,7 +36,7 @@ tags: [monster, constructs-mimics, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/golem|golem]] (rigId); animation set `anim_golem`.
+- **Rig:** [[Systems/Rigs/Golem|golem]] (rigId); animation set `anim_golem`.
 - **Dimensions:** 7 m high × 2.1 m long × 2.94 m wide; prefab scale 2.333.
 - **Physics:** 15640.8 kg, gravity ×1.08, poise 562, knockback resistance 1, death style `crumble_into_rubble`.
 - **Navigation:** speed 4.54 m/s, turn 76°/s, stopping distance 1.94 m.

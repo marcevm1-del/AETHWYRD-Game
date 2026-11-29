@@ -27,7 +27,7 @@ tags: [monster, insects-arachnids]
 | HP · ATK · DEF · MATK · MDEF · SPD | 1696 · 114 · 171 · 68 · 114 · 70 |
 | XP · gold | 559 · 147 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/hexapod\|hexapod]] · `anim_hexapod` |
+| Rig · animation | [[Systems/Rigs/Hexapod\|hexapod]] · `anim_hexapod` |
 | Habitats | [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]], [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]] |
 | Genre | Classic Fantasy |
 | Trope | Giant insects as low-floor threats; the arachne as an intelligent monster race |
@@ -36,7 +36,7 @@ tags: [monster, insects-arachnids]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/hexapod|hexapod]] (override (base species)); animation set `anim_hexapod`.
+- **Rig:** [[Systems/Rigs/Hexapod|hexapod]] (override (base species)); animation set `anim_hexapod`.
 - **Dimensions:** 0.3 m high × 0.9 m long × 0.46 m wide; prefab scale 1.125.
 - **Physics:** 41.7 kg, gravity ×1.54, poise 41, knockback resistance 0.43, death style `flip_legs_curl`.
 - **Navigation:** speed 2.99 m/s, turn 527°/s, stopping distance 0.53 m.

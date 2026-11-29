@@ -26,7 +26,7 @@ tags: [monster, sandborne]
 | HP · ATK · DEF · MATK · MDEF · SPD | 5399 · 202 · 303 · 121 · 202 · 70 |
 | XP · gold | 1477 · 342 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/hexapod\|hexapod]] · `anim_hexapod` |
+| Rig · animation | [[Systems/Rigs/Hexapod\|hexapod]] · `anim_hexapod` |
 | Habitats | [[Regions/Dunewhale Drift\|Dunewhale Drift]], [[Regions/Zarvan\|Zarvan]], [[Regions/Sunscar\|Sunscar]], [[Regions/Zaruma\|Zaruma]] |
 | Genre | Desert Epic |
 | Trope | Desert giants and sandworms (Dune, Children of the Whales) |
@@ -35,7 +35,7 @@ tags: [monster, sandborne]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/hexapod|hexapod]] (rigId); animation set `anim_hexapod`.
+- **Rig:** [[Systems/Rigs/Hexapod|hexapod]] (rigId); animation set `anim_hexapod`.
 - **Dimensions:** 0.66 m high × 2 m long × 1.02 m wide; prefab scale 2.5.
 - **Physics:** 352 kg, gravity ×1.4, poise 146, knockback resistance 0.31, death style `flip_legs_curl`.
 - **Navigation:** speed 4.94 m/s, turn 354°/s, stopping distance 0.68 m.

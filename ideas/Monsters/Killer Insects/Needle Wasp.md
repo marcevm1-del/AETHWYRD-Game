@@ -26,7 +26,7 @@ tags: [monster, killer-insects]
 | HP · ATK · DEF · MATK · MDEF · SPD | 1034 · 138 · 110 · 97 · 110 · 135 |
 | XP · gold | 776 · 195 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/hexapod\|hexapod]] · `anim_flyer_small` |
+| Rig · animation | [[Systems/Rigs/Hexapod\|hexapod]] · `anim_flyer_small` |
 | Habitats | [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]], [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]] |
 | Genre | Dungeon Crawl |
 | Trope | The rookie-killing ants of the early dungeon floors (DanMachi) |
@@ -35,7 +35,7 @@ tags: [monster, killer-insects]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/hexapod|hexapod]] (override); animation set `anim_flyer_small`.
+- **Rig:** [[Systems/Rigs/Hexapod|hexapod]] (override); animation set `anim_flyer_small`.
 - **Dimensions:** 0.1 m high × 0.3 m long × 0.15 m wide; prefab scale 0.375.
 - **Physics:** 1.2 kg, gravity ×1.4, poise 7, knockback resistance 0.28, death style `flip_legs_curl`.
 - **Navigation:** speed 2.11 m/s, turn 900°/s, stopping distance 0.5 m.

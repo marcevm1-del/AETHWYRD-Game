@@ -2,6 +2,12 @@
 
 Newest first. Each entry is one push to GitHub; the vault copy is pulled right after. Test counts are Core rules + Unity PlayMode. The milestone table and controls are in [[ring0_plan]].
 
+## 2026-11-30
+
+| Commit | What changed | Tests |
+|---|---|---|
+| Vault names | Owner asked for readable names in `ideas/`. The vault build now names design-bible notes and folders in words (`13 Production/World Map Concept`, not `13_Production/world_map_concept`), and rig and story-flag notes too (`Rank E Reached`). Links between bible docs follow the new names. Repo files keep their names. Unresolved vault links: 682, was 685 (mostly local-only monster images). No game code changed | 825 |
+
 ## 2026-11-29
 
 | Commit | What changed | Tests |

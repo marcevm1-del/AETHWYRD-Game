@@ -46,4 +46,4 @@ Preparation is advice, not a hard build check. Learn tells, use movement and def
 3. **Investigate and act:** follow the objectives; where permitted, support combat with tracking, conversation, stealth, crafting or monster knowledge.
 4. **Return and resolve:** claim the listed rewards and apply only the story flags or world-state changes recorded in source data.
 
-**Flags set:** [[Systems/Flags/rank_e_reached|rank_e_reached]], [[Systems/Flags/tyrant_slain_reg_whisperwood|tyrant_slain_reg_whisperwood]]
+**Flags set:** [[Systems/Flags/Rank E Reached|rank_e_reached]], [[Systems/Flags/Tyrant Slain Reg Whisperwood|tyrant_slain_reg_whisperwood]]

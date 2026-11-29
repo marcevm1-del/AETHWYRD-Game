@@ -26,7 +26,7 @@ tags: [monster, aquatic]
 | HP · ATK · DEF · MATK · MDEF · SPD | 586 · 91 · 68 · 68 · 68 · 110 |
 | XP · gold | 559 · 147 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/swarm\|swarm]] · `anim_swarm` |
+| Rig · animation | [[Systems/Rigs/Swarm\|swarm]] · `anim_swarm` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Greymoor\|Greymoor]], [[Regions/Lirian\|Lirian]] |
 | Genre | Seafaring |
 | Trope | Sea kings and krakens (One Piece), sirens and merfolk |
@@ -35,7 +35,7 @@ tags: [monster, aquatic]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/swarm|swarm]] (rigId); animation set `anim_swarm`.
+- **Rig:** [[Systems/Rigs/Swarm|swarm]] (rigId); animation set `anim_swarm`.
 - **Dimensions:** 0.2 m high × 0.08 m long × 0.02 m wide; prefab scale 0.067.
 - **Physics:** 0.5 kg, gravity ×0, poise 4, knockback resistance 1, death style `scatter_and_fall`.
 - **Navigation:** speed 2.08 m/s, turn 900°/s, stopping distance 0.5 m.

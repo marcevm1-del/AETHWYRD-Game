@@ -26,7 +26,7 @@ tags: [monster, shadows]
 | HP · ATK · DEF · MATK · MDEF · SPD | 4242 · 242 · 202 · 162 · 182 · 100 |
 | XP · gold | 1477 · 342 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]], [[Regions/Umbravel\|Umbravel]], [[Regions/Iron Hold\|Iron Hold]], [[Regions/Strife Marches\|Strife Marches]] |
 | Genre | Dungeon Crawl |
 | Trope | Dungeon-born shadow warriors (DanMachi War Shadows) |
@@ -35,7 +35,7 @@ tags: [monster, shadows]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 2 m high × 0.6 m long × 0.64 m wide; prefab scale 1.111.
 - **Physics:** 104 kg, gravity ×1.5, poise 69, knockback resistance 0.36, death style `ragdoll`.
 - **Navigation:** speed 5.72 m/s, turn 283°/s, stopping distance 0.74 m.

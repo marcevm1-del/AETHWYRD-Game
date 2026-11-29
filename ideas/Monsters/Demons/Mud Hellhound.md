@@ -27,7 +27,7 @@ tags: [monster, demons]
 | HP · ATK · DEF · MATK · MDEF · SPD | 4825 · 281 · 234 · 187 · 211 · 100 |
 | XP · gold | 1888 · 423 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Iron Hold\|Iron Hold]], [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]] |
 | Genre | Abyssal |
 | Trope | Demons as a people of the Abyss, not just evil (Frieren, Maoyuu) |
@@ -36,7 +36,7 @@ tags: [monster, demons]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 0.98 m high × 1.5 m long × 0.24 m wide; prefab scale 0.375.
 - **Physics:** 87.8 kg, gravity ×1.32, poise 56, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 4.79 m/s, turn 261°/s, stopping distance 0.7 m.

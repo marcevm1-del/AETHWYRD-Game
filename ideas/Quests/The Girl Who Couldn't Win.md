@@ -14,7 +14,7 @@ tags: [quest, companion]
 | Giver | [[NPCs/Lyra Brightwood\|Lyra Brightwood]] |
 | Region | [[Regions/Whisperwood\|Whisperwood]] |
 | Requirements | minLevel: 5; partySize: 2 |
-| Prerequisites | quest [[Quests/The Wooden Card\|The Wooden Card]]; flag [[Systems/Flags/guild_registered\|guild_registered]]; Act 1 |
+| Prerequisites | quest [[Quests/The Wooden Card\|The Wooden Card]]; flag [[Systems/Flags/Guild Registered\|guild_registered]]; Act 1 |
 | Rewards | 6 GP, 300 XP, [[Items/Hunter's Skewer\|Hunter's Skewer]] |
 
 ## Objectives
@@ -30,4 +30,4 @@ tags: [quest, companion]
 3. **Investigate and act:** follow the objectives; where permitted, support combat with tracking, conversation, stealth, crafting or monster knowledge.
 4. **Return and resolve:** claim the listed rewards and apply only the story flags or world-state changes recorded in source data.
 
-**Flags set:** [[Systems/Flags/lyra_arc_first_morning|lyra_arc_first_morning]]
+**Flags set:** [[Systems/Flags/Lyra Arc First Morning|lyra_arc_first_morning]]

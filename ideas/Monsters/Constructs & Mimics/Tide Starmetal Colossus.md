@@ -27,7 +27,7 @@ tags: [monster, constructs-mimics]
 | HP · ATK · DEF · MATK · MDEF · SPD | 222604 · 1186 · 1779 · 712 · 1186 · 70 |
 | XP · gold | 26706 · 4286 |
 | Ring | 9 |
-| Rig · animation | [[Systems/Rigs/golem\|golem]] · `anim_golem` |
+| Rig · animation | [[Systems/Rigs/Golem\|golem]] · `anim_golem` |
 | Habitats | [[Regions/Vesper\|Vesper]], [[Regions/Great Labyrinth (Floors 91-120)\|Great Labyrinth (Floors 91-120)]] |
 | Genre | Ancient Ruins |
 | Trope | Treasure-chest mimics and ancient guardian golems |
@@ -36,7 +36,7 @@ tags: [monster, constructs-mimics]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/golem|golem]] (rigId); animation set `anim_golem`.
+- **Rig:** [[Systems/Rigs/Golem|golem]] (rigId); animation set `anim_golem`.
 - **Dimensions:** 120 m high × 36 m long × 50.4 m wide; prefab scale 40.
 - **Physics:** 87091200 kg, gravity ×1.2, poise 2783, knockback resistance 1, death style `crumble_into_rubble`.
 - **Navigation:** speed 19.89 m/s, turn 60°/s, stopping distance 12.4 m.

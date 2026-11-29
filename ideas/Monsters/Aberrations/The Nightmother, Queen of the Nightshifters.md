@@ -26,7 +26,7 @@ tags: [monster, aberrations, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 23628 · 808 · 581 · 581 · 581 · 100 |
 | XP · gold | 199864 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/Lumbaya\|Lumbaya]] |
 | Tyrant | Yes |
 | Genre | Cosmic Horror |
@@ -36,7 +36,7 @@ tags: [monster, aberrations, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 2.2 m high × 2.36 m long × 2.31 m wide; prefab scale 1.1.
 - **Physics:** 319.4 kg, gravity ×1.2, poise 146, knockback resistance 0.75, death style `collapse_and_melt`.
 - **Navigation:** speed 7.97 m/s, turn 337°/s, stopping distance 1.06 m.

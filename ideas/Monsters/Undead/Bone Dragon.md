@@ -26,7 +26,7 @@ tags: [monster, undead]
 | HP · ATK · DEF · MATK · MDEF · SPD | 88149 · 991 · 914 · 991 · 914 · 100 |
 | XP · gold | 13063 · 2293 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/dragon\|dragon]] · `anim_dragon` |
+| Rig · animation | [[Systems/Rigs/Dragon\|dragon]] · `anim_dragon` |
 | Habitats | [[Regions/Vesper\|Vesper]], [[Regions/Nox Dominion\|Nox Dominion]] |
 | Genre | Gothic Horror |
 | Trope | Graveyard night threats; the lich and its phylactery; the vampire noble |
@@ -35,7 +35,7 @@ tags: [monster, undead]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/dragon|dragon]] (rigId); animation set `anim_dragon`.
+- **Rig:** [[Systems/Rigs/Dragon|dragon]] (rigId); animation set `anim_dragon`.
 - **Dimensions:** 11.2 m high × 20 m long × 28.2 m wide; prefab scale 1.667.
 - **Physics:** 55200 kg, gravity ×1, poise 981, knockback resistance 1, death style `cinematic_collapse`.
 - **Navigation:** speed 10.48 m/s, turn 134°/s, stopping distance 2 m.

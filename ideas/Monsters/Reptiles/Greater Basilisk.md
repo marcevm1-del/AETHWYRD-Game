@@ -27,7 +27,7 @@ tags: [monster, reptiles]
 | HP · ATK · DEF · MATK · MDEF · SPD | 20671 · 530 · 442 · 354 · 398 · 100 |
 | XP · gold | 5386 · 1057 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Dunewhale Drift\|Dunewhale Drift]], [[Regions/Zarvan\|Zarvan]], [[Regions/Zaruma\|Zaruma]] |
 | Genre | Classic Fantasy |
 | Trope | Lizardmen as a proud people; the petrifying basilisk |
@@ -36,7 +36,7 @@ tags: [monster, reptiles]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 4.16 m high × 6.4 m long × 1.02 m wide; prefab scale 1.6.
 - **Physics:** 6815.7 kg, gravity ×1.32, poise 142, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 8.56 m/s, turn 126°/s, stopping distance 1.68 m.

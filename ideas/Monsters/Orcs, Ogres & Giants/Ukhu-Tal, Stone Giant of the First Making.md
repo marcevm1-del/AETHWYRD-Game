@@ -26,7 +26,7 @@ tags: [monster, orcs-ogres-giants, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 86788 · 762 · 1143 · 457 · 762 · 70 |
 | XP · gold | 261258 · 2293 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_large_biped` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_large_biped` |
 | Habitats | [[Regions/Apu Highlands\|Apu Highlands]] |
 | Tyrant | Yes |
 | Genre | Classic Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, orcs-ogres-giants, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (rigId); animation set `anim_large_biped`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (rigId); animation set `anim_large_biped`.
 - **Dimensions:** 25 m high × 7.5 m long × 10.5 m wide; prefab scale 7.143.
 - **Physics:** 365625 kg, gravity ×1.43, poise 818, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 14.73 m/s, turn 76°/s, stopping distance 5.4 m.

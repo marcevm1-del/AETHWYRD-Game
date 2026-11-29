@@ -27,7 +27,7 @@ tags: [monster, yokai-inspired-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 5707 · 338 · 243 · 243 · 243 · 100 |
 | XP · gold | 2395 · 521 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/Haneul\|Haneul]], [[Regions/Hoshizora\|Hoshizora]] |
 | Genre | Japanese Folklore |
 | Trope | Gentle and terrifying spirits (Natsume's Book of Friends, Mushishi, Inuyasha) |
@@ -36,7 +36,7 @@ tags: [monster, yokai-inspired-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 1.7 m high × 1.82 m long × 1.79 m wide; prefab scale 0.85.
 - **Physics:** 147.4 kg, gravity ×1.2, poise 70, knockback resistance 0.69, death style `collapse_and_melt`.
 - **Navigation:** speed 6.37 m/s, turn 383°/s, stopping distance 0.91 m.

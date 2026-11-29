@@ -27,7 +27,7 @@ tags: [monster, elementals-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 57902 · 1058 · 882 · 706 · 794 · 100 |
 | XP · gold | 16552 · 2821 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Sky Archipelago\|Sky Archipelago]], [[Regions/Nox Dominion\|Nox Dominion]] |
 | Genre | Spirit Realm |
 | Trope | Spirits you can contract with; elemental kings |
@@ -36,7 +36,7 @@ tags: [monster, elementals-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 6 m high × 1.8 m long × 1.92 m wide; prefab scale 3.333.
 - **Physics:** 2667.6 kg, gravity ×1.35, poise 187, knockback resistance 0.51, death style `ragdoll`.
 - **Navigation:** speed 8.11 m/s, turn 163°/s, stopping distance 1.42 m.

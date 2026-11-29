@@ -26,7 +26,7 @@ tags: [monster, avians]
 | HP · ATK · DEF · MATK · MDEF · SPD | 3037 · 202 · 162 · 141 · 162 · 135 |
 | XP · gold | 1477 · 342 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/avian\|avian]] · `anim_avian` |
+| Rig · animation | [[Systems/Rigs/Avian\|avian]] · `anim_avian` |
 | Habitats | [[Regions/Hoshizora\|Hoshizora]], [[Regions/Fanghold\|Fanghold]], [[Regions/Strife Marches\|Strife Marches]], [[Regions/Velmark\|Velmark]] |
 | Genre | High Fantasy |
 | Trope | Griffons, harpies and phoenixes of classic fantasy |
@@ -35,7 +35,7 @@ tags: [monster, avians]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/avian|avian]] (rigId); animation set `anim_avian`.
+- **Rig:** [[Systems/Rigs/Avian|avian]] (rigId); animation set `anim_avian`.
 - **Dimensions:** 0.74 m high × 1.6 m long × 2.75 m wide; prefab scale 2.667.
 - **Physics:** 51.6 kg, gravity ×0.8, poise 76, knockback resistance 0.11, death style `tumble_feathers_burst`.
 - **Navigation:** speed 4.28 m/s, turn 474°/s, stopping distance 0.72 m.

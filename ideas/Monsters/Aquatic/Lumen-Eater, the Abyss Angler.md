@@ -26,7 +26,7 @@ tags: [monster, aquatic, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 40104 · 808 · 581 · 581 · 581 · 100 |
 | XP · gold | 199864 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/aquatic\|aquatic]] · `anim_fish` |
+| Rig · animation | [[Systems/Rigs/Aquatic\|aquatic]] · `anim_fish` |
 | Habitats | [[Regions/Hollow Sea\|Hollow Sea]] |
 | Tyrant | Yes |
 | Genre | Seafaring |
@@ -36,7 +36,7 @@ tags: [monster, aquatic, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/aquatic|aquatic]] (rigId); animation set `anim_fish`.
+- **Rig:** [[Systems/Rigs/Aquatic|aquatic]] (rigId); animation set `anim_fish`.
 - **Dimensions:** 4.8 m high × 12 m long × 4.32 m wide; prefab scale 8.
 - **Physics:** 39744 kg, gravity ×1, poise 2112, knockback resistance 0.45, death style `float_belly_up`.
 - **Navigation:** speed 16.05 m/s, turn 115°/s, stopping distance 1.84 m.

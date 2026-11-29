@@ -26,7 +26,7 @@ tags: [monster, orcs-ogres-giants, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 50095 · 646 · 969 · 388 · 646 · 70 |
 | XP · gold | 199864 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_large_biped` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_large_biped` |
 | Habitats | [[Regions/Zarvan\|Zarvan]] |
 | Tyrant | Yes |
 | Genre | Classic Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, orcs-ogres-giants, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (rigId); animation set `anim_large_biped`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (rigId); animation set `anim_large_biped`.
 - **Dimensions:** 8 m high × 2.4 m long × 3.36 m wide; prefab scale 2.286.
 - **Physics:** 9216 kg, gravity ×1.3, poise 426, knockback resistance 0.9, death style `heavy_fall_dust`.
 - **Navigation:** speed 10.99 m/s, turn 134°/s, stopping distance 2 m.

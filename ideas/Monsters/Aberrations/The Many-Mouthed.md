@@ -26,7 +26,7 @@ tags: [monster, aberrations]
 | HP · ATK · DEF · MATK · MDEF · SPD | 16206 · 553 · 398 · 398 · 398 · 100 |
 | XP · gold | 5386 · 1057 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]], [[Regions/Aurumdeep\|Aurumdeep]], [[Regions/Hollow Sea\|Hollow Sea]], [[Regions/Umbravel\|Umbravel]], [[Regions/Strife Marches\|Strife Marches]] |
 | Genre | Cosmic Horror |
 | Trope | Mimicking things in the dark |
@@ -35,7 +35,7 @@ tags: [monster, aberrations]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 4 m high × 4.29 m long × 4.2 m wide; prefab scale 2.
 - **Physics:** 1920 kg, gravity ×0.84, poise 292, knockback resistance 0.72, death style `collapse_and_melt`.
 - **Navigation:** speed 10.23 m/s, turn 250°/s, stopping distance 1.6 m.

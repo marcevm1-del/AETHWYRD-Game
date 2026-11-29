@@ -27,7 +27,7 @@ tags: [monster, slimes]
 | HP · ATK · DEF · MATK · MDEF · SPD | 2408 · 216 · 162 · 162 · 162 · 110 |
 | XP · gold | 2395 · 521 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/blob\|blob]] · `anim_blob` |
+| Rig · animation | [[Systems/Rigs/Blob\|blob]] · `anim_blob` |
 | Habitats | [[Regions/Moraveil\|Moraveil]], [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]] |
 | Genre | Classic Fantasy |
 | Trope | The cute first enemy (Dragon Quest) and the evolving hero (Tensura) |
@@ -36,7 +36,7 @@ tags: [monster, slimes]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/blob|blob]] (rigId); animation set `anim_blob`.
+- **Rig:** [[Systems/Rigs/Blob|blob]] (rigId); animation set `anim_blob`.
 - **Dimensions:** 0.3 m high × 0.28 m long × 0.27 m wide; prefab scale 0.6.
 - **Physics:** 18.4 kg, gravity ×1.76, poise 28, knockback resistance 0.34, death style `splat_dissolve`.
 - **Navigation:** speed 2.73 m/s, turn 657°/s, stopping distance 0.54 m.

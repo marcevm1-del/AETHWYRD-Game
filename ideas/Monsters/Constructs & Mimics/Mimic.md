@@ -26,7 +26,7 @@ tags: [monster, constructs-mimics]
 | HP · ATK · DEF · MATK · MDEF · SPD | 3053 · 253 · 182 · 127 · 182 · 100 |
 | XP · gold | 1477 · 342 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_mimic` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_mimic` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]], [[Regions/Velmark\|Velmark]], [[Regions/Umbravel\|Umbravel]], [[Regions/Strife Marches\|Strife Marches]] |
 | Genre | Ancient Ruins |
 | Trope | Treasure-chest mimics and ancient guardian golems |
@@ -35,7 +35,7 @@ tags: [monster, constructs-mimics]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_mimic`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_mimic`.
 - **Dimensions:** 1 m high × 1.07 m long × 1.05 m wide; prefab scale 0.5.
 - **Physics:** 30 kg, gravity ×1.2, poise 28, knockback resistance 0.66, death style `collapse_and_melt`.
 - **Navigation:** speed 5.12 m/s, turn 500°/s, stopping distance 0.7 m.

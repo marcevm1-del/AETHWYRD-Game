@@ -27,7 +27,7 @@ tags: [monster, centaurs-taurs]
 | HP · ATK · DEF · MATK · MDEF · SPD | 10704 · 425 · 354 · 283 · 319 · 100 |
 | XP · gold | 3743 · 769 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/taur\|taur]] · `anim_taur` |
+| Rig · animation | [[Systems/Rigs/Taur\|taur]] · `anim_taur` |
 | Habitats | [[Regions/Moraveil\|Moraveil]], [[Regions/Strife Marches\|Strife Marches]] |
 | Genre | Steppe Epic |
 | Trope | Proud nomadic centaur tribes |
@@ -36,7 +36,7 @@ tags: [monster, centaurs-taurs]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/taur|taur]] (rigId); animation set `anim_taur`.
+- **Rig:** [[Systems/Rigs/Taur|taur]] (rigId); animation set `anim_taur`.
 - **Dimensions:** 2.52 m high × 2.4 m long × 0.58 m wide; prefab scale 1.
 - **Physics:** 276.5 kg, gravity ×1.3, poise 94, knockback resistance 0.69, death style `ragdoll_slide`.
 - **Navigation:** speed 8.53 m/s, turn 232°/s, stopping distance 0.78 m.
