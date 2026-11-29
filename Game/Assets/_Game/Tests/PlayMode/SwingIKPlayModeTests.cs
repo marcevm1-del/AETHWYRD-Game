@@ -78,11 +78,16 @@ namespace Ascend.Game.Tests
             var first = new Dictionary<int, Vector3>();
             var last = new Dictionary<int, Vector3>();
             var lastLeft = new Dictionary<int, Vector3>();
-            int presses = 0;
+            // One press per hit, made while that hit is Active or recovering (the chain buffers one press), as a player would.
+            int presses = 0, pressedDuring = -1;
             for (int frame = 0; frame < 900 && !(last.ContainsKey(3) && bridge.Phase != AttackPhase.Active); frame++)
             {
                 var phase = bridge.Phase;
-                if (presses < 4 && (presses == 0 || phase == AttackPhase.Active || phase == AttackPhase.Recovery)) { combat.Attack(); presses++; }
+                if (presses == 0) { combat.Attack(); presses++; }
+                else if (presses < 4 && (phase == AttackPhase.Active || phase == AttackPhase.Recovery) && bridge.HitIndex != pressedDuring)
+                {
+                    combat.Attack(); presses++; pressedDuring = bridge.HitIndex;
+                }
                 yield return null;
                 if (bridge.Phase != AttackPhase.Active) continue;
                 int hit = bridge.HitIndex;
