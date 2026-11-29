@@ -26,7 +26,7 @@ tags: [monster, aquatic]
 | HP · ATK · DEF · MATK · MDEF · SPD | 31691 · 613 · 441 · 441 · 441 · 100 |
 | XP · gold | 6373 · 1225 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/tentacled\|tentacled]] · `anim_cephalopod` |
+| Rig · animation | [[Systems/Rigs/Tentacled\|tentacled]] · `anim_cephalopod` |
 | Habitats | [[Regions/Goldmere Coast\|Goldmere Coast]], [[Regions/Whitewater Reach\|Whitewater Reach]], [[Regions/True-Name Isles\|True-Name Isles]], [[Regions/Lirian\|Lirian]] |
 | Genre | Seafaring |
 | Trope | Sea kings and krakens (One Piece), sirens and merfolk |
@@ -35,7 +35,7 @@ tags: [monster, aquatic]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/tentacled|tentacled]] (rigId); animation set `anim_cephalopod`.
+- **Rig:** [[Systems/Rigs/Tentacled|tentacled]] (rigId); animation set `anim_cephalopod`.
 - **Dimensions:** 13.75 m high × 25 m long × 30 m wide; prefab scale 8.333.
 - **Physics:** 328125 kg, gravity ×1, poise 3593, knockback resistance 0.82, death style `sink_limp`.
 - **Navigation:** speed 17.16 m/s, turn 60°/s, stopping distance 5.4 m.

@@ -27,7 +27,7 @@ tags: [monster, beasts]
 | HP · ATK · DEF · MATK · MDEF · SPD | 73530 · 1145 · 954 · 763 · 859 · 100 |
 | XP · gold | 18792 · 3152 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Calamity Steppe\|Calamity Steppe]] |
 | Genre | Classic Fantasy |
 | Trope | The horned rabbit "rookie killer" and wolf packs of every isekai starter forest |
@@ -36,7 +36,7 @@ tags: [monster, beasts]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 5.85 m high × 9 m long × 1.44 m wide; prefab scale 2.25.
 - **Physics:** 13851 kg, gravity ×1.08, poise 215, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 13.24 m/s, turn 107°/s, stopping distance 2.2 m.

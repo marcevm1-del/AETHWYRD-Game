@@ -27,7 +27,7 @@ tags: [monster, elementals-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 16297 · 294 · 343 · 686 · 637 · 90 |
 | XP · gold | 6373 · 1225 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_floating` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_floating` |
 | Habitats | [[Regions/Shen-Lu\|Shen-Lu]], [[Regions/Hoshizora\|Hoshizora]] |
 | Genre | Spirit Realm |
 | Trope | Spirits you can contract with; elemental kings |
@@ -36,7 +36,7 @@ tags: [monster, elementals-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (rigId); animation set `anim_floating`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (rigId); animation set `anim_floating`.
 - **Dimensions:** 5 m high × 1.5 m long × 3.2 m wide; prefab scale 5.
 - **Physics:** 11.9 kg, gravity ×0, poise 79, knockback resistance 0.12, death style `dissolve_into_motes`.
 - **Navigation:** speed 11.52 m/s, turn 322°/s, stopping distance 1.65 m.

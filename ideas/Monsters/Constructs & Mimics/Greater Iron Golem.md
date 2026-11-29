@@ -27,7 +27,7 @@ tags: [monster, constructs-mimics]
 | HP · ATK · DEF · MATK · MDEF · SPD | 41263 · 594 · 891 · 356 · 594 · 70 |
 | XP · gold | 8719 · 1611 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/golem\|golem]] · `anim_golem` |
+| Rig · animation | [[Systems/Rigs/Golem\|golem]] · `anim_golem` |
 | Habitats | [[Regions/Zarvan\|Zarvan]], [[Regions/Sunscar\|Sunscar]], [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]] |
 | Genre | Ancient Ruins |
 | Trope | Treasure-chest mimics and ancient guardian golems |
@@ -36,7 +36,7 @@ tags: [monster, constructs-mimics]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/golem|golem]] (rigId); animation set `anim_golem`.
+- **Rig:** [[Systems/Rigs/Golem|golem]] (rigId); animation set `anim_golem`.
 - **Dimensions:** 6.4 m high × 1.92 m long × 2.69 m wide; prefab scale 2.133.
 - **Physics:** 16357.8 kg, gravity ×1.32, poise 511, knockback resistance 1, death style `crumble_into_rubble`.
 - **Navigation:** speed 4.23 m/s, turn 79°/s, stopping distance 1.81 m.

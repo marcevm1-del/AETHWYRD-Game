@@ -26,7 +26,7 @@ tags: [monster, aberrations, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 15274 · 613 · 441 · 441 · 441 · 100 |
 | XP · gold | 127464 · 1225 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/Ashira Vale\|Ashira Vale]] |
 | Tyrant | Yes |
 | Genre | Cosmic Horror |
@@ -36,7 +36,7 @@ tags: [monster, aberrations, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 2.1 m high × 2.25 m long × 2.21 m wide; prefab scale 1.05.
 - **Physics:** 277.8 kg, gravity ×0.84, poise 123, knockback resistance 0.72, death style `collapse_and_melt`.
 - **Navigation:** speed 7.41 m/s, turn 345°/s, stopping distance 1.03 m.

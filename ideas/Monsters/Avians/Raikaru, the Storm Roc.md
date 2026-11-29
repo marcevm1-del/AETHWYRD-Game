@@ -26,7 +26,7 @@ tags: [monster, avians, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 56869 · 762 · 610 · 533 · 610 · 135 |
 | XP · gold | 261258 · 2293 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/avian\|avian]] · `anim_avian` |
+| Rig · animation | [[Systems/Rigs/Avian\|avian]] · `anim_avian` |
 | Habitats | [[Regions/Stormreach\|Stormreach]] |
 | Tyrant | Yes |
 | Genre | High Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, avians, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/avian|avian]] (rigId); animation set `anim_avian`.
+- **Rig:** [[Systems/Rigs/Avian|avian]] (rigId); animation set `anim_avian`.
 - **Dimensions:** 16.1 m high × 35 m long × 60.2 m wide; prefab scale 58.333.
 - **Physics:** 600250 kg, gravity ×1, poise 16037, knockback resistance 0.23, death style `tumble_feathers_burst`.
 - **Navigation:** speed 18.2 m/s, turn 101°/s, stopping distance 7.4 m.

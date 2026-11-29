@@ -28,4 +28,4 @@ tags: [quest, class]
 3. **Investigate and act:** follow the objectives; where permitted, support combat with tracking, conversation, stealth, crafting or monster knowledge.
 4. **Return and resolve:** claim the listed rewards and apply only the story flags or world-state changes recorded in source data.
 
-**Flags set:** [[Systems/Flags/swordsman_class_trained|swordsman_class_trained]]
+**Flags set:** [[Systems/Flags/Swordsman Class Trained|swordsman_class_trained]]

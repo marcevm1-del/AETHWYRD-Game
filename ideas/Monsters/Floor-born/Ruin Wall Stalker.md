@@ -27,7 +27,7 @@ tags: [monster, floor-born]
 | HP · ATK · DEF · MATK · MDEF · SPD | 2134 · 173 · 124 · 124 · 124 · 100 |
 | XP · gold | 776 · 195 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]] |
 | Genre | Dungeon Crawl |
 | Trope | Monsters born directly from dungeon walls (DanMachi); dungeon as ecosystem (Dungeon Meshi) |
@@ -36,7 +36,7 @@ tags: [monster, floor-born]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 2 m high × 2.14 m long × 2.1 m wide; prefab scale 1.
 - **Physics:** 240 kg, gravity ×1.2, poise 71, knockback resistance 0.63, death style `collapse_and_melt`.
 - **Navigation:** speed 5.92 m/s, turn 354°/s, stopping distance 1 m.

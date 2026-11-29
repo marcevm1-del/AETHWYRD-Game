@@ -27,7 +27,7 @@ tags: [monster, aberrations]
 | HP · ATK · DEF · MATK · MDEF · SPD | 18964 · 613 · 441 · 441 · 441 · 100 |
 | XP · gold | 6373 · 1225 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/Kitsune Isles\|Kitsune Isles]], [[Regions/Everdusk\|Everdusk]], [[Regions/Hoshizora\|Hoshizora]] |
 | Genre | Cosmic Horror |
 | Trope | Mimicking things in the dark |
@@ -36,7 +36,7 @@ tags: [monster, aberrations]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 4 m high × 4.29 m long × 4.2 m wide; prefab scale 2.
 - **Physics:** 1824 kg, gravity ×1.08, poise 285, knockback resistance 0.72, death style `collapse_and_melt`.
 - **Navigation:** speed 10.23 m/s, turn 250°/s, stopping distance 1.6 m.

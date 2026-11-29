@@ -26,7 +26,7 @@ tags: [monster, aquatic]
 | HP · ATK · DEF · MATK · MDEF · SPD | 74869 · 953 · 686 · 686 · 686 · 100 |
 | XP · gold | 13063 · 2293 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/aquatic\|aquatic]] · `anim_fish` |
+| Rig · animation | [[Systems/Rigs/Aquatic\|aquatic]] · `anim_fish` |
 | Habitats | [[Regions/Goldmere Coast\|Goldmere Coast]], [[Regions/Whitewater Reach\|Whitewater Reach]] |
 | Genre | Seafaring |
 | Trope | Sea kings and krakens (One Piece), sirens and merfolk |
@@ -35,7 +35,7 @@ tags: [monster, aquatic]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/aquatic|aquatic]] (rigId); animation set `anim_fish`.
+- **Rig:** [[Systems/Rigs/Aquatic|aquatic]] (rigId); animation set `anim_fish`.
 - **Dimensions:** 24 m high × 60 m long × 21.6 m wide; prefab scale 40.
 - **Physics:** 5216400 kg, gravity ×1, poise 24598, knockback resistance 0.48, death style `float_belly_up`.
 - **Navigation:** speed 37.59 m/s, turn 60°/s, stopping distance 7.6 m.

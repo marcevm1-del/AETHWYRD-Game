@@ -27,7 +27,7 @@ tags: [monster, beasts]
 | HP · ATK · DEF · MATK · MDEF · SPD | 2264 · 166 · 138 · 77 · 124 · 100 |
 | XP · gold | 776 · 195 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/quad_medium\|quad_medium]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Medium\|quad_medium]] · `anim_quad_large` |
 | Habitats | [[Regions/Fanghold\|Fanghold]], [[Regions/Aldmere\|Aldmere]] |
 | Genre | Classic Fantasy |
 | Trope | The horned rabbit "rookie killer" and wolf packs of every isekai starter forest |
@@ -36,7 +36,7 @@ tags: [monster, beasts]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_medium|quad_medium]] (override (base species)); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Medium|quad_medium]] (override (base species)); animation set `anim_quad_large`.
 - **Dimensions:** 1.21 m high × 1.8 m long × 0.25 m wide; prefab scale 1.2.
 - **Physics:** 70 kg, gravity ×1.4, poise 50, knockback resistance 0.33, death style `ragdoll_slide`.
 - **Navigation:** speed 8.7 m/s, turn 298°/s, stopping distance 0.69 m.

@@ -45,6 +45,12 @@ const lootTables = Object.values(loot);
 
 // ---------------------------------------------------------------- note paths and links
 const safe = s => s.replace(/[\\/:*?"<>|#^[\]]/g, '-').trim();
+// Readable names for ids and repo file names: world_map_concept -> World Map Concept, rank_e_reached -> Rank E Reached.
+// Underscores and hyphens next to letters are word breaks; hyphens inside dates (2026-11-07) stay.
+const UPPER = new Set(['ai', 'ui', 'ux', 'hud', 'npc', 'npcs', 'vfx', 'sfx', 'rpg', 'qa', 'ci', 'pc', 'id', 'ids', 'json', 'gdd', 'mvp', 'm1', 'ots', 'lod', 'urp', 'mcp', 'pr', 'sdf']);
+const prettyWord = w => /^v?\d[\d.-]*[a-z]?$/i.test(w) ? w.toLowerCase() : UPPER.has(w.toLowerCase()) ? w.toUpperCase()
+  : w[0].toUpperCase() + w.slice(1);
+const prettyName = s => s.split(/[_\s]+|-(?=[A-Za-z])|(?<=[A-Za-z])-/).filter(Boolean).map(prettyWord).join(' ');
 const notePath = {}; // id -> vault path without .md
 function claim(id, folder, name) {
   let p = `${folder}/${safe(name)}`;
@@ -61,8 +67,8 @@ for (const i of items) claim(i.id, 'Items', i.name);
 for (const c of classes) claim(c.id, 'Classes', c.name);
 for (const a of Object.values(attacks)) claim(a.id, 'Attacks', a.name);
 for (const l of lootTables) claim(l.id, 'Loot Tables', `${l.family} ${l.rank}`);
-for (const r of rigs) notePath[`rig:${r.key}`] = `Systems/Rigs/${safe(r.key)}`;
-for (const f of storyFlags) claim(`flag:${f.id}`, 'Systems/Flags', f.id);
+for (const r of rigs) notePath[`rig:${r.key}`] = `Systems/Rigs/${safe(prettyName(r.key))}`;
+for (const f of storyFlags) claim(`flag:${f.id}`, 'Systems/Flags', prettyName(f.id));
 for (const c of clanData.clans || []) claim(`clan:${c.name}`, 'Clans', c.name);
 for (const f of clanData.fauna || []) claim(`fauna:${f.name}`, 'Fauna', f.name);
 const families = [...new Set(species.map(s => s.family))].sort();
@@ -530,23 +536,53 @@ notes['Systems/Story Flags'] = front({ type: 'system-index', tags: ['system', 's
   + `# Story Flag Index\n\nStory flags are the compact bridge between quest outcomes and later world responses. Keep names stable, descriptions concrete and ownership clear. Use one flag for one fact; separate what happened from who knows it.\n\n${storyFlags.map(f => `- ${link(`flag:${f.id}`, false, f.id)} — ${f.description}`).join('\n')}\n`;
 
 // ---------------------------------------------------------------- design bible mirror
+// Repo file names (13_Production/world_map_concept.md) become readable vault names (13 Production/World Map Concept),
+// so the bible is easy to browse and search in Obsidian. Links between bible docs, written either as Markdown links or
+// as wikilinks to the repo path, are rewritten to the readable names. The repo files themselves keep their names.
 const bible = [];
 const mdLink = /\[([^\]]+)\]\((?!https?:)([^)#]+?\.md)(#[^)]*)?\)/g;
+const wikiLink = /\[\[([^\]|#]+)(#[^\]|]*)?(\|[^\]]*)?\]\]/g;
+const bibleRels = ['README.md', 'Canon.md', 'CHANGELOG.md'];
+for (const d of BIBLE_DIRS) {
+  for (const f of fs.readdirSync(path.join(ROOT, d)).sort()) if (f.endsWith('.md')) bibleRels.push(`${d}/${f}`);
+}
+const biblePath = {};   // repo path without .md -> vault note path
+for (const rel of bibleRels) {
+  const plain = rel.replace(/\.md$/, '');
+  const pretty = `Design Bible/${plain.split('/').map((part, i, all) => i === all.length - 1 && all.length === 1 ? part : prettyName(part)).join('/')}`;
+  if (Object.values(biblePath).some(p => p.toLowerCase() === pretty.toLowerCase())) throw new Error(`two bible docs map to ${pretty}`);
+  biblePath[plain] = pretty;
+}
+const byBase = {};   // bare file name -> vault path, for [[world_map]]-style links (only names used once)
+for (const [plain, pretty] of Object.entries(biblePath)) {
+  const b = path.posix.basename(plain);
+  byBase[b] = b in byBase ? null : pretty;
+}
 function mirror(rel) {
-  const out = `Design Bible/${rel.replace(/\.md$/, '')}`;
+  const out = biblePath[rel.replace(/\.md$/, '')];
+  const dir = path.posix.dirname(rel);
+  const find = target => {
+    const t = target.replace(/^Design Bible\//, '');
+    for (const cand of [t, path.posix.normalize(path.posix.join(dir, t))]) {
+      const key = cand.replace(/\.md$/, '').replace(/^\.\//, '');
+      if (biblePath[key]) return biblePath[key];
+    }
+    return !t.includes('/') && byBase[t.replace(/\.md$/, '')] || null;
+  };
   let text = fs.readFileSync(path.join(ROOT, rel), 'utf8');
-  text = text.replace(mdLink, (m, txt, target) => {
-    const resolved = path.posix.normalize(path.posix.join(path.posix.dirname(rel), target));
-    return `[[Design Bible/${resolved.replace(/\.md$/, '')}|${txt}]]`;
+  text = text.replace(mdLink, (m, txt, target, anchor) => {
+    const hit = find(target);
+    return hit ? `[[${hit}${anchor || ''}|${txt}]]` : m;
+  });
+  text = text.replace(wikiLink, (m, target, anchor, alias) => {
+    const hit = find(target.trim());
+    return hit ? `[[${hit}${anchor || ''}${alias || '|' + path.posix.basename(hit)}]]` : m;
   });
   text = text.replace(/!\[([^\]]*)\]\((?!https?:)([^)]+\.(png|jpe?g))\)/g, (m, alt, src) => `![[${path.basename(src)}]]`);
   notes[out] = text;
   bible.push(out);
 }
-for (const f of ['README.md', 'Canon.md', 'CHANGELOG.md']) mirror(f);
-for (const d of BIBLE_DIRS) {
-  for (const f of fs.readdirSync(path.join(ROOT, d)).sort()) if (f.endsWith('.md')) mirror(`${d}/${f}`);
-}
+for (const rel of bibleRels) mirror(rel);
 
 // ---------------------------------------------------------------- home
 const groupList = (ids, by) => {

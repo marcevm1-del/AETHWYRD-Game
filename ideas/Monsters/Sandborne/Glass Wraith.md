@@ -26,7 +26,7 @@ tags: [monster, sandborne]
 | HP · ATK · DEF · MATK · MDEF · SPD | 6087 · 188 · 220 · 440 · 408 · 90 |
 | XP · gold | 3073 · 648 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_floating` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_floating` |
 | Habitats | [[Regions/Zarvan\|Zarvan]], [[Regions/Dunewhale Drift\|Dunewhale Drift]], [[Regions/Zaruma\|Zaruma]] |
 | Genre | Desert Epic |
 | Trope | Desert giants and sandworms (Dune, Children of the Whales) |
@@ -35,7 +35,7 @@ tags: [monster, sandborne]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (rigId); animation set `anim_floating`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (rigId); animation set `anim_floating`.
 - **Dimensions:** 2 m high × 0.6 m long × 1.28 m wide; prefab scale 2.
 - **Physics:** 0.8 kg, gravity ×0, poise 16, knockback resistance 0.09, death style `dissolve_into_motes`.
 - **Navigation:** speed 7.67 m/s, turn 509°/s, stopping distance 0.9 m.

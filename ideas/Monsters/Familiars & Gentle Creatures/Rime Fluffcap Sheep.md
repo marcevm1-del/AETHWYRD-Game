@@ -27,7 +27,7 @@ tags: [monster, familiars-gentle-creatures]
 | HP · ATK · DEF · MATK · MDEF · SPD | 410 · 62 · 50 · 43 · 50 · 135 |
 | XP · gold | 190 · 57 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/quad_small\|quad_small]] · `anim_quad_small` |
+| Rig · animation | [[Systems/Rigs/Quad Small\|quad_small]] · `anim_quad_small` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]] |
 | Genre | Cozy Fantasy |
 | Trope | Cozy companion creatures |
@@ -36,7 +36,7 @@ tags: [monster, familiars-gentle-creatures]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_small|quad_small]] (rigId); animation set `anim_quad_small`.
+- **Rig:** [[Systems/Rigs/Quad Small|quad_small]] (rigId); animation set `anim_quad_small`.
 - **Dimensions:** 0.68 m high × 1 m long × 0.14 m wide; prefab scale 2.
 - **Physics:** 33 kg, gravity ×1.68, poise 28, knockback resistance 0.05, death style `ragdoll_tumble`.
 - **Navigation:** speed 6.64 m/s, turn 540°/s, stopping distance 0.56 m.

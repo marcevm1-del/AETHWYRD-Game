@@ -26,7 +26,7 @@ tags: [monster, reptiles, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 21293 · 490 · 392 · 343 · 392 · 135 |
 | XP · gold | 127464 · 1225 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/serpent\|serpent]] · `anim_serpent` |
+| Rig · animation | [[Systems/Rigs/Serpent\|serpent]] · `anim_serpent` |
 | Habitats | [[Regions/Xochitl Mire\|Xochitl Mire]] |
 | Tyrant | Yes |
 | Genre | Classic Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, reptiles, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/serpent|serpent]] (rigId); animation set `anim_serpent`.
+- **Rig:** [[Systems/Rigs/Serpent|serpent]] (rigId); animation set `anim_serpent`.
 - **Dimensions:** 0.4 m high × 10 m long × 1 m wide; prefab scale 2.5.
 - **Physics:** 2300 kg, gravity ×1.2, poise 399, knockback resistance 0.52, death style `limp_chain`.
 - **Navigation:** speed 7.74 m/s, turn 95°/s, stopping distance 0.75 m.

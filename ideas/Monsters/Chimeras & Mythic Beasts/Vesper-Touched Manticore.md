@@ -27,7 +27,7 @@ tags: [monster, chimeras-mythic-beasts]
 | HP · ATK · DEF · MATK · MDEF · SPD | 21866 · 646 · 538 · 430 · 484 · 100 |
 | XP · gold | 7422 · 1399 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Lumbaya\|Lumbaya]], [[Regions/Iron Hold\|Iron Hold]] |
 | Genre | World Myth |
 | Trope | Greek, Persian and East Asian mythic beasts |
@@ -36,7 +36,7 @@ tags: [monster, chimeras-mythic-beasts]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 1.95 m high × 3 m long × 0.48 m wide; prefab scale 0.75.
 - **Physics:** 540 kg, gravity ×1.2, poise 106, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 6.18 m/s, turn 185°/s, stopping distance 1 m.

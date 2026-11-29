@@ -26,7 +26,7 @@ tags: [monster, constructs-mimics]
 | HP · ATK · DEF · MATK · MDEF · SPD | 366 · 50 · 42 · 24 · 38 · 100 |
 | XP · gold | 92 · 31 |
 | Ring | 1 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]] |
 | Genre | Ancient Ruins |
 | Trope | Treasure-chest mimics and ancient guardian golems |
@@ -35,7 +35,7 @@ tags: [monster, constructs-mimics]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (override); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (override); animation set `anim_medium_biped`.
 - **Dimensions:** 2 m high × 0.6 m long × 0.64 m wide; prefab scale 1.111.
 - **Physics:** 36.4 kg, gravity ×1.5, poise 53, knockback resistance 0.3, death style `ragdoll`.
 - **Navigation:** speed 4.68 m/s, turn 283°/s, stopping distance 0.74 m.

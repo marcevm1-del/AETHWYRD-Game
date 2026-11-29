@@ -27,7 +27,7 @@ tags: [monster, beasts]
 | HP · ATK · DEF · MATK · MDEF · SPD | 14975 · 588 · 490 · 392 · 441 · 100 |
 | XP · gold | 6373 · 1225 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Fanghold\|Fanghold]], [[Regions/Bastion\|Bastion]] |
 | Genre | Classic Fantasy |
 | Trope | The horned rabbit "rookie killer" and wolf packs of every isekai starter forest |
@@ -36,7 +36,7 @@ tags: [monster, beasts]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 0.98 m high × 1.5 m long × 0.24 m wide; prefab scale 0.375.
 - **Physics:** 60.8 kg, gravity ×0.96, poise 69, knockback resistance 0.97, death style `heavy_fall_dust`.
 - **Navigation:** speed 5.84 m/s, turn 261°/s, stopping distance 0.7 m.

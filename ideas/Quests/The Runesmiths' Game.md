@@ -29,4 +29,4 @@ tags: [quest, hidden]
 3. **Investigate and act:** follow the objectives; where permitted, support combat with tracking, conversation, stealth, crafting or monster knowledge.
 4. **Return and resolve:** claim the listed rewards and apply only the story flags or world-state changes recorded in source data.
 
-**Flags set:** [[Systems/Flags/warren_cistern_found|warren_cistern_found]]
+**Flags set:** [[Systems/Flags/Warren Cistern Found|warren_cistern_found]]

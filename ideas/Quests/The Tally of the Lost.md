@@ -14,7 +14,7 @@ tags: [quest, dungeon]
 | Giver | [[NPCs/Wendel Pratt\|Wendel Pratt]] |
 | Region | [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]] |
 | Requirements | minLevel: 14; partySize: 1-4 |
-| Prerequisites | flag [[Systems/Flags/rank_e_reached\|rank_e_reached]]; rank E |
+| Prerequisites | flag [[Systems/Flags/Rank E Reached\|rank_e_reached]]; rank E |
 | Rewards | 220 gold, 18 GP, 700 XP, [[Items/Minor Healing Potion\|Minor Healing Potion]] |
 
 ## Objectives

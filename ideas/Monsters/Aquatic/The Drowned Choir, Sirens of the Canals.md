@@ -26,7 +26,7 @@ tags: [monster, aquatic, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 14120 · 530 · 442 · 354 · 398 · 100 |
 | XP · gold | 107715 · 1057 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/naga\|naga]] · `anim_naga` |
+| Rig · animation | [[Systems/Rigs/Naga\|naga]] · `anim_naga` |
 | Habitats | [[Regions/Lirian\|Lirian]] |
 | Tyrant | Yes |
 | Genre | Seafaring |
@@ -36,7 +36,7 @@ tags: [monster, aquatic, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/naga|naga]] (rigId); animation set `anim_naga`.
+- **Rig:** [[Systems/Rigs/Naga|naga]] (rigId); animation set `anim_naga`.
 - **Dimensions:** 0.92 m high × 2 m long × 0.32 m wide; prefab scale 0.5.
 - **Physics:** 29 kg, gravity ×1.3, poise 39, knockback resistance 0.52, death style `limp_chain`.
 - **Navigation:** speed 2.94 m/s, turn 247°/s, stopping distance 0.5 m.

@@ -26,7 +26,7 @@ tags: [monster, undead]
 | HP · ATK · DEF · MATK · MDEF · SPD | 33392 · 914 · 762 · 610 · 686 · 100 |
 | XP · gold | 13063 · 2293 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Vesper\|Vesper]], [[Regions/Nox Dominion\|Nox Dominion]] |
 | Genre | Gothic Horror |
 | Trope | Graveyard night threats; the lich and its phylactery; the vampire noble |
@@ -35,7 +35,7 @@ tags: [monster, undead]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 2.2 m high × 0.66 m long × 0.7 m wide; prefab scale 1.222.
 - **Physics:** 152.3 kg, gravity ×1.5, poise 105, knockback resistance 0.48, death style `ragdoll`.
 - **Navigation:** speed 4.91 m/s, turn 270°/s, stopping distance 0.77 m.

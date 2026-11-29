@@ -27,7 +27,7 @@ tags: [monster, sandborne]
 | HP · ATK · DEF · MATK · MDEF · SPD | 992 · 114 · 91 · 80 · 91 · 135 |
 | XP · gold | 559 · 147 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/quad_small\|quad_small]] · `anim_quad_small` |
+| Rig · animation | [[Systems/Rigs/Quad Small\|quad_small]] · `anim_quad_small` |
 | Habitats | [[Regions/Zarvan\|Zarvan]], [[Regions/Sunscar\|Sunscar]], [[Regions/Zaruma\|Zaruma]] |
 | Genre | Desert Epic |
 | Trope | Desert giants and sandworms (Dune, Children of the Whales) |
@@ -36,7 +36,7 @@ tags: [monster, sandborne]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_small|quad_small]] (rigId); animation set `anim_quad_small`.
+- **Rig:** [[Systems/Rigs/Quad Small|quad_small]] (rigId); animation set `anim_quad_small`.
 - **Dimensions:** 0.54 m high × 0.8 m long × 0.11 m wide; prefab scale 1.6.
 - **Physics:** 20 kg, gravity ×1.76, poise 29, knockback resistance 0.23, death style `ragdoll_tumble`.
 - **Navigation:** speed 6.94 m/s, turn 604°/s, stopping distance 0.53 m.

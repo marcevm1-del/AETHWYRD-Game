@@ -26,7 +26,7 @@ tags: [monster, goblinoids]
 | HP · ATK · DEF · MATK · MDEF · SPD | 23570 · 713 · 594 · 475 · 535 · 100 |
 | XP · gold | 8719 · 1611 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Iron Hold\|Iron Hold]], [[Regions/Moraveil\|Moraveil]], [[Regions/Zarvan\|Zarvan]], [[Regions/Dragon Spine\|Dragon Spine]], [[Regions/Zaruma\|Zaruma]] |
 | Genre | Dark Fantasy |
 | Trope | Goblins as horror in numbers (Goblin Slayer); hobgoblin → champion → king evolution |
@@ -35,7 +35,7 @@ tags: [monster, goblinoids]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 2.4 m high × 0.72 m long × 0.77 m wide; prefab scale 1.333.
 - **Physics:** 179.7 kg, gravity ×1.5, poise 101, knockback resistance 0.45, death style `ragdoll`.
 - **Navigation:** speed 6.28 m/s, turn 258°/s, stopping distance 0.81 m.

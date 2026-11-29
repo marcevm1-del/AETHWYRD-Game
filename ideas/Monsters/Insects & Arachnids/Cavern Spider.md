@@ -27,7 +27,7 @@ tags: [monster, insects-arachnids]
 | HP · ATK · DEF · MATK · MDEF · SPD | 3642 · 234 · 187 · 164 · 187 · 135 |
 | XP · gold | 1888 · 423 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/arachnid\|arachnid]] · `anim_octopod` |
+| Rig · animation | [[Systems/Rigs/Arachnid\|arachnid]] · `anim_octopod` |
 | Habitats | [[Regions/Moraveil\|Moraveil]], [[Regions/Iron Hold\|Iron Hold]] |
 | Genre | Classic Fantasy |
 | Trope | Giant insects as low-floor threats; the arachne as an intelligent monster race |
@@ -36,7 +36,7 @@ tags: [monster, insects-arachnids]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/arachnid|arachnid]] (rigId); animation set `anim_octopod`.
+- **Rig:** [[Systems/Rigs/Arachnid|arachnid]] (rigId); animation set `anim_octopod`.
 - **Dimensions:** 0.39 m high × 1.4 m long × 0.96 m wide; prefab scale 1.4.
 - **Physics:** 117.7 kg, gravity ×1.54, poise 74, knockback resistance 0.41, death style `flip_legs_curl`.
 - **Navigation:** speed 5.55 m/s, turn 507°/s, stopping distance 0.75 m.

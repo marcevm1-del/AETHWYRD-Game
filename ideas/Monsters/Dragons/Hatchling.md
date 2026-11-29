@@ -26,7 +26,7 @@ tags: [monster, dragons]
 | HP · ATK · DEF · MATK · MDEF · SPD | 322 · 55 · 50 · 55 · 50 · 100 |
 | XP · gold | 92 · 31 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/dragon\|dragon]] · `anim_dragon` |
+| Rig · animation | [[Systems/Rigs/Dragon\|dragon]] · `anim_dragon` |
 | Habitats | [[Regions/Iron Hold\|Iron Hold]], [[Regions/Hoshizora\|Hoshizora]], [[Regions/Lirian\|Lirian]] |
 | Genre | High Fantasy |
 | Trope | Dragons as proud, intelligent apex beings; wyverns as their lesser kin |
@@ -35,7 +35,7 @@ tags: [monster, dragons]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/dragon|dragon]] (rigId); animation set `anim_dragon`.
+- **Rig:** [[Systems/Rigs/Dragon|dragon]] (rigId); animation set `anim_dragon`.
 - **Dimensions:** 0.28 m high × 0.5 m long × 0.71 m wide; prefab scale 0.042.
 - **Physics:** 0.9 kg, gravity ×1, poise 179, knockback resistance 1, death style `cinematic_collapse`.
 - **Navigation:** speed 1.22 m/s, turn 849°/s, stopping distance 0.5 m.

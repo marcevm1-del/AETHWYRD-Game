@@ -26,7 +26,7 @@ tags: [monster, plants-fungi]
 | HP · ATK · DEF · MATK · MDEF · SPD | 8733 · 393 · 283 · 283 · 283 · 100 |
 | XP · gold | 3073 · 648 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_plant_walker` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_plant_walker` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Xochitl Mire\|Xochitl Mire]], [[Regions/Lumbaya\|Lumbaya]] |
 | Genre | Fairy-tale Forest |
 | Trope | Screaming mandrakes, walking mushrooms and ancient treants |
@@ -35,7 +35,7 @@ tags: [monster, plants-fungi]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (override); animation set `anim_plant_walker`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (override); animation set `anim_plant_walker`.
 - **Dimensions:** 3 m high × 0.9 m long × 1.26 m wide; prefab scale 0.857.
 - **Physics:** 486 kg, gravity ×1.3, poise 188, knockback resistance 0.84, death style `heavy_fall_dust`.
 - **Navigation:** speed 5.11 m/s, turn 219°/s, stopping distance 1 m.

@@ -26,7 +26,7 @@ tags: [monster, vesperites-moon-raiders]
 | HP · ATK · DEF · MATK · MDEF · SPD | 14120 · 530 · 442 · 354 · 398 · 100 |
 | XP · gold | 5386 · 1057 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Sunscar\|Sunscar]], [[Regions/Strife Marches\|Strife Marches]], [[Regions/Lustrine Shores\|Lustrine Shores]] |
 | Genre | Cosmic Fantasy |
 | Trope | Serene moon-raiders harvesting gem people (Land of the Lustrous) |
@@ -35,7 +35,7 @@ tags: [monster, vesperites-moon-raiders]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 2 m high × 0.6 m long × 0.64 m wide; prefab scale 1.111.
 - **Physics:** 114.4 kg, gravity ×1.5, poise 84, knockback resistance 0.42, death style `ragdoll`.
 - **Navigation:** speed 5.72 m/s, turn 283°/s, stopping distance 0.74 m.

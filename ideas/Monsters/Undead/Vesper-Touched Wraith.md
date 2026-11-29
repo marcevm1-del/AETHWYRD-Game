@@ -27,7 +27,7 @@ tags: [monster, undead]
 | HP · ATK · DEF · MATK · MDEF · SPD | 4827 · 162 · 189 · 378 · 351 · 90 |
 | XP · gold | 2395 · 521 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_floating` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_floating` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Sunscar\|Sunscar]], [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]] |
 | Genre | Gothic Horror |
 | Trope | Graveyard night threats; the lich and its phylactery; the vampire noble |
@@ -36,7 +36,7 @@ tags: [monster, undead]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (rigId); animation set `anim_floating`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (rigId); animation set `anim_floating`.
 - **Dimensions:** 2 m high × 0.6 m long × 1.28 m wide; prefab scale 2.
 - **Physics:** 0.8 kg, gravity ×0, poise 16, knockback resistance 0.09, death style `dissolve_into_motes`.
 - **Navigation:** speed 9.3 m/s, turn 509°/s, stopping distance 0.9 m.

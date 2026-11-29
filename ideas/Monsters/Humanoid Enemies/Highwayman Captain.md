@@ -26,7 +26,7 @@ tags: [monster, humanoid-enemies]
 | HP · ATK · DEF · MATK · MDEF · SPD | 4092 · 242 · 202 · 113 · 182 · 100 |
 | XP · gold | 1477 · 342 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Strife Marches\|Strife Marches]], [[Regions/Moraveil\|Moraveil]] |
 | Genre | Low Fantasy |
 | Trope | Bandits, cultists and fallen heroes |
@@ -35,7 +35,7 @@ tags: [monster, humanoid-enemies]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 1.8 m high × 0.54 m long × 0.58 m wide; prefab scale 1.
 - **Physics:** 75.8 kg, gravity ×1.5, poise 65, knockback resistance 0.36, death style `ragdoll`.
 - **Navigation:** speed 5.43 m/s, turn 298°/s, stopping distance 0.71 m.

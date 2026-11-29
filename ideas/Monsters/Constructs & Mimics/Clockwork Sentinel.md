@@ -26,7 +26,7 @@ tags: [monster, constructs-mimics]
 | HP · ATK · DEF · MATK · MDEF · SPD | 11496 · 314 · 471 · 188 · 314 · 70 |
 | XP · gold | 3073 · 648 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/golem\|golem]] · `anim_golem` |
+| Rig · animation | [[Systems/Rigs/Golem\|golem]] · `anim_golem` |
 | Habitats | [[Regions/Zarvan\|Zarvan]], [[Regions/Lirian\|Lirian]], [[Regions/Gearholm\|Gearholm]], [[Regions/Lumbaya\|Lumbaya]], [[Regions/Haneul\|Haneul]] |
 | Genre | Ancient Ruins |
 | Trope | Treasure-chest mimics and ancient guardian golems |
@@ -35,7 +35,7 @@ tags: [monster, constructs-mimics]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/golem|golem]] (rigId); animation set `anim_golem`.
+- **Rig:** [[Systems/Rigs/Golem|golem]] (rigId); animation set `anim_golem`.
 - **Dimensions:** 2.5 m high × 0.75 m long × 1.05 m wide; prefab scale 0.833.
 - **Physics:** 750 kg, gravity ×1.2, poise 265, knockback resistance 1, death style `crumble_into_rubble`.
 - **Navigation:** speed 3.26 m/s, turn 126°/s, stopping distance 0.95 m.

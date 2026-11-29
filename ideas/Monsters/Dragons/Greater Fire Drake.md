@@ -27,7 +27,7 @@ tags: [monster, dragons]
 | HP · ATK · DEF · MATK · MDEF · SPD | 11205 · 377 · 314 · 251 · 283 · 100 |
 | XP · gold | 3073 · 648 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Iron Hold\|Iron Hold]], [[Regions/Zarvan\|Zarvan]] |
 | Genre | High Fantasy |
 | Trope | Dragons as proud, intelligent apex beings; wyverns as their lesser kin |
@@ -36,7 +36,7 @@ tags: [monster, dragons]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 3.12 m high × 4.8 m long × 0.77 m wide; prefab scale 1.2.
 - **Physics:** 2211.8 kg, gravity ×1.2, poise 111, knockback resistance 0.94, death style `heavy_fall_dust`.
 - **Navigation:** speed 8.88 m/s, turn 146°/s, stopping distance 1.36 m.

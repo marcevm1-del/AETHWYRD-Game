@@ -27,7 +27,7 @@ tags: [monster, reptiles]
 | HP · ATK · DEF · MATK · MDEF · SPD | 23828 · 538 · 430 · 377 · 430 · 135 |
 | XP · gold | 7422 · 1399 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/serpent\|serpent]] · `anim_serpent` |
+| Rig · animation | [[Systems/Rigs/Serpent\|serpent]] · `anim_serpent` |
 | Habitats | [[Regions/Zarvan\|Zarvan]], [[Regions/Stormreach\|Stormreach]], [[Regions/Hoshizora\|Hoshizora]] |
 | Genre | Classic Fantasy |
 | Trope | Lizardmen as a proud people; the petrifying basilisk |
@@ -36,7 +36,7 @@ tags: [monster, reptiles]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/serpent|serpent]] (rigId); animation set `anim_serpent`.
+- **Rig:** [[Systems/Rigs/Serpent|serpent]] (rigId); animation set `anim_serpent`.
 - **Dimensions:** 0.36 m high × 9 m long × 0.9 m wide; prefab scale 2.25.
 - **Physics:** 1844.4 kg, gravity ×1.26, poise 333, knockback resistance 0.55, death style `limp_chain`.
 - **Navigation:** speed 7.32 m/s, turn 100°/s, stopping distance 0.72 m.

@@ -26,7 +26,7 @@ tags: [monster, constructs-mimics, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 81584 · 646 · 969 · 388 · 646 · 70 |
 | XP · gold | 199864 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/golem\|golem]] · `anim_golem` |
+| Rig · animation | [[Systems/Rigs/Golem\|golem]] · `anim_golem` |
 | Habitats | [[Regions/Sunscar\|Sunscar]] |
 | Tyrant | Yes |
 | Genre | Ancient Ruins |
@@ -36,7 +36,7 @@ tags: [monster, constructs-mimics, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/golem|golem]] (rigId); animation set `anim_golem`.
+- **Rig:** [[Systems/Rigs/Golem|golem]] (rigId); animation set `anim_golem`.
 - **Dimensions:** 60 m high × 18 m long × 25.2 m wide; prefab scale 20.
 - **Physics:** 13478400 kg, gravity ×1.32, poise 1800, knockback resistance 1, death style `crumble_into_rubble`.
 - **Navigation:** speed 11.64 m/s, turn 60°/s, stopping distance 12.4 m.

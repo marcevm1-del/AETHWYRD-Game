@@ -26,7 +26,7 @@ tags: [monster, dragons, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 244324 · 1573 · 1452 · 1573 · 1452 · 100 |
 | XP · gold | 551660 · 4409 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/dragon\|dragon]] · `anim_dragon` |
+| Rig · animation | [[Systems/Rigs/Dragon\|dragon]] · `anim_dragon` |
 | Habitats | [[Regions/Stormreach\|Stormreach]] |
 | Genre | High Fantasy |
 | Trope | Dragons as proud, intelligent apex beings; wyverns as their lesser kin |
@@ -35,7 +35,7 @@ tags: [monster, dragons, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/dragon|dragon]] (rigId); animation set `anim_dragon`.
+- **Rig:** [[Systems/Rigs/Dragon|dragon]] (rigId); animation set `anim_dragon`.
 - **Dimensions:** 50.4 m high × 90 m long × 126.9 m wide; prefab scale 7.5.
 - **Physics:** 4527090 kg, gravity ×0.8, poise 2960, knockback resistance 1, death style `cinematic_collapse`.
 - **Navigation:** speed 20.8 m/s, turn 63°/s, stopping distance 7.6 m.

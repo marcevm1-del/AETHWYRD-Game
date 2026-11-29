@@ -27,7 +27,7 @@ tags: [monster, humanoid-enemies]
 | HP · ATK · DEF · MATK · MDEF · SPD | 5135 · 281 · 234 · 187 · 211 · 100 |
 | XP · gold | 1888 · 423 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Velmark\|Velmark]] |
 | Genre | Low Fantasy |
 | Trope | Bandits, cultists and fallen heroes |
@@ -36,7 +36,7 @@ tags: [monster, humanoid-enemies]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 1.8 m high × 0.54 m long × 0.58 m wide; prefab scale 1.
 - **Physics:** 68.2 kg, gravity ×1.2, poise 65, knockback resistance 0.36, death style `ragdoll`.
 - **Navigation:** speed 5.86 m/s, turn 298°/s, stopping distance 0.71 m.

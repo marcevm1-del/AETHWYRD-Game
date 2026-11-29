@@ -26,7 +26,7 @@ tags: [monster, demons, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 28876 · 775 · 646 · 517 · 581 · 100 |
 | XP · gold | 199864 · 1815 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Haneul\|Haneul]] |
 | Tyrant | Yes |
 | Genre | Abyssal |
@@ -36,7 +36,7 @@ tags: [monster, demons, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 3 m high × 0.9 m long × 0.96 m wide; prefab scale 1.667.
 - **Physics:** 351 kg, gravity ×1.05, poise 130, knockback resistance 0.45, death style `ragdoll`.
 - **Navigation:** speed 5.46 m/s, turn 231°/s, stopping distance 0.91 m.

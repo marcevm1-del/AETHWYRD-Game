@@ -27,7 +27,7 @@ tags: [monster, yokai-inspired-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 27701 · 594 · 475 · 416 · 475 · 135 |
 | XP · gold | 8719 · 1611 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/arachnid\|arachnid]] · `anim_octopod` |
+| Rig · animation | [[Systems/Rigs/Arachnid\|arachnid]] · `anim_octopod` |
 | Habitats | [[Regions/Haneul\|Haneul]], [[Regions/Shen-Lu\|Shen-Lu]] |
 | Genre | Japanese Folklore |
 | Trope | Gentle and terrifying spirits (Natsume's Book of Friends, Mushishi, Inuyasha) |
@@ -36,7 +36,7 @@ tags: [monster, yokai-inspired-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/arachnid|arachnid]] (rigId); animation set `anim_octopod`.
+- **Rig:** [[Systems/Rigs/Arachnid|arachnid]] (rigId); animation set `anim_octopod`.
 - **Dimensions:** 2.52 m high × 9 m long × 6.16 m wide; prefab scale 9.
 - **Physics:** 31274.1 kg, gravity ×1.54, poise 1796, knockback resistance 0.5, death style `flip_legs_curl`.
 - **Navigation:** speed 12.72 m/s, turn 200°/s, stopping distance 2.65 m.

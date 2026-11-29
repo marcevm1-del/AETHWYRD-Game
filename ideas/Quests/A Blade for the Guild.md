@@ -14,7 +14,7 @@ tags: [quest, oddjob]
 | Giver | [[NPCs/Torvald Stonebeard\|Torvald Stonebeard]] |
 | Region | [[Regions/Whisperwood\|Whisperwood]] |
 | Requirements | minLevel: 4 |
-| Prerequisites | quest [[Quests/The Wooden Card\|The Wooden Card]]; flag [[Systems/Flags/guild_registered\|guild_registered]]; Act 1 |
+| Prerequisites | quest [[Quests/The Wooden Card\|The Wooden Card]]; flag [[Systems/Flags/Guild Registered\|guild_registered]]; Act 1 |
 | Rewards | 90 gold, 8 GP, 220 XP, [[Items/Iron Blade\|Iron Blade]] |
 
 ## Objectives
@@ -28,4 +28,4 @@ tags: [quest, oddjob]
 3. **Investigate and act:** follow the objectives; where permitted, support combat with tracking, conversation, stealth, crafting or monster knowledge.
 4. **Return and resolve:** claim the listed rewards and apply only the story flags or world-state changes recorded in source data.
 
-**Flags set:** [[Systems/Flags/first_commission_forged|first_commission_forged]]
+**Flags set:** [[Systems/Flags/First Commission Forged|first_commission_forged]]

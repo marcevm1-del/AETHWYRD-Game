@@ -27,7 +27,7 @@ tags: [monster, demons]
 | HP · ATK · DEF · MATK · MDEF · SPD | 10057 · 425 · 354 · 283 · 319 · 100 |
 | XP · gold | 3743 · 769 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/wyvern\|wyvern]] · `anim_wyvern` |
+| Rig · animation | [[Systems/Rigs/Wyvern\|wyvern]] · `anim_wyvern` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Lumbaya\|Lumbaya]], [[Regions/Strife Marches\|Strife Marches]] |
 | Genre | Abyssal |
 | Trope | Demons as a people of the Abyss, not just evil (Frieren, Maoyuu) |
@@ -36,7 +36,7 @@ tags: [monster, demons]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
+- **Rig:** [[Systems/Rigs/Wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
 - **Dimensions:** 1 m high × 2 m long × 3.05 m wide; prefab scale 0.333.
 - **Physics:** 36.8 kg, gravity ×1, poise 27, knockback resistance 0.89, death style `crash_slide`.
 - **Navigation:** speed 3.76 m/s, turn 424°/s, stopping distance 0.56 m.

@@ -27,7 +27,7 @@ tags: [monster, insects-arachnids]
 | HP · ATK · DEF · MATK · MDEF · SPD | 709 · 110 · 83 · 83 · 83 · 110 |
 | XP · gold | 776 · 195 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/swarm\|swarm]] · `anim_swarm` |
+| Rig · animation | [[Systems/Rigs/Swarm\|swarm]] · `anim_swarm` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]], [[Regions/Sylvaran\|Sylvaran]] |
 | Genre | Classic Fantasy |
 | Trope | Giant insects as low-floor threats; the arachne as an intelligent monster race |
@@ -36,7 +36,7 @@ tags: [monster, insects-arachnids]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/swarm|swarm]] (rigId); animation set `anim_swarm`.
+- **Rig:** [[Systems/Rigs/Swarm|swarm]] (rigId); animation set `anim_swarm`.
 - **Dimensions:** 0.05 m high × 0.02 m long × 0.01 m wide; prefab scale 0.017.
 - **Physics:** 0.5 kg, gravity ×0, poise 4, knockback resistance 1, death style `scatter_and_fall`.
 - **Navigation:** speed 1.09 m/s, turn 900°/s, stopping distance 0.5 m.

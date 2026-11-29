@@ -40,4 +40,4 @@ Preparation is advice, not a hard build check. Learn tells, use movement and def
 3. **Investigate and act:** follow the objectives; where permitted, support combat with tracking, conversation, stealth, crafting or monster knowledge.
 4. **Return and resolve:** claim the listed rewards and apply only the story flags or world-state changes recorded in source data.
 
-**Flags set:** [[Systems/Flags/warren_beetle_felled|warren_beetle_felled]]
+**Flags set:** [[Systems/Flags/Warren Beetle Felled|warren_beetle_felled]]

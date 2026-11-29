@@ -27,7 +27,7 @@ tags: [monster, aquatic]
 | HP · ATK · DEF · MATK · MDEF · SPD | 675 · 62 · 93 · 37 · 62 · 70 |
 | XP · gold | 190 · 57 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/hexapod\|hexapod]] · `anim_hexapod` |
+| Rig · animation | [[Systems/Rigs/Hexapod\|hexapod]] · `anim_hexapod` |
 | Habitats | [[Regions/Aldmere\|Aldmere]] |
 | Genre | Seafaring |
 | Trope | Sea kings and krakens (One Piece), sirens and merfolk |
@@ -36,7 +36,7 @@ tags: [monster, aquatic]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/hexapod|hexapod]] (rigId); animation set `anim_hexapod`.
+- **Rig:** [[Systems/Rigs/Hexapod|hexapod]] (rigId); animation set `anim_hexapod`.
 - **Dimensions:** 0.33 m high × 1 m long × 0.51 m wide; prefab scale 1.25.
 - **Physics:** 46.2 kg, gravity ×1.4, poise 39, knockback resistance 0.25, death style `flip_legs_curl`.
 - **Navigation:** speed 3.77 m/s, turn 500°/s, stopping distance 0.54 m.

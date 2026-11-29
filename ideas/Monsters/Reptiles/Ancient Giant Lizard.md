@@ -27,7 +27,7 @@ tags: [monster, reptiles]
 | HP · ATK · DEF · MATK · MDEF · SPD | 4870 · 242 · 202 · 162 · 182 · 100 |
 | XP · gold | 1477 · 342 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Hoshizora\|Hoshizora]], [[Regions/Xochitl Mire\|Xochitl Mire]] |
 | Genre | Classic Fantasy |
 | Trope | Lizardmen as a proud people; the petrifying basilisk |
@@ -36,7 +36,7 @@ tags: [monster, reptiles]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 1.95 m high × 3 m long × 0.48 m wide; prefab scale 0.75.
 - **Physics:** 702 kg, gravity ×1.32, poise 79, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 5.57 m/s, turn 185°/s, stopping distance 1 m.

@@ -14,7 +14,7 @@ tags: [quest, subjugation]
 | Giver | [[NPCs/Mina Feathersby\|Mina Feathersby]] |
 | Region | [[Regions/Whisperwood\|Whisperwood]] |
 | Requirements | minLevel: 3; partySize: 2 |
-| Prerequisites | quest [[Quests/The Wooden Card\|The Wooden Card]]; flag [[Systems/Flags/guild_registered\|guild_registered]]; Act 1 |
+| Prerequisites | quest [[Quests/The Wooden Card\|The Wooden Card]]; flag [[Systems/Flags/Guild Registered\|guild_registered]]; Act 1 |
 | Rewards | 80 gold, 8 GP, 220 XP, [[Items/Minor Healing Potion\|Minor Healing Potion]], [[Items/Minor Healing Potion\|Minor Healing Potion]] |
 
 ## Objectives

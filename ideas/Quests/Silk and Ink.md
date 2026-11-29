@@ -14,7 +14,7 @@ tags: [quest, oddjob]
 | Giver | [[NPCs/Ines Valbuena\|Ines Valbuena]] |
 | Region | [[Regions/Whisperwood\|Whisperwood]] |
 | Requirements | minLevel: 3 |
-| Prerequisites | flag [[Systems/Flags/guild_registered\|guild_registered]]; Act 1 |
+| Prerequisites | flag [[Systems/Flags/Guild Registered\|guild_registered]]; Act 1 |
 | Rewards | 65 gold, 6 GP, 150 XP, [[Items/Apprentice Robe\|Apprentice Robe]] |
 
 ## Objectives

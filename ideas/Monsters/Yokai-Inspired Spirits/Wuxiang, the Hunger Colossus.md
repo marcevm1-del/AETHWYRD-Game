@@ -26,7 +26,7 @@ tags: [monster, yokai-inspired-spirits, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 90506 · 762 · 1143 · 457 · 762 · 70 |
 | XP · gold | 261258 · 2293 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_large_biped` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_large_biped` |
 | Habitats | [[Regions/Shen-Lu\|Shen-Lu]] |
 | Tyrant | Yes |
 | Genre | Japanese Folklore |
@@ -36,7 +36,7 @@ tags: [monster, yokai-inspired-spirits, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (rigId); animation set `anim_large_biped`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (rigId); animation set `anim_large_biped`.
 - **Dimensions:** 30 m high × 9 m long × 12.6 m wide; prefab scale 8.571.
 - **Physics:** 486000 kg, gravity ×1.3, poise 896, knockback resistance 0.93, death style `heavy_fall_dust`.
 - **Navigation:** speed 20.26 m/s, turn 69°/s, stopping distance 6.4 m.

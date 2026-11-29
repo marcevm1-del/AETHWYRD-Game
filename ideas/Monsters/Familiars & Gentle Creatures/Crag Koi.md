@@ -27,7 +27,7 @@ tags: [monster, familiars-gentle-creatures]
 | HP · ATK · DEF · MATK · MDEF · SPD | 392 · 78 · 56 · 56 · 56 · 100 |
 | XP · gold | 190 · 57 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/aquatic\|aquatic]] · `anim_fish` |
+| Rig · animation | [[Systems/Rigs/Aquatic\|aquatic]] · `anim_fish` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]] |
 | Genre | Cozy Fantasy |
 | Trope | Cozy companion creatures |
@@ -36,7 +36,7 @@ tags: [monster, familiars-gentle-creatures]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/aquatic|aquatic]] (rigId); animation set `anim_fish`.
+- **Rig:** [[Systems/Rigs/Aquatic|aquatic]] (rigId); animation set `anim_fish`.
 - **Dimensions:** 0.2 m high × 0.5 m long × 0.18 m wide; prefab scale 0.333.
 - **Physics:** 3.7 kg, gravity ×1.1, poise 8, knockback resistance 0.45, death style `float_belly_up`.
 - **Navigation:** speed 2.34 m/s, turn 566°/s, stopping distance 0.5 m.

@@ -26,7 +26,7 @@ tags: [monster, aquatic, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 68869 · 953 · 686 · 686 · 686 · 100 |
 | XP · gold | 261258 · 2293 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/tentacled\|tentacled]] · `anim_cephalopod` |
+| Rig · animation | [[Systems/Rigs/Tentacled\|tentacled]] · `anim_cephalopod` |
 | Habitats | [[Regions/Goldmere Coast\|Goldmere Coast]] |
 | Tyrant | Yes |
 | Genre | Seafaring |
@@ -36,7 +36,7 @@ tags: [monster, aquatic, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/tentacled|tentacled]] (rigId); animation set `anim_cephalopod`.
+- **Rig:** [[Systems/Rigs/Tentacled|tentacled]] (rigId); animation set `anim_cephalopod`.
 - **Dimensions:** 22 m high × 40 m long × 48 m wide; prefab scale 13.333.
 - **Physics:** 1344000 kg, gravity ×1, poise 10165, knockback resistance 0.88, death style `sink_limp`.
 - **Navigation:** speed 21.7 m/s, turn 60°/s, stopping distance 8.4 m.

@@ -26,7 +26,7 @@ tags: [monster, humanoid-enemies]
 | HP · ATK · DEF · MATK · MDEF · SPD | 13874 · 530 · 442 · 354 · 398 · 100 |
 | XP · gold | 5386 · 1057 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Hoshizora\|Hoshizora]], [[Regions/Shen-Lu\|Shen-Lu]], [[Regions/Vharlen\|Vharlen]] |
 | Genre | Low Fantasy |
 | Trope | Bandits, cultists and fallen heroes |
@@ -35,7 +35,7 @@ tags: [monster, humanoid-enemies]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 1.9 m high × 0.57 m long × 0.61 m wide; prefab scale 1.056.
 - **Physics:** 84.7 kg, gravity ×1.35, poise 82, knockback resistance 0.42, death style `ragdoll`.
 - **Navigation:** speed 5.32 m/s, turn 290°/s, stopping distance 0.72 m.

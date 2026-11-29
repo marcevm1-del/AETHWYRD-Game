@@ -26,7 +26,7 @@ tags: [monster, dragons, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 245833 · 1573 · 1452 · 1573 · 1452 · 100 |
 | XP · gold | 551660 · 4409 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/dragon\|dragon]] · `anim_dragon` |
+| Rig · animation | [[Systems/Rigs/Dragon\|dragon]] · `anim_dragon` |
 | Habitats | [[Regions/Sky Archipelago\|Sky Archipelago]] |
 | Genre | High Fantasy |
 | Trope | Dragons as proud, intelligent apex beings; wyverns as their lesser kin |
@@ -35,7 +35,7 @@ tags: [monster, dragons, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/dragon|dragon]] (rigId); animation set `anim_dragon`.
+- **Rig:** [[Systems/Rigs/Dragon|dragon]] (rigId); animation set `anim_dragon`.
 - **Dimensions:** 84 m high × 150 m long × 211.5 m wide; prefab scale 12.5.
 - **Physics:** 23287500 kg, gravity ×1, poise 3822, knockback resistance 1, death style `cinematic_collapse`.
 - **Navigation:** speed 28.71 m/s, turn 60°/s, stopping distance 12.4 m.
