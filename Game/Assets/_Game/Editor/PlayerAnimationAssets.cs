@@ -588,6 +588,7 @@ namespace Ascend.EditorTools
             AddParam(c, "Charging", AnimatorControllerParameterType.Bool);
             AddParam(c, "SpeedMult", AnimatorControllerParameterType.Float, defFloat: 1f);
             AddParam(c, "CombatSpeed", AnimatorControllerParameterType.Float, defFloat: 1f); // addition to the contract
+            AddParam(c, "Swing", AnimatorControllerParameterType.Float); // which swing shape (PlayerHumanoidCombat)
         }
 
         static void AddParam(AnimatorController c, string name, AnimatorControllerParameterType type, float defFloat = 0f, bool defBool = false)
@@ -667,11 +668,11 @@ namespace Ascend.EditorTools
         {
             var idle = sm.AddState("CombatIdle", new Vector3(300f, 0f, 0f)); // empty: no motion
             var startup = sm.AddState("Startup", new Vector3(600f, -120f, 0f));
-            startup.motion = clips["Combat_Startup"];
+            startup.motion = PhaseMotion(ctrl, clips, "Startup");
             var active = sm.AddState("Active", new Vector3(600f, -40f, 0f));
-            active.motion = clips["Combat_Active"];
+            active.motion = PhaseMotion(ctrl, clips, "Active");
             var recovery = sm.AddState("Recovery", new Vector3(600f, 40f, 0f));
-            recovery.motion = clips["Combat_Recovery"];
+            recovery.motion = PhaseMotion(ctrl, clips, "Recovery");
             var charge = sm.AddState("Charge", new Vector3(600f, 120f, 0f));
             charge.motion = clips["Combat_Charge"];
             sm.defaultState = idle;
@@ -701,6 +702,18 @@ namespace Ascend.EditorTools
             tr = AnyTo(sm, idle, 0.06f);
             tr.AddCondition(AnimatorConditionMode.Equals, 0f, "CombatPhase");
             tr.AddCondition(AnimatorConditionMode.IfNot, 0f, "Charging");
+        }
+
+        /// <summary>A phase's motion: one clip, or (when the swing variants exist) a 1D blend tree on Swing with one clip per
+        /// swing at whole-number thresholds, so a whole-number Swing plays exactly one shape.</summary>
+        static Motion PhaseMotion(AnimatorController ctrl, Dictionary<string, AnimationClip> clips, string phase)
+        {
+            if (!clips.ContainsKey(PlayerHumanoidCombat.ClipName(phase, 1))) return clips["Combat_" + phase];
+            var tree = new BlendTree { name = "Swing_" + phase, blendType = BlendTreeType.Simple1D, blendParameter = "Swing", useAutomaticThresholds = false };
+            AssetDatabase.AddObjectToAsset(tree, ctrl);
+            tree.hideFlags = HideFlags.HideInHierarchy;
+            for (int k = 0; k < PlayerHumanoidCombat.SwingCount; k++) tree.AddChild(clips[PlayerHumanoidCombat.ClipName(phase, k)], k);
+            return tree;
         }
 
         static AnimatorStateTransition Link(AnimatorState from, AnimatorState to, float duration, float exitTime = -1f)

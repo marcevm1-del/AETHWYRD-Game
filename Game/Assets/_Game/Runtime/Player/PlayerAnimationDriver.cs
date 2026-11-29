@@ -33,7 +33,13 @@ namespace Ascend.Game
             public static readonly int Charging = Animator.StringToHash("Charging");
             public static readonly int SpeedMult = Animator.StringToHash("SpeedMult");
             public static readonly int CombatSpeed = Animator.StringToHash("CombatSpeed");
+            public static readonly int Swing = Animator.StringToHash("Swing");
         }
+
+        /// <summary>The swing shape for a string hit (0-based): forehand, backhand, forehand, then the two-handed
+        /// overhead finisher on the fourth hit and after (the Swordsman string is L-L-L-M).</summary>
+        public static int SwingFor(int hit) => hit >= 3 ? 2 : hit % 2;
+        bool? _hasSwing;
 
         const int CombatLayer = 1;
         const float JumpRiseThreshold = 0.5f;
@@ -179,6 +185,8 @@ namespace Ascend.Game
             a.SetInteger(AnimParams.Special, (int)special);
             a.SetBool(AnimParams.Charging, charging);
             a.SetFloat(AnimParams.CombatSpeed, combatSpeed);
+            if (_hasSwing == null) { _hasSwing = false; foreach (var p in a.parameters) if (p.nameHash == AnimParams.Swing) _hasSwing = true; }
+            if (_hasSwing == true && phaseParam != 0) a.SetFloat(AnimParams.Swing, SwingFor(hit));
             if (a.layerCount > CombatLayer) a.SetLayerWeight(CombatLayer, CombatLayerWeight);
         }
 
