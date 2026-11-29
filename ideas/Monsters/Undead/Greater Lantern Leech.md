@@ -27,7 +27,7 @@ tags: [monster, undead]
 | HP · ATK · DEF · MATK · MDEF · SPD | 1065 · 114 · 91 · 80 · 91 · 135 |
 | XP · gold | 559 · 147 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/serpent\|serpent]] · `anim_serpent` |
+| Rig · animation | [[Systems/Rigs/Serpent\|serpent]] · `anim_serpent` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Lirian\|Lirian]], [[Regions/Greymoor\|Greymoor]] |
 | Genre | Gothic Horror |
 | Trope | Graveyard night threats; the lich and its phylactery; the vampire noble |
@@ -36,7 +36,7 @@ tags: [monster, undead]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/serpent|serpent]] (rigId); animation set `anim_serpent`.
+- **Rig:** [[Systems/Rigs/Serpent|serpent]] (rigId); animation set `anim_serpent`.
 - **Dimensions:** 0.04 m high × 1 m long × 0.1 m wide; prefab scale 0.25.
 - **Physics:** 2.4 kg, gravity ×1.2, poise 7, knockback resistance 0.43, death style `limp_chain`.
 - **Navigation:** speed 2.92 m/s, turn 300°/s, stopping distance 0.5 m.

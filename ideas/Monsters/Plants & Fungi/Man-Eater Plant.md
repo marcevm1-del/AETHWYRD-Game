@@ -26,7 +26,7 @@ tags: [monster, plants-fungi]
 | HP · ATK · DEF · MATK · MDEF · SPD | 3330 · 121 · 141 · 283 · 263 · 90 |
 | XP · gold | 1477 · 342 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/plant_rooted\|plant_rooted]] · `anim_plant_rooted` |
+| Rig · animation | [[Systems/Rigs/Plant Rooted\|plant_rooted]] · `anim_plant_rooted` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Xochitl Mire\|Xochitl Mire]], [[Regions/Strife Marches\|Strife Marches]], [[Regions/Moraveil\|Moraveil]], [[Regions/Kitsune Isles\|Kitsune Isles]] |
 | Genre | Fairy-tale Forest |
 | Trope | Screaming mandrakes, walking mushrooms and ancient treants |
@@ -35,7 +35,7 @@ tags: [monster, plants-fungi]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/plant_rooted|plant_rooted]] (rigId); animation set `anim_plant_rooted`.
+- **Rig:** [[Systems/Rigs/Plant Rooted|plant_rooted]] (rigId); animation set `anim_plant_rooted`.
 - **Dimensions:** 2.5 m high × 1 m long × 3 m wide; prefab scale 1.25.
 - **Physics:** 328.1 kg, gravity ×1, poise 100, knockback resistance 1, death style `wilt_collapse`.
 - **Navigation:** speed 0.57 m/s, turn 114°/s, stopping distance 0.7 m.

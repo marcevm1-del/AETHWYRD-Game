@@ -26,7 +26,7 @@ tags: [monster, beasts, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 72511 · 986 · 822 · 658 · 740 · 100 |
 | XP · gold | 295379 · 2553 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Quaking Lands\|Quaking Lands]] |
 | Tyrant | Yes |
 | Genre | Classic Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, beasts, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 13 m high × 20 m long × 3.2 m wide; prefab scale 5.
 - **Physics:** 208000 kg, gravity ×1.32, poise 342, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 16.68 m/s, turn 72°/s, stopping distance 4.4 m.

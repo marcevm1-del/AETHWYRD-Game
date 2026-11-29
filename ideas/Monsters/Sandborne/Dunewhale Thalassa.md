@@ -26,7 +26,7 @@ tags: [monster, sandborne, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 163889 · 1513 · 1089 · 1089 · 1089 · 100 |
 | XP · gold | 551660 · 4409 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/aquatic\|aquatic]] · `anim_fish` |
+| Rig · animation | [[Systems/Rigs/Aquatic\|aquatic]] · `anim_fish` |
 | Habitats | [[Regions/Dunewhale Drift\|Dunewhale Drift]] |
 | Genre | Desert Epic |
 | Trope | Desert giants and sandworms (Dune, Children of the Whales) |
@@ -35,7 +35,7 @@ tags: [monster, sandborne, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/aquatic|aquatic]] (rigId); animation set `anim_fish`.
+- **Rig:** [[Systems/Rigs/Aquatic|aquatic]] (rigId); animation set `anim_fish`.
 - **Dimensions:** 360 m high × 900 m long × 324 m wide; prefab scale 600.
 - **Physics:** 21797100000 kg, gravity ×1.1, poise 2508487, knockback resistance 0.72, death style `float_belly_up`.
 - **Navigation:** speed 60 m/s, turn 60°/s, stopping distance 12.4 m.

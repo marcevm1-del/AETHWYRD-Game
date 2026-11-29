@@ -26,7 +26,7 @@ tags: [monster, dragons, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 59054 · 914 · 762 · 610 · 686 · 100 |
 | XP · gold | 261258 · 2293 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/wyvern\|wyvern]] · `anim_wyvern` |
+| Rig · animation | [[Systems/Rigs/Wyvern\|wyvern]] · `anim_wyvern` |
 | Habitats | [[Regions/Dragon Spine\|Dragon Spine]] |
 | Tyrant | Yes |
 | Genre | High Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, dragons, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
+- **Rig:** [[Systems/Rigs/Wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
 - **Dimensions:** 7 m high × 14 m long × 21.36 m wide; prefab scale 2.333.
 - **Physics:** 12622.4 kg, gravity ×1, poise 831, knockback resistance 0.98, death style `crash_slide`.
 - **Navigation:** speed 9.49 m/s, turn 160°/s, stopping distance 1.52 m.

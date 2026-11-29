@@ -26,7 +26,7 @@ tags: [monster, humanoid-enemies, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 63933 · 1452 · 1210 · 968 · 1089 · 100 |
 | XP · gold | 551660 · 4409 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Nox Dominion\|Nox Dominion]] |
 | Genre | Low Fantasy |
 | Trope | Bandits, cultists and fallen heroes |
@@ -35,7 +35,7 @@ tags: [monster, humanoid-enemies, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 1.9 m high × 0.57 m long × 0.61 m wide; prefab scale 1.056.
 - **Physics:** 98.1 kg, gravity ×1.5, poise 139, knockback resistance 0.57, death style `ragdoll`.
 - **Navigation:** speed 5.07 m/s, turn 290°/s, stopping distance 0.72 m.

@@ -27,7 +27,7 @@ tags: [monster, plants-fungi]
 | HP · ATK · DEF · MATK · MDEF · SPD | 72516 · 1028 · 740 · 740 · 740 · 100 |
 | XP · gold | 14769 · 2553 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/giant_biped\|giant_biped]] · `anim_plant_walker` |
+| Rig · animation | [[Systems/Rigs/Giant Biped\|giant_biped]] · `anim_plant_walker` |
 | Habitats | [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]], [[Regions/Great Labyrinth (Floors 91-120)\|Great Labyrinth (Floors 91-120)]] |
 | Genre | Fairy-tale Forest |
 | Trope | Screaming mandrakes, walking mushrooms and ancient treants |
@@ -36,7 +36,7 @@ tags: [monster, plants-fungi]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/giant_biped|giant_biped]] (override (base species)); animation set `anim_plant_walker`.
+- **Rig:** [[Systems/Rigs/Giant Biped|giant_biped]] (override (base species)); animation set `anim_plant_walker`.
 - **Dimensions:** 30 m high × 10.2 m long × 13.2 m wide; prefab scale 3.
 - **Physics:** 432000 kg, gravity ×1, poise 2817, knockback resistance 1, death style `cinematic_collapse`.
 - **Navigation:** speed 8.93 m/s, turn 60°/s, stopping distance 5.8 m.

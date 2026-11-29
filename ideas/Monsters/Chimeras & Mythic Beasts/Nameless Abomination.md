@@ -26,7 +26,7 @@ tags: [monster, chimeras-mythic-beasts, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 145280 · 1513 · 1089 · 1089 · 1089 · 100 |
 | XP · gold | 551660 · 4409 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/Great Labyrinth (Floors 91-120)\|Great Labyrinth (Floors 91-120)]] |
 | Genre | World Myth |
 | Trope | Greek, Persian and East Asian mythic beasts |
@@ -35,7 +35,7 @@ tags: [monster, chimeras-mythic-beasts, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 50 m high × 53.6 m long × 52.5 m wide; prefab scale 25.
 - **Physics:** 3750000 kg, gravity ×0.84, poise 24647, knockback resistance 0.87, death style `collapse_and_melt`.
 - **Navigation:** speed 36.18 m/s, turn 71°/s, stopping distance 12.4 m.

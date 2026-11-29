@@ -27,7 +27,7 @@ tags: [monster, elementals-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 6347 · 354 · 283 · 248 · 283 · 135 |
 | XP · gold | 3743 · 769 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/small_biped\|small_biped]] · `anim_small_biped` |
+| Rig · animation | [[Systems/Rigs/Small Biped\|small_biped]] · `anim_small_biped` |
 | Habitats | [[Regions/Shen-Lu\|Shen-Lu]], [[Regions/Hoshizora\|Hoshizora]], [[Regions/Iron Hold\|Iron Hold]] |
 | Genre | Spirit Realm |
 | Trope | Spirits you can contract with; elemental kings |
@@ -36,7 +36,7 @@ tags: [monster, elementals-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/small_biped|small_biped]] (rigId); animation set `anim_small_biped`.
+- **Rig:** [[Systems/Rigs/Small Biped|small_biped]] (rigId); animation set `anim_small_biped`.
 - **Dimensions:** 1.1 m high × 0.33 m long × 0.44 m wide; prefab scale 1.
 - **Physics:** 27.7 kg, gravity ×1.65, poise 44, knockback resistance 0.39, death style `ragdoll_crumple`.
 - **Navigation:** speed 4.44 m/s, turn 400°/s, stopping distance 0.62 m.

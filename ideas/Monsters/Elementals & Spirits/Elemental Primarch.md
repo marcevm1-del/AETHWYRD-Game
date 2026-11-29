@@ -26,7 +26,7 @@ tags: [monster, elementals-spirits, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 110916 · 726 · 847 · 1694 · 1573 · 90 |
 | XP · gold | 551660 · 4409 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_floating` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_floating` |
 | Habitats | [[Regions/Root of the World\|Root of the World]] |
 | Genre | Spirit Realm |
 | Trope | Spirits you can contract with; elemental kings |
@@ -35,7 +35,7 @@ tags: [monster, elementals-spirits, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (rigId); animation set `anim_floating`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (rigId); animation set `anim_floating`.
 - **Dimensions:** 40 m high × 12 m long × 25.6 m wide; prefab scale 40.
 - **Physics:** 6400 kg, gravity ×0, poise 3350, knockback resistance 0.27, death style `dissolve_into_motes`.
 - **Navigation:** speed 34.22 m/s, turn 114°/s, stopping distance 10.4 m.

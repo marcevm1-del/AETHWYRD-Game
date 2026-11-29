@@ -27,7 +27,7 @@ tags: [monster, floor-born]
 | HP · ATK · DEF · MATK · MDEF · SPD | 73397 · 762 · 1143 · 457 · 762 · 70 |
 | XP · gold | 13063 · 2293 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_large_biped` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_large_biped` |
 | Habitats | [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]], [[Regions/Great Labyrinth (Floors 91-120)\|Great Labyrinth (Floors 91-120)]] |
 | Genre | Dungeon Crawl |
 | Trope | Monsters born directly from dungeon walls (DanMachi); dungeon as ecosystem (Dungeon Meshi) |
@@ -36,7 +36,7 @@ tags: [monster, floor-born]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (rigId); animation set `anim_large_biped`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (rigId); animation set `anim_large_biped`.
 - **Dimensions:** 12.8 m high × 3.84 m long × 5.38 m wide; prefab scale 3.657.
 - **Physics:** 49073.4 kg, gravity ×1.43, poise 509, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 9.96 m/s, turn 106°/s, stopping distance 2.96 m.

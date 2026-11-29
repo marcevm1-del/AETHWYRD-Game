@@ -27,7 +27,7 @@ tags: [monster, kobolds]
 | HP · ATK · DEF · MATK · MDEF · SPD | 5436 · 314 · 251 · 220 · 251 · 135 |
 | XP · gold | 3073 · 648 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/small_biped\|small_biped]] · `anim_small_biped` |
+| Rig · animation | [[Systems/Rigs/Small Biped\|small_biped]] · `anim_small_biped` |
 | Habitats | [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]], [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]] |
 | Genre | Dungeon Crawl |
 | Trope | Dog-headed first-floor monsters (DanMachi), trap-builders (classic tabletop) |
@@ -36,7 +36,7 @@ tags: [monster, kobolds]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/small_biped|small_biped]] (rigId); animation set `anim_small_biped`.
+- **Rig:** [[Systems/Rigs/Small Biped|small_biped]] (rigId); animation set `anim_small_biped`.
 - **Dimensions:** 1.2 m high × 0.36 m long × 0.48 m wide; prefab scale 1.091.
 - **Physics:** 30.4 kg, gravity ×1.5, poise 45, knockback resistance 0.24, death style `ragdoll_crumple`.
 - **Navigation:** speed 6.06 m/s, turn 383°/s, stopping distance 0.64 m.

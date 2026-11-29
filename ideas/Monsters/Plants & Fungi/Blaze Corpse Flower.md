@@ -27,7 +27,7 @@ tags: [monster, plants-fungi]
 | HP · ATK · DEF · MATK · MDEF · SPD | 15171 · 294 · 343 · 686 · 637 · 90 |
 | XP · gold | 6373 · 1225 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/plant_rooted\|plant_rooted]] · `anim_plant_rooted` |
+| Rig · animation | [[Systems/Rigs/Plant Rooted\|plant_rooted]] · `anim_plant_rooted` |
 | Habitats | [[Regions/Sunscar\|Sunscar]], [[Regions/Xochitl Mire\|Xochitl Mire]] |
 | Genre | Fairy-tale Forest |
 | Trope | Screaming mandrakes, walking mushrooms and ancient treants |
@@ -36,7 +36,7 @@ tags: [monster, plants-fungi]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/plant_rooted|plant_rooted]] (rigId); animation set `anim_plant_rooted`.
+- **Rig:** [[Systems/Rigs/Plant Rooted|plant_rooted]] (rigId); animation set `anim_plant_rooted`.
 - **Dimensions:** 4 m high × 1.6 m long × 4.8 m wide; prefab scale 2.
 - **Physics:** 1344 kg, gravity ×1, poise 258, knockback resistance 1, death style `wilt_collapse`.
 - **Navigation:** speed 0.72 m/s, turn 90°/s, stopping distance 0.88 m.

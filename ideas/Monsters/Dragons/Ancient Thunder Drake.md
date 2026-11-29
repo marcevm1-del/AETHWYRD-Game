@@ -27,7 +27,7 @@ tags: [monster, dragons]
 | HP · ATK · DEF · MATK · MDEF · SPD | 10976 · 377 · 314 · 251 · 283 · 100 |
 | XP · gold | 3073 · 648 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Stormreach\|Stormreach]], [[Regions/Hoshizora\|Hoshizora]], [[Regions/Frostveil\|Frostveil]] |
 | Genre | High Fantasy |
 | Trope | Dragons as proud, intelligent apex beings; wyverns as their lesser kin |
@@ -36,7 +36,7 @@ tags: [monster, dragons]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 2.93 m high × 4.5 m long × 0.72 m wide; prefab scale 1.125.
 - **Physics:** 1822.5 kg, gravity ×1.2, poise 108, knockback resistance 0.94, death style `heavy_fall_dust`.
 - **Navigation:** speed 9.73 m/s, turn 151°/s, stopping distance 1.3 m.

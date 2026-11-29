@@ -27,7 +27,7 @@ tags: [monster, gremlins]
 | HP · ATK · DEF · MATK · MDEF · SPD | 1030 · 114 · 91 · 80 · 91 · 135 |
 | XP · gold | 559 · 147 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/small_biped\|small_biped]] · `anim_small_biped` |
+| Rig · animation | [[Systems/Rigs/Small Biped\|small_biped]] · `anim_small_biped` |
 | Habitats | [[Regions/Lirian\|Lirian]], [[Regions/Aldmere\|Aldmere]] |
 | Genre | Steampunk Mischief |
 | Trope | Machine-breaking pests |
@@ -36,7 +36,7 @@ tags: [monster, gremlins]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/small_biped|small_biped]] (rigId); animation set `anim_small_biped`.
+- **Rig:** [[Systems/Rigs/Small Biped|small_biped]] (rigId); animation set `anim_small_biped`.
 - **Dimensions:** 0.9 m high × 0.27 m long × 0.36 m wide; prefab scale 0.818.
 - **Physics:** 11.7 kg, gravity ×1.5, poise 31, knockback resistance 0.18, death style `ragdoll_crumple`.
 - **Navigation:** speed 4.96 m/s, turn 443°/s, stopping distance 0.58 m.

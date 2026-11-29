@@ -30,4 +30,4 @@ tags: [quest, companion]
 3. **Investigate and act:** follow the objectives; where permitted, support combat with tracking, conversation, stealth, crafting or monster knowledge.
 4. **Return and resolve:** claim the listed rewards and apply only the story flags or world-state changes recorded in source data.
 
-**Flags set:** [[Systems/Flags/torvald_arc_forge_lit|torvald_arc_forge_lit]]
+**Flags set:** [[Systems/Flags/Torvald Arc Forge Lit|torvald_arc_forge_lit]]

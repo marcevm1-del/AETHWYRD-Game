@@ -26,7 +26,7 @@ tags: [monster, floor-born]
 | HP · ATK · DEF · MATK · MDEF · SPD | 12524 · 442 · 354 · 309 · 354 · 135 |
 | XP · gold | 5386 · 1057 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/arachnid\|arachnid]] · `anim_octopod` |
+| Rig · animation | [[Systems/Rigs/Arachnid\|arachnid]] · `anim_octopod` |
 | Habitats | [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]], [[Regions/Umbravel\|Umbravel]], [[Regions/Aurumdeep\|Aurumdeep]] |
 | Genre | Dungeon Crawl |
 | Trope | Monsters born directly from dungeon walls (DanMachi); dungeon as ecosystem (Dungeon Meshi) |
@@ -35,7 +35,7 @@ tags: [monster, floor-born]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/arachnid|arachnid]] (rigId); animation set `anim_octopod`.
+- **Rig:** [[Systems/Rigs/Arachnid|arachnid]] (rigId); animation set `anim_octopod`.
 - **Dimensions:** 0.84 m high × 3 m long × 2.05 m wide; prefab scale 3.
 - **Physics:** 891 kg, gravity ×1.4, poise 272, knockback resistance 0.32, death style `flip_legs_curl`.
 - **Navigation:** speed 9.27 m/s, turn 346°/s, stopping distance 1.15 m.

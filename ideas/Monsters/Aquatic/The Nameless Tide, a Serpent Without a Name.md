@@ -26,7 +26,7 @@ tags: [monster, aquatic, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 42771 · 646 · 517 · 452 · 517 · 135 |
 | XP · gold | 199864 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/serpent\|serpent]] · `anim_serpent` |
+| Rig · animation | [[Systems/Rigs/Serpent\|serpent]] · `anim_serpent` |
 | Habitats | [[Regions/True-Name Isles\|True-Name Isles]] |
 | Tyrant | Yes |
 | Genre | Seafaring |
@@ -36,7 +36,7 @@ tags: [monster, aquatic, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/serpent|serpent]] (rigId); animation set `anim_serpent`.
+- **Rig:** [[Systems/Rigs/Serpent|serpent]] (rigId); animation set `anim_serpent`.
 - **Dimensions:** 1.2 m high × 30 m long × 3 m wide; prefab scale 7.5.
 - **Physics:** 65205 kg, gravity ×1.2, poise 2436, knockback resistance 0.55, death style `limp_chain`.
 - **Navigation:** speed 16.01 m/s, turn 60°/s, stopping distance 1.45 m.

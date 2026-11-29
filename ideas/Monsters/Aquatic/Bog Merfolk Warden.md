@@ -27,7 +27,7 @@ tags: [monster, aquatic]
 | HP · ATK · DEF · MATK · MDEF · SPD | 25991 · 775 · 646 · 517 · 581 · 100 |
 | XP · gold | 9993 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/naga\|naga]] · `anim_naga` |
+| Rig · animation | [[Systems/Rigs/Naga\|naga]] · `anim_naga` |
 | Habitats | [[Regions/Goldmere Coast\|Goldmere Coast]], [[Regions/Lumbaya\|Lumbaya]], [[Regions/True-Name Isles\|True-Name Isles]] |
 | Genre | Seafaring |
 | Trope | Sea kings and krakens (One Piece), sirens and merfolk |
@@ -36,7 +36,7 @@ tags: [monster, aquatic]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/naga|naga]] (rigId); animation set `anim_naga`.
+- **Rig:** [[Systems/Rigs/Naga|naga]] (rigId); animation set `anim_naga`.
 - **Dimensions:** 1.01 m high × 2.2 m long × 0.35 m wide; prefab scale 0.55.
 - **Physics:** 36.7 kg, gravity ×1.3, poise 42, knockback resistance 0.55, death style `limp_chain`.
 - **Navigation:** speed 2.72 m/s, turn 236°/s, stopping distance 0.51 m.

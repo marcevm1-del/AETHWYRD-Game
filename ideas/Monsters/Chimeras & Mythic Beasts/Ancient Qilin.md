@@ -27,7 +27,7 @@ tags: [monster, chimeras-mythic-beasts]
 | HP · ATK · DEF · MATK · MDEF · SPD | 59574 · 1145 · 954 · 763 · 859 · 100 |
 | XP · gold | 18792 · 3152 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Sky Archipelago\|Sky Archipelago]], [[Regions/Nox Dominion\|Nox Dominion]] |
 | Genre | World Myth |
 | Trope | Greek, Persian and East Asian mythic beasts |
@@ -36,7 +36,7 @@ tags: [monster, chimeras-mythic-beasts]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 2.93 m high × 4.5 m long × 0.72 m wide; prefab scale 1.125.
 - **Physics:** 1731.4 kg, gravity ×1.08, poise 152, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 7.72 m/s, turn 151°/s, stopping distance 1.3 m.

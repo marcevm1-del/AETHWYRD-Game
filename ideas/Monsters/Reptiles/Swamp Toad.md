@@ -26,7 +26,7 @@ tags: [monster, reptiles]
 | HP · ATK · DEF · MATK · MDEF · SPD | 182 · 42 · 34 · 29 · 34 · 135 |
 | XP · gold | 92 · 31 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/quad_small\|quad_small]] · `anim_quad_small` |
+| Rig · animation | [[Systems/Rigs/Quad Small\|quad_small]] · `anim_quad_small` |
 | Habitats | [[Regions/Aldmere\|Aldmere]] |
 | Genre | Classic Fantasy |
 | Trope | Lizardmen as a proud people; the petrifying basilisk |
@@ -35,7 +35,7 @@ tags: [monster, reptiles]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_small|quad_small]] (rigId); animation set `anim_quad_small`.
+- **Rig:** [[Systems/Rigs/Quad Small|quad_small]] (rigId); animation set `anim_quad_small`.
 - **Dimensions:** 0.34 m high × 0.5 m long × 0.07 m wide; prefab scale 1.
 - **Physics:** 3.9 kg, gravity ×1.6, poise 20, knockback resistance 0.05, death style `ragdoll_tumble`.
 - **Navigation:** speed 5.37 m/s, turn 764°/s, stopping distance 0.5 m.

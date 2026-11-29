@@ -27,7 +27,7 @@ tags: [monster, demons]
 | HP · ATK · DEF · MATK · MDEF · SPD | 56724 · 986 · 822 · 658 · 740 · 100 |
 | XP · gold | 14769 · 2553 |
 | Ring | 9 |
-| Rig · animation | [[Systems/Rigs/wyvern\|wyvern]] · `anim_wyvern` |
+| Rig · animation | [[Systems/Rigs/Wyvern\|wyvern]] · `anim_wyvern` |
 | Habitats | [[Regions/Nox Dominion\|Nox Dominion]], [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]] |
 | Genre | Abyssal |
 | Trope | Demons as a people of the Abyss, not just evil (Frieren, Maoyuu) |
@@ -36,7 +36,7 @@ tags: [monster, demons]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
+- **Rig:** [[Systems/Rigs/Wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
 - **Dimensions:** 4 m high × 8 m long × 12.21 m wide; prefab scale 1.333.
 - **Physics:** 2355.2 kg, gravity ×1, poise 303, knockback resistance 0.98, death style `crash_slide`.
 - **Navigation:** speed 5.97 m/s, turn 212°/s, stopping distance 1.04 m.

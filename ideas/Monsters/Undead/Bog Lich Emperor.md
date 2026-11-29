@@ -27,7 +27,7 @@ tags: [monster, undead]
 | HP · ATK · DEF · MATK · MDEF · SPD | 52698 · 712 · 830 · 1660 · 1542 · 90 |
 | XP · gold | 26706 · 4286 |
 | Ring | 9 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_floating` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_floating` |
 | Habitats | [[Regions/Great Labyrinth (Floors 91-120)\|Great Labyrinth (Floors 91-120)]], [[Regions/Nox Dominion\|Nox Dominion]] |
 | Genre | Gothic Horror |
 | Trope | Graveyard night threats; the lich and its phylactery; the vampire noble |
@@ -36,7 +36,7 @@ tags: [monster, undead]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (rigId); animation set `anim_floating`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (rigId); animation set `anim_floating`.
 - **Dimensions:** 3 m high × 0.9 m long × 1.92 m wide; prefab scale 3.
 - **Physics:** 2.7 kg, gravity ×0, poise 50, knockback resistance 0.24, death style `dissolve_into_motes`.
 - **Navigation:** speed 10.03 m/s, turn 416°/s, stopping distance 1.15 m.

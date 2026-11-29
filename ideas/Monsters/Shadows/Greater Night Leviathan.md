@@ -27,7 +27,7 @@ tags: [monster, shadows]
 | HP · ATK · DEF · MATK · MDEF · SPD | 100573 · 1193 · 859 · 859 · 859 · 100 |
 | XP · gold | 18792 · 3152 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/aquatic\|aquatic]] · `anim_fish` |
+| Rig · animation | [[Systems/Rigs/Aquatic\|aquatic]] · `anim_fish` |
 | Habitats | [[Regions/Great Labyrinth (Floors 91-120)\|Great Labyrinth (Floors 91-120)]], [[Regions/The Maw\|The Maw]] |
 | Genre | Dungeon Crawl |
 | Trope | Dungeon-born shadow warriors (DanMachi War Shadows) |
@@ -36,7 +36,7 @@ tags: [monster, shadows]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/aquatic|aquatic]] (rigId); animation set `anim_fish`.
+- **Rig:** [[Systems/Rigs/Aquatic|aquatic]] (rigId); animation set `anim_fish`.
 - **Dimensions:** 19.2 m high × 48 m long × 17.28 m wide; prefab scale 32.
 - **Physics:** 2543616 kg, gravity ×0.7, poise 18462, knockback resistance 0.51, death style `float_belly_up`.
 - **Navigation:** speed 32.02 m/s, turn 60°/s, stopping distance 6.16 m.

@@ -26,7 +26,7 @@ tags: [monster, floor-born]
 | HP · ATK · DEF · MATK · MDEF · SPD | 3756 · 242 · 202 · 162 · 182 · 100 |
 | XP · gold | 1477 · 342 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]], [[Regions/Umbravel\|Umbravel]] |
 | Genre | Dungeon Crawl |
 | Trope | Monsters born directly from dungeon walls (DanMachi); dungeon as ecosystem (Dungeon Meshi) |
@@ -35,7 +35,7 @@ tags: [monster, floor-born]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 0.91 m high × 1.4 m long × 0.22 m wide; prefab scale 0.35.
 - **Physics:** 71.3 kg, gravity ×1.32, poise 54, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 4.62 m/s, turn 270°/s, stopping distance 0.68 m.

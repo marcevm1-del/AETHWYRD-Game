@@ -26,7 +26,7 @@ tags: [monster, avians]
 | HP · ATK · DEF · MATK · MDEF · SPD | 9607 · 377 · 314 · 251 · 283 · 100 |
 | XP · gold | 3073 · 648 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Hoshizora\|Hoshizora]], [[Regions/Vharlen\|Vharlen]], [[Regions/Stormreach\|Stormreach]] |
 | Genre | High Fantasy |
 | Trope | Griffons, harpies and phoenixes of classic fantasy |
@@ -35,7 +35,7 @@ tags: [monster, avians]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 1.95 m high × 3 m long × 0.48 m wide; prefab scale 0.75.
 - **Physics:** 486 kg, gravity ×0.96, poise 88, knockback resistance 0.94, death style `heavy_fall_dust`.
 - **Navigation:** speed 6.88 m/s, turn 185°/s, stopping distance 1 m.

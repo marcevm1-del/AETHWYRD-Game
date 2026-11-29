@@ -26,7 +26,7 @@ tags: [monster, gremlins, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 19643 · 594 · 475 · 416 · 475 · 135 |
 | XP · gold | 174387 · 1611 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/small_biped\|small_biped]] · `anim_small_biped` |
+| Rig · animation | [[Systems/Rigs/Small Biped\|small_biped]] · `anim_small_biped` |
 | Habitats | [[Regions/Gearholm\|Gearholm]] |
 | Tyrant | Yes |
 | Genre | Steampunk Mischief |
@@ -36,7 +36,7 @@ tags: [monster, gremlins, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/small_biped|small_biped]] (rigId); animation set `anim_small_biped`.
+- **Rig:** [[Systems/Rigs/Small Biped|small_biped]] (rigId); animation set `anim_small_biped`.
 - **Dimensions:** 3 m high × 0.9 m long × 1.2 m wide; prefab scale 2.727.
 - **Physics:** 432 kg, gravity ×1.5, poise 100, knockback resistance 0.3, death style `ragdoll_crumple`.
 - **Navigation:** speed 10.86 m/s, turn 242°/s, stopping distance 1 m.

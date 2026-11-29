@@ -27,7 +27,7 @@ tags: [monster, yokai-inspired-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 5992 · 314 · 251 · 220 · 251 · 135 |
 | XP · gold | 3073 · 648 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/quad_small\|quad_small]] · `anim_quad_small` |
+| Rig · animation | [[Systems/Rigs/Quad Small\|quad_small]] · `anim_quad_small` |
 | Habitats | [[Regions/Shen-Lu\|Shen-Lu]], [[Regions/Hoshizora\|Hoshizora]] |
 | Genre | Japanese Folklore |
 | Trope | Gentle and terrifying spirits (Natsume's Book of Friends, Mushishi, Inuyasha) |
@@ -36,7 +36,7 @@ tags: [monster, yokai-inspired-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_small|quad_small]] (rigId); animation set `anim_quad_small`.
+- **Rig:** [[Systems/Rigs/Quad Small|quad_small]] (rigId); animation set `anim_quad_small`.
 - **Dimensions:** 1.09 m high × 1.6 m long × 0.22 m wide; prefab scale 3.2.
 - **Physics:** 122.9 kg, gravity ×1.6, poise 52, knockback resistance 0.14, death style `ragdoll_tumble`.
 - **Navigation:** speed 12.33 m/s, turn 427°/s, stopping distance 0.66 m.

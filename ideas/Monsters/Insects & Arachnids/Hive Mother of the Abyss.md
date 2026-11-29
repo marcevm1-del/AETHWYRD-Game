@@ -26,7 +26,7 @@ tags: [monster, insects-arachnids, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 150723 · 1513 · 1089 · 1089 · 1089 · 100 |
 | XP · gold | 551660 · 4409 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/The Maw\|The Maw]] |
 | Genre | Classic Fantasy |
 | Trope | Giant insects as low-floor threats; the arachne as an intelligent monster race |
@@ -35,7 +35,7 @@ tags: [monster, insects-arachnids, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 60 m high × 64.32 m long × 63 m wide; prefab scale 30.
 - **Physics:** 6480000 kg, gravity ×0.84, poise 32698, knockback resistance 0.87, death style `collapse_and_melt`.
 - **Navigation:** speed 39.63 m/s, turn 65°/s, stopping distance 12.4 m.

@@ -27,7 +27,7 @@ tags: [monster, the-headless]
 | HP · ATK · DEF · MATK · MDEF · SPD | 55757 · 822 · 1233 · 493 · 822 · 70 |
 | XP · gold | 14769 · 2553 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_headless` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_headless` |
 | Habitats | [[Regions/Sky Archipelago\|Sky Archipelago]], [[Regions/Great Labyrinth (Floors 91-120)\|Great Labyrinth (Floors 91-120)]] |
 | Genre | Celtic Gothic |
 | Trope | The dullahan of Irish folklore |
@@ -36,7 +36,7 @@ tags: [monster, the-headless]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_headless`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_headless`.
 - **Dimensions:** 3.5 m high × 1.05 m long × 1.12 m wide; prefab scale 1.944.
 - **Physics:** 529.5 kg, gravity ×1.35, poise 132, knockback resistance 0.48, death style `ragdoll`.
 - **Navigation:** speed 6.19 m/s, turn 214°/s, stopping distance 1 m.

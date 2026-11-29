@@ -26,7 +26,7 @@ tags: [monster, dragons]
 | HP · ATK · DEF · MATK · MDEF · SPD | 41955 · 775 · 646 · 517 · 581 · 100 |
 | XP · gold | 9993 · 1815 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/wyvern\|wyvern]] · `anim_wyvern` |
+| Rig · animation | [[Systems/Rigs/Wyvern\|wyvern]] · `anim_wyvern` |
 | Habitats | [[Regions/Dragon Spine\|Dragon Spine]], [[Regions/Iron Hold\|Iron Hold]], [[Regions/Zarvan\|Zarvan]], [[Regions/Stormreach\|Stormreach]] |
 | Genre | High Fantasy |
 | Trope | Dragons as proud, intelligent apex beings; wyverns as their lesser kin |
@@ -35,7 +35,7 @@ tags: [monster, dragons]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
+- **Rig:** [[Systems/Rigs/Wyvern|wyvern]] (rigId); animation set `anim_wyvern`.
 - **Dimensions:** 5 m high × 10 m long × 15.26 m wide; prefab scale 1.667.
 - **Physics:** 4600 kg, gravity ×1, poise 395, knockback resistance 0.95, death style `crash_slide`.
 - **Navigation:** speed 8.83 m/s, turn 190°/s, stopping distance 1.2 m.

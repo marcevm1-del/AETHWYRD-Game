@@ -27,7 +27,7 @@ tags: [monster, familiars-gentle-creatures]
 | HP · ATK · DEF · MATK · MDEF · SPD | 81408 · 953 · 686 · 686 · 686 · 100 |
 | XP · gold | 13063 · 2293 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/aquatic\|aquatic]] · `anim_fish` |
+| Rig · animation | [[Systems/Rigs/Aquatic\|aquatic]] · `anim_fish` |
 | Habitats | [[Regions/Heavenreach\|Heavenreach]], [[Regions/Stormreach\|Stormreach]] |
 | Genre | Cozy Fantasy |
 | Trope | Cozy companion creatures |
@@ -36,7 +36,7 @@ tags: [monster, familiars-gentle-creatures]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/aquatic|aquatic]] (rigId); animation set `anim_fish`.
+- **Rig:** [[Systems/Rigs/Aquatic|aquatic]] (rigId); animation set `anim_fish`.
 - **Dimensions:** 51.2 m high × 128 m long × 46.08 m wide; prefab scale 85.333.
 - **Physics:** 43411046.4 kg, gravity ×0.8, poise 75436, knockback resistance 0.48, death style `float_belly_up`.
 - **Navigation:** speed 43.9 m/s, turn 60°/s, stopping distance 12.4 m.

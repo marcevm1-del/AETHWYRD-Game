@@ -27,7 +27,7 @@ tags: [monster, sandborne]
 | HP · ATK · DEF · MATK · MDEF · SPD | 44163 · 594 · 475 · 416 · 475 · 135 |
 | XP · gold | 8719 · 1611 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/serpent\|serpent]] · `anim_serpent` |
+| Rig · animation | [[Systems/Rigs/Serpent\|serpent]] · `anim_serpent` |
 | Habitats | [[Regions/Zaruma\|Zaruma]], [[Regions/Dunewhale Drift\|Dunewhale Drift]] |
 | Genre | Desert Epic |
 | Trope | Desert giants and sandworms (Dune, Children of the Whales) |
@@ -36,7 +36,7 @@ tags: [monster, sandborne]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/serpent|serpent]] (rigId); animation set `anim_serpent`.
+- **Rig:** [[Systems/Rigs/Serpent|serpent]] (rigId); animation set `anim_serpent`.
 - **Dimensions:** 2.56 m high × 64 m long × 6.4 m wide; prefab scale 16.
 - **Physics:** 783810.6 kg, gravity ×1.32, poise 7385, knockback resistance 0.7, death style `limp_chain`.
 - **Navigation:** speed 22.59 m/s, turn 60°/s, stopping distance 2.64 m.

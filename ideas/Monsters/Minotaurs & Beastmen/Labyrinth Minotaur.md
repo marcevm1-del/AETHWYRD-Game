@@ -26,7 +26,7 @@ tags: [monster, minotaurs-beastmen]
 | HP · ATK · DEF · MATK · MDEF · SPD | 22688 · 442 · 663 · 265 · 442 · 70 |
 | XP · gold | 5386 · 1057 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_large_biped` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_large_biped` |
 | Habitats | [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]], [[Regions/Umbravel\|Umbravel]], [[Regions/Iron Hold\|Iron Hold]], [[Regions/Sunscar\|Sunscar]], [[Regions/Zarvan\|Zarvan]] |
 | Genre | Labyrinth Myth |
 | Trope | The minotaur that appears where it shouldn't (DanMachi), Greek labyrinth myth |
@@ -35,7 +35,7 @@ tags: [monster, minotaurs-beastmen]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (rigId); animation set `anim_large_biped`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (rigId); animation set `anim_large_biped`.
 - **Dimensions:** 4 m high × 1.2 m long × 1.68 m wide; prefab scale 1.143.
 - **Physics:** 1497.6 kg, gravity ×1.43, poise 239, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 6.19 m/s, turn 190°/s, stopping distance 1.2 m.

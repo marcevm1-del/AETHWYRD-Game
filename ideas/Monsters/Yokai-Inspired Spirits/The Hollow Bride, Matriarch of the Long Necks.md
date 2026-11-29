@@ -26,7 +26,7 @@ tags: [monster, yokai-inspired-spirits, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 20132 · 743 · 535 · 535 · 535 · 100 |
 | XP · gold | 174387 · 1611 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/Kitsune Isles\|Kitsune Isles]] |
 | Tyrant | Yes |
 | Genre | Japanese Folklore |
@@ -36,7 +36,7 @@ tags: [monster, yokai-inspired-spirits, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 2 m high × 2.14 m long × 2.1 m wide; prefab scale 1.
 - **Physics:** 240 kg, gravity ×1.2, poise 125, knockback resistance 0.75, death style `collapse_and_melt`.
 - **Navigation:** speed 6.25 m/s, turn 354°/s, stopping distance 1 m.

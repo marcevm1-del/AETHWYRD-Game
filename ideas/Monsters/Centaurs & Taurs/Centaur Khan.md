@@ -26,7 +26,7 @@ tags: [monster, centaurs-taurs]
 | HP · ATK · DEF · MATK · MDEF · SPD | 25420 · 713 · 594 · 475 · 535 · 100 |
 | XP · gold | 8719 · 1611 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/taur\|taur]] · `anim_taur` |
+| Rig · animation | [[Systems/Rigs/Taur\|taur]] · `anim_taur` |
 | Habitats | [[Regions/Quaking Lands\|Quaking Lands]], [[Regions/Kitsune Isles\|Kitsune Isles]], [[Regions/Calamity Steppe\|Calamity Steppe]] |
 | Genre | Steppe Epic |
 | Trope | Proud nomadic centaur tribes |
@@ -35,7 +35,7 @@ tags: [monster, centaurs-taurs]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/taur|taur]] (rigId); animation set `anim_taur`.
+- **Rig:** [[Systems/Rigs/Taur|taur]] (rigId); animation set `anim_taur`.
 - **Dimensions:** 3.15 m high × 3 m long × 0.72 m wide; prefab scale 1.25.
 - **Physics:** 540 kg, gravity ×1.3, poise 162, knockback resistance 0.75, death style `ragdoll_slide`.
 - **Navigation:** speed 9.81 m/s, turn 208°/s, stopping distance 0.88 m.

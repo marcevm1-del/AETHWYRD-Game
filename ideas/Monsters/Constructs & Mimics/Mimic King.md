@@ -26,7 +26,7 @@ tags: [monster, constructs-mimics]
 | HP · ATK · DEF · MATK · MDEF · SPD | 28899 · 743 · 535 · 374 · 535 · 100 |
 | XP · gold | 8719 · 1611 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_mimic` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_mimic` |
 | Habitats | [[Regions/Aurumdeep\|Aurumdeep]], [[Regions/Sunscar\|Sunscar]], [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]], [[Regions/Sky Archipelago\|Sky Archipelago]], [[Regions/Zarvan\|Zarvan]] |
 | Genre | Ancient Ruins |
 | Trope | Treasure-chest mimics and ancient guardian golems |
@@ -35,7 +35,7 @@ tags: [monster, constructs-mimics]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_mimic`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_mimic`.
 - **Dimensions:** 6 m high × 6.43 m long × 6.3 m wide; prefab scale 3.
 - **Physics:** 6480 kg, gravity ×1.2, poise 597, knockback resistance 0.75, death style `collapse_and_melt`.
 - **Navigation:** speed 10.25 m/s, turn 204°/s, stopping distance 2.2 m.

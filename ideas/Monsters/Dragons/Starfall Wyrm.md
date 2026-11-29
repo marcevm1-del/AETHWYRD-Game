@@ -26,7 +26,7 @@ tags: [monster, dragons]
 | HP · ATK · DEF · MATK · MDEF · SPD | 204977 · 1474 · 1361 · 1474 · 1361 · 100 |
 | XP · gold | 24842 · 4024 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/dragon\|dragon]] · `anim_dragon` |
+| Rig · animation | [[Systems/Rigs/Dragon\|dragon]] · `anim_dragon` |
 | Habitats | [[Regions/Nox Dominion\|Nox Dominion]] |
 | Genre | High Fantasy |
 | Trope | Dragons as proud, intelligent apex beings; wyverns as their lesser kin |
@@ -35,7 +35,7 @@ tags: [monster, dragons]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/dragon|dragon]] (rigId); animation set `anim_dragon`.
+- **Rig:** [[Systems/Rigs/Dragon|dragon]] (rigId); animation set `anim_dragon`.
 - **Dimensions:** 33.6 m high × 60 m long × 84.6 m wide; prefab scale 5.
 - **Physics:** 1415880 kg, gravity ×0.9, poise 1968, knockback resistance 1, death style `cinematic_collapse`.
 - **Navigation:** speed 14.86 m/s, turn 77°/s, stopping distance 5.2 m.

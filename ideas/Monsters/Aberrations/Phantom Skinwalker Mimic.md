@@ -27,7 +27,7 @@ tags: [monster, aberrations]
 | HP · ATK · DEF · MATK · MDEF · SPD | 587 · 78 · 56 · 56 · 56 · 100 |
 | XP · gold | 190 · 57 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_aberrant` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_aberrant` |
 | Habitats | [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]], [[Regions/Whisperwood\|Whisperwood]], [[Regions/Aldmere\|Aldmere]] |
 | Genre | Cosmic Horror |
 | Trope | Mimicking things in the dark |
@@ -36,7 +36,7 @@ tags: [monster, aberrations]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_aberrant`.
 - **Dimensions:** 1.8 m high × 1.93 m long × 1.89 m wide; prefab scale 0.9.
 - **Physics:** 166.2 kg, gravity ×1.08, poise 52, knockback resistance 0.6, death style `collapse_and_melt`.
 - **Navigation:** speed 6.86 m/s, turn 373°/s, stopping distance 0.94 m.

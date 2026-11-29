@@ -27,7 +27,7 @@ tags: [monster, demons, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 93400 · 1452 · 1210 · 968 · 1089 · 100 |
 | XP · gold | 551660 · 4409 |
 | Ring | 9 |
-| Rig · animation | [[Systems/Rigs/medium_biped\|medium_biped]] · `anim_medium_biped` |
+| Rig · animation | [[Systems/Rigs/Medium Biped\|medium_biped]] · `anim_medium_biped` |
 | Habitats | [[Regions/Vesper\|Vesper]] |
 | Genre | Abyssal |
 | Trope | Demons as a people of the Abyss, not just evil (Frieren, Maoyuu) |
@@ -36,7 +36,7 @@ tags: [monster, demons, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/medium_biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
+- **Rig:** [[Systems/Rigs/Medium Biped|medium_biped]] (rigId); animation set `anim_medium_biped`.
 - **Dimensions:** 6 m high × 1.8 m long × 1.92 m wide; prefab scale 3.333.
 - **Physics:** 2808 kg, gravity ×1.05, poise 247, knockback resistance 0.57, death style `ragdoll`.
 - **Navigation:** speed 9.91 m/s, turn 163°/s, stopping distance 1.42 m.

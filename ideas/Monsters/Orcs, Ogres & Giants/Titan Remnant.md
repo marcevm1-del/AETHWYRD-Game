@@ -26,7 +26,7 @@ tags: [monster, orcs-ogres-giants, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 229444 · 1210 · 1815 · 726 · 1210 · 70 |
 | XP · gold | 551660 · 4409 |
 | Ring | 8 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_large_biped` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_large_biped` |
 | Habitats | [[Regions/Calamity Steppe\|Calamity Steppe]] |
 | Genre | Classic Fantasy |
 | Trope | Orc warbands and the Orc Disaster that devours its way to power (Tensura) |
@@ -35,7 +35,7 @@ tags: [monster, orcs-ogres-giants, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (rigId); animation set `anim_large_biped`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (rigId); animation set `anim_large_biped`.
 - **Dimensions:** 300 m high × 90 m long × 126 m wide; prefab scale 85.714.
 - **Physics:** 631800000 kg, gravity ×1.43, poise 3503, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 56.13 m/s, turn 60°/s, stopping distance 12.4 m.

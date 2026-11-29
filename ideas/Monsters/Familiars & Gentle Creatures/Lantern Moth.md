@@ -26,7 +26,7 @@ tags: [monster, familiars-gentle-creatures]
 | HP · ATK · DEF · MATK · MDEF · SPD | 161 · 42 · 34 · 29 · 34 · 135 |
 | XP · gold | 92 · 31 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/membrane_flyer\|membrane_flyer]] · `anim_flyer_small` |
+| Rig · animation | [[Systems/Rigs/Membrane Flyer\|membrane_flyer]] · `anim_flyer_small` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]] |
 | Genre | Cozy Fantasy |
 | Trope | Cozy companion creatures |
@@ -35,7 +35,7 @@ tags: [monster, familiars-gentle-creatures]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/membrane_flyer|membrane_flyer]] (override); animation set `anim_flyer_small`.
+- **Rig:** [[Systems/Rigs/Membrane Flyer|membrane_flyer]] (override); animation set `anim_flyer_small`.
 - **Dimensions:** 0.13 m high × 0.3 m long × 0.6 m wide; prefab scale 0.6.
 - **Physics:** 0.5 kg, gravity ×0.72, poise 5, knockback resistance 0.05, death style `flutter_fall`.
 - **Navigation:** speed 0.31 m/s, turn 900°/s, stopping distance 0.5 m.

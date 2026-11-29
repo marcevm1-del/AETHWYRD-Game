@@ -27,7 +27,7 @@ tags: [monster, killer-insects]
 | HP · ATK · DEF · MATK · MDEF · SPD | 3458 · 234 · 187 · 164 · 187 · 135 |
 | XP · gold | 1888 · 423 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/hexapod\|hexapod]] · `anim_flyer_small` |
+| Rig · animation | [[Systems/Rigs/Hexapod\|hexapod]] · `anim_flyer_small` |
 | Habitats | [[Regions/Moraveil\|Moraveil]], [[Regions/Iron Hold\|Iron Hold]] |
 | Genre | Dungeon Crawl |
 | Trope | The rookie-killing ants of the early dungeon floors (DanMachi) |
@@ -36,7 +36,7 @@ tags: [monster, killer-insects]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/hexapod|hexapod]] (override (base species)); animation set `anim_flyer_small`.
+- **Rig:** [[Systems/Rigs/Hexapod|hexapod]] (override (base species)); animation set `anim_flyer_small`.
 - **Dimensions:** 0.4 m high × 1.2 m long × 0.61 m wide; prefab scale 1.5.
 - **Physics:** 68.4 kg, gravity ×1.12, poise 64, knockback resistance 0.31, death style `flip_legs_curl`.
 - **Navigation:** speed 4.48 m/s, turn 456°/s, stopping distance 0.57 m.

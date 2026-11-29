@@ -26,7 +26,7 @@ tags: [monster, sandborne, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 51050 · 646 · 517 · 452 · 517 · 135 |
 | XP · gold | 199864 · 1815 |
 | Ring | 6 |
-| Rig · animation | [[Systems/Rigs/serpent\|serpent]] · `anim_serpent` |
+| Rig · animation | [[Systems/Rigs/Serpent\|serpent]] · `anim_serpent` |
 | Habitats | [[Regions/Dunewhale Drift\|Dunewhale Drift]] |
 | Tyrant | Yes |
 | Genre | Desert Epic |
@@ -36,7 +36,7 @@ tags: [monster, sandborne, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/serpent|serpent]] (rigId); animation set `anim_serpent`.
+- **Rig:** [[Systems/Rigs/Serpent|serpent]] (rigId); animation set `anim_serpent`.
 - **Dimensions:** 2.8 m high × 70 m long × 7 m wide; prefab scale 17.5.
 - **Physics:** 1025570 kg, gravity ×1.32, poise 9757, knockback resistance 0.7, death style `limp_chain`.
 - **Navigation:** speed 21.48 m/s, turn 60°/s, stopping distance 2.85 m.

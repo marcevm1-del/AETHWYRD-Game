@@ -26,7 +26,7 @@ tags: [monster, familiars-gentle-creatures]
 | HP · ATK · DEF · MATK · MDEF · SPD | 54233 · 743 · 535 · 535 · 535 · 100 |
 | XP · gold | 8719 · 1611 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/aquatic\|aquatic]] · `anim_fish` |
+| Rig · animation | [[Systems/Rigs/Aquatic\|aquatic]] · `anim_fish` |
 | Habitats | [[Regions/Hoshizora\|Hoshizora]], [[Regions/Vharlen\|Vharlen]], [[Regions/Quaking Lands\|Quaking Lands]] |
 | Genre | Cozy Fantasy |
 | Trope | Cozy companion creatures |
@@ -35,7 +35,7 @@ tags: [monster, familiars-gentle-creatures]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/aquatic|aquatic]] (rigId); animation set `anim_fish`.
+- **Rig:** [[Systems/Rigs/Aquatic|aquatic]] (rigId); animation set `anim_fish`.
 - **Dimensions:** 32 m high × 80 m long × 28.8 m wide; prefab scale 53.333.
 - **Physics:** 10598400 kg, gravity ×0.8, poise 33535, knockback resistance 0.45, death style `float_belly_up`.
 - **Navigation:** speed 34.71 m/s, turn 60°/s, stopping distance 10 m.

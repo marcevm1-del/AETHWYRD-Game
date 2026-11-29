@@ -27,7 +27,7 @@ tags: [monster, elementals-spirits]
 | HP · ATK · DEF · MATK · MDEF · SPD | 91824 · 712 · 830 · 1660 · 1542 · 90 |
 | XP · gold | 26706 · 4286 |
 | Ring | 9 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_floating` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_floating` |
 | Habitats | [[Regions/Nox Dominion\|Nox Dominion]] |
 | Genre | Spirit Realm |
 | Trope | Spirits you can contract with; elemental kings |
@@ -36,7 +36,7 @@ tags: [monster, elementals-spirits]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (rigId); animation set `anim_floating`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (rigId); animation set `anim_floating`.
 - **Dimensions:** 20 m high × 6 m long × 12.8 m wide; prefab scale 20.
 - **Physics:** 800 kg, gravity ×0, poise 935, knockback resistance 0.24, death style `dissolve_into_motes`.
 - **Navigation:** speed 22.24 m/s, turn 161°/s, stopping distance 5.4 m.

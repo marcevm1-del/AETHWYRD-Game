@@ -26,7 +26,7 @@ tags: [monster, plants-fungi, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 20372 · 613 · 441 · 441 · 441 · 100 |
 | XP · gold | 127464 · 1225 |
 | Ring | 3 |
-| Rig · animation | [[Systems/Rigs/large_biped\|large_biped]] · `anim_plant_walker` |
+| Rig · animation | [[Systems/Rigs/Large Biped\|large_biped]] · `anim_plant_walker` |
 | Habitats | [[Regions/Sylvaran\|Sylvaran]] |
 | Tyrant | Yes |
 | Genre | Fairy-tale Forest |
@@ -36,7 +36,7 @@ tags: [monster, plants-fungi, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/large_biped|large_biped]] (override); animation set `anim_plant_walker`.
+- **Rig:** [[Systems/Rigs/Large Biped|large_biped]] (override); animation set `anim_plant_walker`.
 - **Dimensions:** 5 m high × 1.5 m long × 2.1 m wide; prefab scale 1.429.
 - **Physics:** 2250 kg, gravity ×1.3, poise 308, knockback resistance 0.87, death style `heavy_fall_dust`.
 - **Navigation:** speed 6.6 m/s, turn 170°/s, stopping distance 1.4 m.

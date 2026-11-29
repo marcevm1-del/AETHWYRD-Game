@@ -26,7 +26,7 @@ tags: [monster, vesperites-moon-raiders, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 33741 · 457 · 533 · 1067 · 991 · 90 |
 | XP · gold | 261258 · 2293 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/spirit_float\|spirit_float]] · `anim_floating` |
+| Rig · animation | [[Systems/Rigs/Spirit Float\|spirit_float]] · `anim_floating` |
 | Habitats | [[Regions/Lustrine Shores\|Lustrine Shores]] |
 | Tyrant | Yes |
 | Genre | Cosmic Fantasy |
@@ -36,7 +36,7 @@ tags: [monster, vesperites-moon-raiders, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/spirit_float|spirit_float]] (rigId); animation set `anim_floating`.
+- **Rig:** [[Systems/Rigs/Spirit Float|spirit_float]] (rigId); animation set `anim_floating`.
 - **Dimensions:** 6 m high × 1.8 m long × 3.84 m wide; prefab scale 6.
 - **Physics:** 23.8 kg, gravity ×0, poise 150, knockback resistance 0.18, death style `dissolve_into_motes`.
 - **Navigation:** speed 15.35 m/s, turn 294°/s, stopping distance 1.9 m.

@@ -27,7 +27,7 @@ tags: [monster, demons]
 | HP · ATK · DEF · MATK · MDEF · SPD | 20559 · 646 · 538 · 430 · 484 · 100 |
 | XP · gold | 7422 · 1399 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/quad_large\|quad_large]] · `anim_quad_large` |
+| Rig · animation | [[Systems/Rigs/Quad Large\|quad_large]] · `anim_quad_large` |
 | Habitats | [[Regions/Nox Dominion\|Nox Dominion]], [[Regions/Sky Archipelago\|Sky Archipelago]] |
 | Genre | Abyssal |
 | Trope | Demons as a people of the Abyss, not just evil (Frieren, Maoyuu) |
@@ -36,7 +36,7 @@ tags: [monster, demons]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/quad_large|quad_large]] (rigId); animation set `anim_quad_large`.
+- **Rig:** [[Systems/Rigs/Quad Large|quad_large]] (rigId); animation set `anim_quad_large`.
 - **Dimensions:** 1.63 m high × 2.5 m long × 0.4 m wide; prefab scale 0.625.
 - **Physics:** 296.9 kg, gravity ×1.08, poise 97, knockback resistance 1, death style `heavy_fall_dust`.
 - **Navigation:** speed 6.4 m/s, turn 202°/s, stopping distance 0.9 m.

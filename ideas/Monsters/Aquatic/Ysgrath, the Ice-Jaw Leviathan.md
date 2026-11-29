@@ -26,7 +26,7 @@ tags: [monster, aquatic, tyrant, unique]
 | HP · ATK · DEF · MATK · MDEF · SPD | 70607 · 953 · 686 · 686 · 686 · 100 |
 | XP · gold | 261258 · 2293 |
 | Ring | 5 |
-| Rig · animation | [[Systems/Rigs/aquatic\|aquatic]] · `anim_fish` |
+| Rig · animation | [[Systems/Rigs/Aquatic\|aquatic]] · `anim_fish` |
 | Habitats | [[Regions/Whitewater Reach\|Whitewater Reach]] |
 | Tyrant | Yes |
 | Genre | Seafaring |
@@ -36,7 +36,7 @@ tags: [monster, aquatic, tyrant, unique]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/aquatic|aquatic]] (rigId); animation set `anim_fish`.
+- **Rig:** [[Systems/Rigs/Aquatic|aquatic]] (rigId); animation set `anim_fish`.
 - **Dimensions:** 18 m high × 45 m long × 16.2 m wide; prefab scale 30.
 - **Physics:** 2305462.5 kg, gravity ×1.05, poise 18406, knockback resistance 0.48, death style `float_belly_up`.
 - **Navigation:** speed 29.95 m/s, turn 60°/s, stopping distance 5.8 m.

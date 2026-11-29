@@ -26,7 +26,7 @@ tags: [monster, constructs-mimics]
 | HP · ATK · DEF · MATK · MDEF · SPD | 333 · 53 · 38 · 26 · 38 · 100 |
 | XP · gold | 92 · 31 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_mimic` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_mimic` |
 | Habitats | [[Regions/Great Labyrinth (Floors 1-40)\|Great Labyrinth (Floors 1-40)]], [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]] |
 | Genre | Ancient Ruins |
 | Trope | Treasure-chest mimics and ancient guardian golems |
@@ -35,7 +35,7 @@ tags: [monster, constructs-mimics]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_mimic`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_mimic`.
 - **Dimensions:** 2 m high × 2.14 m long × 2.1 m wide; prefab scale 1.
 - **Physics:** 240 kg, gravity ×1.2, poise 62, knockback resistance 0.6, death style `collapse_and_melt`.
 - **Navigation:** speed 5.92 m/s, turn 354°/s, stopping distance 1 m.

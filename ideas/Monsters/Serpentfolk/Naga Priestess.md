@@ -26,7 +26,7 @@ tags: [monster, serpentfolk]
 | HP · ATK · DEF · MATK · MDEF · SPD | 17827 · 530 · 442 · 354 · 398 · 100 |
 | XP · gold | 5386 · 1057 |
 | Ring | 4 |
-| Rig · animation | [[Systems/Rigs/naga\|naga]] · `anim_naga` |
+| Rig · animation | [[Systems/Rigs/Naga\|naga]] · `anim_naga` |
 | Habitats | [[Regions/Sunscar\|Sunscar]], [[Regions/Lumbaya\|Lumbaya]], [[Regions/Strife Marches\|Strife Marches]], [[Regions/Aurumdeep\|Aurumdeep]], [[Regions/Great Labyrinth (Floors 41-90)\|Great Labyrinth (Floors 41-90)]] |
 | Genre | Jungle Temple |
 | Trope | Lamia and naga temple guardians |
@@ -35,7 +35,7 @@ tags: [monster, serpentfolk]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/naga|naga]] (rigId); animation set `anim_naga`.
+- **Rig:** [[Systems/Rigs/Naga|naga]] (rigId); animation set `anim_naga`.
 - **Dimensions:** 1.84 m high × 4 m long × 0.64 m wide; prefab scale 1.
 - **Physics:** 220.8 kg, gravity ×1.3, poise 96, knockback resistance 0.52, death style `limp_chain`.
 - **Navigation:** speed 3.74 m/s, turn 175°/s, stopping distance 0.6 m.

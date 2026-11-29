@@ -38,4 +38,4 @@ This character is marked mortal in the data. Any death scene must follow the pro
 
 > [!warning]- Spoilers (Canon §3)
 > **Secret:** Host body of Malgareth Vey, the Red Prophet.
-> **After [[Systems/Flags/caspian_unmasked|caspian_unmasked]]:** The Red Prophet. Removes the blindfold on Lantern Night; flees into Vesper after his defeat.
+> **After [[Systems/Flags/Caspian Unmasked|caspian_unmasked]]:** The Red Prophet. Removes the blindfold on Lantern Night; flees into Vesper after his defeat.

@@ -27,7 +27,7 @@ tags: [monster, plants-fungi]
 | HP · ATK · DEF · MATK · MDEF · SPD | 963 · 143 · 103 · 103 · 103 · 100 |
 | XP · gold | 559 · 147 |
 | Ring | 2 |
-| Rig · animation | [[Systems/Rigs/stub_biped\|stub_biped]] · `anim_plant_walker` |
+| Rig · animation | [[Systems/Rigs/Stub Biped\|stub_biped]] · `anim_plant_walker` |
 | Habitats | [[Regions/Aldmere\|Aldmere]], [[Regions/Whisperwood\|Whisperwood]], [[Regions/Greymoor\|Greymoor]] |
 | Genre | Fairy-tale Forest |
 | Trope | Screaming mandrakes, walking mushrooms and ancient treants |
@@ -36,7 +36,7 @@ tags: [monster, plants-fungi]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/stub_biped|stub_biped]] (override (base species)); animation set `anim_plant_walker`.
+- **Rig:** [[Systems/Rigs/Stub Biped|stub_biped]] (override (base species)); animation set `anim_plant_walker`.
 - **Dimensions:** 0.4 m high × 0.34 m long × 0.34 m wide; prefab scale 0.8.
 - **Physics:** 11.2 kg, gravity ×1.5, poise 22, knockback resistance 0.08, death style `topple_puff`.
 - **Navigation:** speed 1.94 m/s, turn 474°/s, stopping distance 0.52 m.

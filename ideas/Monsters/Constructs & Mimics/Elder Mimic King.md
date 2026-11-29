@@ -27,7 +27,7 @@ tags: [monster, constructs-mimics]
 | HP · ATK · DEF · MATK · MDEF · SPD | 48443 · 953 · 686 · 480 · 686 · 100 |
 | XP · gold | 13063 · 2293 |
 | Ring | 7 |
-| Rig · animation | [[Systems/Rigs/amorphous\|amorphous]] · `anim_mimic` |
+| Rig · animation | [[Systems/Rigs/Amorphous\|amorphous]] · `anim_mimic` |
 | Habitats | [[Regions/Vesper\|Vesper]], [[Regions/Sky Archipelago\|Sky Archipelago]] |
 | Genre | Ancient Ruins |
 | Trope | Treasure-chest mimics and ancient guardian golems |
@@ -36,7 +36,7 @@ tags: [monster, constructs-mimics]
 
 ## Motion implementation
 
-- **Rig:** [[Systems/Rigs/amorphous|amorphous]] (rigId); animation set `anim_mimic`.
+- **Rig:** [[Systems/Rigs/Amorphous|amorphous]] (rigId); animation set `anim_mimic`.
 - **Dimensions:** 9.6 m high × 10.29 m long × 10.08 m wide; prefab scale 4.8.
 - **Physics:** 26542.1 kg, gravity ×1.2, poise 1340, knockback resistance 0.78, death style `collapse_and_melt`.
 - **Navigation:** speed 12.97 m/s, turn 161°/s, stopping distance 3.28 m.
