@@ -1,7 +1,7 @@
 // Physical-map checks for Data/World/physical_map.json (called from validate.js). Dependency-free.
 // Errors fail `npm run build`; warnings are printed and counted but never fail it.
 //   1. Road grade   - 15 % limit on every road. Known hairpin roads (same list as the terrain tool,
-//                     Tools/blender/ascend_terrain/checks.py KNOWN_HAIRPIN_ROADS) are warnings with a ceiling.
+//                     Tools/blender/aethwyrd_terrain/checks.py KNOWN_HAIRPIN_ROADS) are warnings with a ceiling.
 //   2. Settlement slope - warn above 12 %, error for ring0 settlements above 12 % or in water.
 //   3. Settlement in water - warn when inWater is set (known: Hoshizora City, Summer Court glades).
 //   4. River continuity - endsIn resolves, pathSmooth water level never rises downstream (error),

@@ -1,6 +1,6 @@
 # Creature generator fixes from the design review (2026-10-31)
 
-Follow-up to `reports/design_review_2026-10-25.md` (items C1, C3, C4, C5, C6), in `Tools/blender/ascend_creatures/`.
+Follow-up to `reports/design_review_2026-10-25.md` (items C1, C3, C4, C5, C6), in `Tools/blender/aethwyrd_creatures/`.
 
 ## Before and after
 Both sheets use the same 12 species, colours (`palettes.js`, already on `main`), camera (yaw −35°) and detail (medium). They were rendered headless with Blender 5.2.3 using software OpenGL, so they're useful for shape and colour but are not final shading.

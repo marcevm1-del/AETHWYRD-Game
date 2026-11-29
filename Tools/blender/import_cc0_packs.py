@@ -22,7 +22,7 @@ sys.path.insert(0, HERE)
 import bpy  # noqa: E402
 
 import collada_lite  # noqa: E402
-from ascend_buildings import library, preview  # noqa: E402
+from aethwyrd_buildings import library, preview  # noqa: E402
 
 TP = os.path.join(ROOT, "Art", "ThirdParty")
 PACKS = {

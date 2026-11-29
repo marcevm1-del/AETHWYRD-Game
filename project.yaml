@@ -45,7 +45,7 @@ specialists:
   ui: "unity-ui-specialist"
   additional: []
 
-paths:                       # Ascend layout, not the studio's default folders
+paths:                       # AETHWYRD layout, not the studio's default folders
   code_root: "Game/Assets/_Game/Runtime"
   core_rules: "Code/Ascend.Core"
   tests: "Game/Assets/_Game/Tests"

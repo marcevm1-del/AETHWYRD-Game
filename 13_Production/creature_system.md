@@ -1,6 +1,6 @@
 # Creature System (Blender)
 
-> **Built (Blender only for now).** A procedural, high-poly creature generator for all **680 species** in `Data/Monsters/species.json`. Code: `Tools/blender/ascend_creatures/` (a Blender add-on). Libraries: `Art/Blender/CreatureLibrary/<family>.blend` (generated, not in git). Contact sheets: `13_Production/screenshots/creatures/<family>.png`. It follows the same pattern as [[building_system]]; the earlier low-poly blockouts (`Tools/blender/bestiary_models.py`) and the Unity models are unchanged.
+> **Built (Blender only for now).** A procedural, high-poly creature generator for all **680 species** in `Data/Monsters/species.json`. Code: `Tools/blender/aethwyrd_creatures/` (a Blender add-on). Libraries: `Art/Blender/CreatureLibrary/<family>.blend` (generated, not in git). Contact sheets: `13_Production/screenshots/creatures/<family>.png`. It follows the same pattern as [[building_system]]; the earlier low-poly blockouts (`Tools/blender/bestiary_models.py`) and the Unity models are unchanged.
 
 ## What it makes
 
@@ -55,8 +55,8 @@ Evidence: `reports/blender_wave_2026-11-02/creatures/w1_before.png`, `w1_after.p
 
 ## Using it in Blender
 
-1. **Install.** Zip `Tools/blender/ascend_creatures` and install it like the buildings add-on. `ascend_buildings` must be installed too, because the creatures reuse its mesh helpers.
-2. **Add a creature.** *Sidebar ▸ Ascend ▸ Ascend Creatures*: pick a species and click **Add Creature**.
+1. **Install.** Zip `Tools/blender/aethwyrd_creatures` and install it like the buildings add-on. `aethwyrd_buildings` must be installed too, because the creatures reuse its mesh helpers.
+2. **Add a creature.** *Sidebar ▸ Aethwyrd ▸ Aethwyrd Creatures*: pick a species and click **Add Creature**.
 3. **Adjust.** With a creature selected, change its seed, size, element, pattern, detail or its three colours; it rebuilds live. **Reroll** tries the next seed.
 4. **Use the libraries.** Add `Art/Blender/CreatureLibrary` as an asset library. Catalogs are *Ascend Creatures ▸ Family*; tags cover element, rank, body plan and tier.
 

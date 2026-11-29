@@ -1,6 +1,6 @@
 # World Map (system)
 
-> **Built (Ring 0).** Geography follows the atlas (`Tools/atlas/aetheria_atlas.html`) and `10_World/world_map_concept.md`. Map placement data lives in `Data/World/regions.json → map`, and the tuning in `Data/World/world_tuning.json → map`. The code is in Core (`WorldMapTerrain`, `WorldMapPainter`, `MapKnowledge`) and Unity (`PlayerMap`, `LocalMapArea`, `WorldMapWindow`, `MapArt`).
+> **Built (Ring 0).** Geography follows the atlas (`Tools/atlas/aethwyrd_atlas.html`) and `10_World/world_map_concept.md`. Map placement data lives in `Data/World/regions.json → map`, and the tuning in `Data/World/world_tuning.json → map`. The code is in Core (`WorldMapTerrain`, `WorldMapPainter`, `MapKnowledge`) and Unity (`PlayerMap`, `LocalMapArea`, `WorldMapWindow`, `MapArt`).
 
 ## 1. One map, three consumers
 

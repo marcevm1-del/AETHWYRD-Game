@@ -98,7 +98,7 @@ When a measurement disagrees with your eyes, suspect the measurement first.
 - **Teen rating, no fanservice, warmth over comedy.**
 - **Original designs only.** Take ideas and techniques from other games, never their art, models, text or data, and
   never a design that reads as a specific existing character.
-- **Human and NPC bodies come from `Tools/blender/ascend_characters`**, not from image-to-3D. The TripoSR test on
+- **Human and NPC bodies come from `Tools/blender/aethwyrd_characters`**, not from image-to-3D. The TripoSR test on
   2026-11-13 produced a watertight blockout with mitten hands and no face; the model request queue refuses body
   requests for that reason.
 - **Before reporting anything done,** run the gate and say exactly what it returned, including what came back

@@ -1,6 +1,6 @@
 # Physical Geography of Aethwyrd
 
-> **Source of truth:** the atlas (`Tools/atlas/aetheria_atlas.html`, coastline seed 1207) for the coast, region borders and where the land is rough; `Data/World/regions.json` for each region's anchor, radius, terrain and places. This page and `Data/World/physical_map.json` add **height, water and climate** on top of them. They move no coast, region or town.
+> **Source of truth:** the atlas (`Tools/atlas/aethwyrd_atlas.html`, coastline seed 1207) for the coast, region borders and where the land is rough; `Data/World/regions.json` for each region's anchor, radius, terrain and places. This page and `Data/World/physical_map.json` add **height, water and climate** on top of them. They move no coast, region or town.
 > **Generated:** `node Tools/atlas/build_physical_map.js` writes `Data/World/physical_map.json` and `10_World/maps/physical_map.png`. Never edit the JSON by hand. §11 documents the detail layer (smooth rivers, settlements, roads) added for the Blender terrain and diorama work.
 > **Status:** names marked * are proposals (Canon §6, "Physical map"). Everything else is either computed or quoted from the gazetteer and world.md.
 
@@ -141,7 +141,7 @@ node Tools/atlas/build_physical_map.js            # JSON + labelled PNG (labels 
 node Tools/atlas/build_physical_map.js --no-png   # JSON only
 ```
 
-The build is deterministic. Two runs give byte-identical JSON and PNG (on one machine: the labels use whichever serif the browser finds, so the PNG lettering differs between machines; without Playwright the labeller falls back to headless Chrome or Edge, or the one named in `ASCEND_CHROME`). It takes about 5 s. All thresholds are in the `T` table at the top of the script and are echoed into the JSON under `tuning`. If the atlas, a region's anchor, radius or terrain, or a place changes, rerun the builder and reread the findings.
+The build is deterministic. Two runs give byte-identical JSON and PNG (on one machine: the labels use whichever serif the browser finds, so the PNG lettering differs between machines; without Playwright the labeller falls back to headless Chrome or Edge, or the one named in `AETHWYRD_CHROME`). It takes about 5 s. All thresholds are in the `T` table at the top of the script and are echoed into the JSON under `tuning`. If the atlas, a region's anchor, radius or terrain, or a place changes, rerun the builder and reread the findings.
 
 ## 9. Turning it into Unity terrain (for the world-builder-engineer)
 

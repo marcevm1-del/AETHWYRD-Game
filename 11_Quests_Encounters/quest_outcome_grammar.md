@@ -8,7 +8,7 @@ A quest should feel personal because someone wants something, the player discove
 
 Obsidian's *Avowed* developers describe designing choices across short, medium and long horizons, giving players room to discover while layering hints when a solution becomes too obscure. Their account also stresses foreshadowing major consequences so outcomes feel earned. ([Xbox Wire, Jan 24 2025](https://news.xbox.com/en-us/2025/01/24/avowed-choose-your-own-adventure-incredible-freedom/))
 
-**Ascend inference:** use a stable quest spine with a few meaningful approach verbs, then let a compact outcome record drive authored receipts. Each quest need not have a completely separate story for every method.
+**AETHWYRD inference:** use a stable quest spine with a few meaningful approach verbs, then let a compact outcome record drive authored receipts. Each quest need not have a completely separate story for every method.
 
 ## The quest spine
 

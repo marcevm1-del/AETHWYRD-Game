@@ -5,7 +5,7 @@ using System.Linq;
 namespace Ascend.Core
 {
     /// <summary>
-    /// The world map's land field, a faithful port of the atlas (Tools/atlas/aetheria_atlas.html): every land is a soft
+    /// The world map's land field, a faithful port of the atlas (Tools/atlas/aethwyrd_atlas.html): every land is a soft
     /// blob around its anchor, the blobs add up, warped by noise; where the sum clears <see cref="SeaLevel"/> there is
     /// land, and the nearest anchor owns it. Same seed, same numbers, so the atlas, the game and the tests agree on the
     /// coastline. Map units: 150 wide, 100 tall, x east, y south.

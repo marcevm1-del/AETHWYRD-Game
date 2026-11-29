@@ -1,8 +1,8 @@
 # Creature fixes, Blender wave 2026-11-02
 
-Follow-up to `reports/design_review_2026-10-31.md`: C1, C3, C5, mushroom faces and N4. All the code is in `Tools/blender/ascend_creatures/`, and `13_Production/creature_system.md` is updated.
+Follow-up to `reports/design_review_2026-10-31.md`: C1, C3, C5, mushroom faces and N4. All the code is in `Tools/blender/aethwyrd_creatures/`, and `13_Production/creature_system.md` is updated.
 
-**How the sheets were made:** Blender 5.2.3, headless with software OpenGL, medium detail, 320 px tiles, yaw −35°, pitch 14°. "Before" is a clean worktree of `origin/main` (ee7f861). Both before and after use that worktree's `ascend_buildings` preview code, so the other agents' live edits don't skew the comparison.
+**How the sheets were made:** Blender 5.2.3, headless with software OpenGL, medium detail, 320 px tiles, yaw −35°, pitch 14°. "Before" is a clean worktree of `origin/main` (ee7f861). Both before and after use that worktree's `aethwyrd_buildings` preview code, so the other agents' live edits don't skew the comparison.
 
 ## Fix to function
 

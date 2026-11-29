@@ -17,20 +17,21 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
-if os.environ.get("ASCEND_CHARACTERS_DIR"):
-    sys.path.insert(0, os.environ["ASCEND_CHARACTERS_DIR"])
+_chars_dir = os.environ.get("AETHWYRD_CHARACTERS_DIR") or os.environ.get("ASCEND_CHARACTERS_DIR")  # old name still read
+if _chars_dir:
+    sys.path.insert(0, _chars_dir)
 
 try:
-    from ascend_characters import generate
+    from aethwyrd_characters import generate
 except ImportError as e:
-    sys.stderr.write("ascend_characters not found (%s); merge claude/humans-base or set ASCEND_CHARACTERS_DIR\n" % e)
+    sys.stderr.write("aethwyrd_characters not found (%s); merge claude/humans-base or set AETHWYRD_CHARACTERS_DIR\n" % e)
     raise SystemExit(2)
 
-from ascend_animation import analysis as AN  # noqa: E402
-from ascend_animation import combat as CB  # noqa: E402
-from ascend_animation import pose_params as PP  # noqa: E402
-from ascend_animation import posing as PO  # noqa: E402
-from ascend_animation import rider as RD  # noqa: E402
+from aethwyrd_animation import analysis as AN  # noqa: E402
+from aethwyrd_animation import combat as CB  # noqa: E402
+from aethwyrd_animation import pose_params as PP  # noqa: E402
+from aethwyrd_animation import posing as PO  # noqa: E402
+from aethwyrd_animation import rider as RD  # noqa: E402
 
 with open(os.path.join(ROOT, "Data", "Combat", "combat_tuning.json"), encoding="utf8") as f:
     TUNING = json.load(f)

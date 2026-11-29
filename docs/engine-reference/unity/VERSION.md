@@ -38,4 +38,4 @@ and networking agents have nothing to work on yet (see `plugins/`).
 - `modules/` - rendering, UI, physics notes.
 - `plugins/` - Addressables and DOTS status.
 
-Ascend's own docs under `13_Production/` win over this folder.
+AETHWYRD's own docs under `13_Production/` win over this folder.

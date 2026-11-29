@@ -2,9 +2,9 @@
 
 Source: Unity 6.6 upgrade guide, https://docs.unity.com/en-us/engine/current/manual/upgrade-guides/upgrade-guide-unity66
 (read 2026-11-07). Changes from older versions (6.0 - 6.5) are NOT covered here.
-"Affects Ascend" is my reading of `Game/Packages/manifest.json`, not a code audit.
+"Affects AETHWYRD" is my reading of `Game/Packages/manifest.json`, not a code audit.
 
-| Area | Change | Affects Ascend? |
+| Area | Change | Affects AETHWYRD? |
 |---|---|---|
 | Packages | **Cinemachine is now a core package.** 2.x projects auto-upgrade to 3.x (different API and data format). | Yes: Cinemachine is in the manifest. Check which API the camera code uses. |
 | Packages | `com.unity.test-framework.performance` is now core. | Only if used. |

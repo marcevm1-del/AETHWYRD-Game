@@ -1,6 +1,6 @@
 {
  "version": 1,
- "notes": "Human character library: the two base bodies and the data that makes every other human a variant of them. Read by Tools/blender/ascend_characters (generator, rig validator). Height is metres; proportions are fractions of height. Colours are sRGB hex. A variant is deterministic: the same entry and seed always give the same mesh. See 13_Production/character_system.md.",
+ "notes": "Human character library: the two base bodies and the data that makes every other human a variant of them. Read by Tools/blender/aethwyrd_characters (generator, rig validator). Height is metres; proportions are fractions of height. Colours are sRGB hex. A variant is deterministic: the same entry and seed always give the same mesh. See 13_Production/character_system.md.",
  "rig": {
   "requiredBones": [
    "Hips",

@@ -1,6 +1,6 @@
 # Character system: the two base humans and their variants
 
-Generator: `Tools/blender/ascend_characters/` (package) and `Tools/blender/build_character_library.py` (CLI). Data: `Data/Characters/human_library.json` (schema `Data/Schemas/characters.schema.json`, checked by `npm run build`). Audit and design decisions: `character_v3_audit.md`. Key images: `character_male_base.png`, `character_female_base.png` here; turnaround sheets in `reports/characters_<date>/`.
+Generator: `Tools/blender/aethwyrd_characters/` (package) and `Tools/blender/build_character_library.py` (CLI). Data: `Data/Characters/human_library.json` (schema `Data/Schemas/characters.schema.json`, checked by `npm run build`). Audit and design decisions: `character_v3_audit.md`. Key images: `character_male_base.png`, `character_female_base.png` here; turnaround sheets in `reports/characters_<date>/`.
 
 Everything is procedural and original. No third-party mesh, texture or generated image is used.
 
@@ -37,7 +37,7 @@ Parts (separate objects, swappable): `body`, `eyes`, `brows`, `mouth`, `ears`, `
 Colour is per-vertex (`Col` point attribute, linear), the creature pipeline. Materials are categories: `CH_skin`, `CH_face`, `CH_eyes`, `CH_hair`, `CH_cloth`, `CH_leather`, `CH_metal`.
 
 ## The rig contract
-Unity `HumanBodyBones` names, one hierarchy, for every variant: `Hips > Spine > Chest > UpperChest > Neck > Head`; `UpperChest > {Left,Right}Shoulder > UpperArm > LowerArm > Hand > 15 finger bones (Thumb/Index/Middle/Ring/Little x Proximal/Intermediate/Distal)`; `Hips > UpperLeg > LowerLeg > Foot > Toes`. No root bone above Hips. Rest pose: T-pose, facing -Y in Blender (+Z in Unity after the export's axis fix, as for monsters). Extra chains that the Humanoid avatar ignores (always present, weighted or not): `HairBack_1..3`, `HairSideL_1..2`, `HairSideR_1..2` (children of Head) and `CloakBack_1..3` (children of UpperChest). Weights: 4 influences at most, summing to 1, every body vertex weighted, every humanoid bone used by the body. `ascend_characters/validate.py` checks all of this (names, parents, mirror symmetry, bone length, weights, topology, height) and `check_characters.py` proves it fails loudly.
+Unity `HumanBodyBones` names, one hierarchy, for every variant: `Hips > Spine > Chest > UpperChest > Neck > Head`; `UpperChest > {Left,Right}Shoulder > UpperArm > LowerArm > Hand > 15 finger bones (Thumb/Index/Middle/Ring/Little x Proximal/Intermediate/Distal)`; `Hips > UpperLeg > LowerLeg > Foot > Toes`. No root bone above Hips. Rest pose: T-pose, facing -Y in Blender (+Z in Unity after the export's axis fix, as for monsters). Extra chains that the Humanoid avatar ignores (always present, weighted or not): `HairBack_1..3`, `HairSideL_1..2`, `HairSideR_1..2` (children of Head) and `CloakBack_1..3` (children of UpperChest). Weights: 4 influences at most, summing to 1, every body vertex weighted, every humanoid bone used by the body. `aethwyrd_characters/validate.py` checks all of this (names, parents, mirror symmetry, bone length, weights, topology, height) and `check_characters.py` proves it fails loudly.
 
 `rig.pose_test()` is a relaxed stance used for the turnarounds; `rig.pose_rest()` returns to the T-pose.
 

@@ -1,18 +1,18 @@
 """
-Ascend Buildings: a procedural, regional building generator for AETHWYRD.
+Aethwyrd Buildings: a procedural, regional building generator for AETHWYRD.
 
-In Blender: View3D > Sidebar (N) > Ascend. Add a building at the 3D cursor, then change its archetype, region, size,
+In Blender: View3D > Sidebar (N) > Aethwyrd. Add a building at the 3D cursor, then change its archetype, region, size,
 floors, seed or detail and it rebuilds in place. "Restyle selection" moves every selected building to another region's
 style at once. See 13_Production/building_system.md.
 
 Headless:  blender -b --factory-startup -P Tools/blender/build_building_library.py
 """
 bl_info = {
-    "name": "Ascend Buildings",
+    "name": "Aethwyrd Buildings",
     "author": "AETHWYRD",
     "version": (1, 0, 0),
     "blender": (4, 2, 0),
-    "location": "View3D > Sidebar > Ascend",
+    "location": "View3D > Sidebar > Aethwyrd",
     "description": "Procedural high-detail buildings in every Aethwyrd regional style",
     "category": "Add Mesh",
 }
@@ -151,10 +151,10 @@ class ASCEND_OT_realize(bpy.types.Operator):
 
 
 class ASCEND_PT_panel(bpy.types.Panel):
-    bl_label = "Ascend Buildings"
+    bl_label = "Aethwyrd Buildings"
     bl_space_type = "VIEW_3D"
     bl_region_type = "UI"
-    bl_category = "Ascend"
+    bl_category = "Aethwyrd"
 
     def draw(self, context):
         layout = self.layout

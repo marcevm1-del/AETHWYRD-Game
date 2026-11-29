@@ -705,10 +705,10 @@ def main():
     for name, o in objs.items():
         lo, hi = _bbox([o])
         lo_b, hi_b = (hi - lo), None
-        print(f"[Ascend] {name}: {tri_count(o)} tris, {len(o.data.materials)} materials, {hi.z - lo.z:.2f} m tall, width {max(hi.x - lo.x, hi.y - lo.y):.2f} m")
+        print(f"[Aethwyrd] {name}: {tri_count(o)} tris, {len(o.data.materials)} materials, {hi.z - lo.z:.2f} m tall, width {max(hi.x - lo.x, hi.y - lo.y):.2f} m")
     if export:
         for name, o in objs.items():
-            print("[Ascend] exported", export_fbx(o))
+            print("[Aethwyrd] exported", export_fbx(o))
     if preview:
         render_previews(objs, os.path.join(ROOT, preview) if not os.path.isabs(preview) else preview)
     os.makedirs(os.path.dirname(BLEND_PATH), exist_ok=True)

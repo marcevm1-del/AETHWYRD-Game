@@ -10,13 +10,13 @@ For every asset it writes Art/Blender/GameReady/<kind>/<id>_LOD0.fbx, _LOD1.fbx,
 records the numbers in Art/Blender/GameReady/report.json.
 
 How each kind is reduced:
-  - Buildings (ascend_buildings, realized with generate.set_realize): every tile, brick and plank is its own
+  - Buildings (aethwyrd_buildings, realized with generate.set_realize): every tile, brick and plank is its own
     piece, so a straight decimate would tear the roof apart. Instead the realized mesh is voxel-remeshed into one
     watertight shell, planar faces are dissolved, faces nothing outside can see (the hollow interior behind closed
     walls, the underside of the footing) are removed, and quadric collapse takes it to the LOD0 budget; LOD1 and
     LOD2 collapse from the previous level. The flat-colour material slots are then carried back from the source by
     nearest-face lookup (a 4-sample majority per face) and slots with the same colour are merged.
-  - Creatures (ascend_creatures): the metaball body is already one clean shell, so quadric collapse runs directly.
+  - Creatures (aethwyrd_creatures): the metaball body is already one clean shell, so quadric collapse runs directly.
     The painted per-vertex colour (attribute "Col") and the hard parts' material slots survive the collapse; Col is
     exported as the FBX vertex colour.
   - Collider (_COL): the convex hull of LOD2, collapsed to at most 250 triangles (under Unity's 255-triangle
@@ -477,7 +477,7 @@ def dims(obj):
 # Sources
 
 def source_building(arch, region, seed):
-    from ascend_buildings import generate
+    from aethwyrd_buildings import generate
     gen = generate.building(arch, region, seed=seed, collection=collection())
     generate.set_realize([gen], True)
     dg = bpy.context.evaluated_depsgraph_get()
@@ -490,7 +490,7 @@ def source_building(arch, region, seed):
 
 
 def source_creature(sid, seed):
-    from ascend_creatures import generate
+    from aethwyrd_creatures import generate
     gen = generate.creature(sid, seed=seed, collection=collection())
     bake_transform(gen)
     gen.name = "%s_HIGH" % sid
@@ -643,7 +643,7 @@ def label(cam, text):
 
 
 def contact_sheet(rows, path, tile=(480, 360)):
-    from ascend_buildings import preview
+    from aethwyrd_buildings import preview
     preview.setup()
     sc = bpy.context.scene
     cols = 4

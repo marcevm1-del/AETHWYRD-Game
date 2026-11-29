@@ -8,7 +8,7 @@ A companion feels like a skilled adventurer with their own instincts. They notic
 
 ## Research basis
 
-Capcom's published *Dragon's Dogma 2* preview describes AI partners acting on their own judgment, responding to the player's needs, using situation-appropriate skills and accepting simple commands to regroup, spread out or prioritize support. It also describes companions contributing area knowledge and travel observations. ([PlayStation Blog](https://blog.playstation.com/?p=384689)) This is a useful precedent for autonomy plus lightweight command language. Ascend should reflect its own characters, camera and single-player focus.
+Capcom's published *Dragon's Dogma 2* preview describes AI partners acting on their own judgment, responding to the player's needs, using situation-appropriate skills and accepting simple commands to regroup, spread out or prioritize support. It also describes companions contributing area knowledge and travel observations. ([PlayStation Blog](https://blog.playstation.com/?p=384689)) This is a useful precedent for autonomy plus lightweight command language. AETHWYRD should reflect its own characters, camera and single-player focus.
 
 ## Combat identity
 
@@ -122,6 +122,6 @@ Do not add network-sourced Pawn hiring or online sharing: single-player is locke
 
 - [[signature_gameplay_loops]]
 - [[combat]]
-- [[life_in_aetheria]]
+- [[life_in_aethwyrd]]
 - [[Canon]]
 - [[research_expansion_2026-10-24]]

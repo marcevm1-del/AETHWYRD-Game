@@ -1,11 +1,11 @@
 # Regional Building System (Blender)
 
-> **Built (Blender only for now).** A procedural, high-poly building generator. Each building is written once as an *archetype* and rendered in any of **21 architectural families**. Each of the **48 gazetteer regions** picks a family and adds its own colours, snow, ruin and ornaments. Code: `Tools/blender/ascend_buildings/` (a Blender add-on). Libraries: `Art/Blender/BuildingLibrary/<region>.blend` (generated, not in git). Contact sheets: `13_Production/screenshots/buildings/<region>.png`. Brindlewick's placed town still uses the earlier low-poly kit ([[town_buildings]]).
+> **Built (Blender only for now).** A procedural, high-poly building generator. Each building is written once as an *archetype* and rendered in any of **21 architectural families**. Each of the **48 gazetteer regions** picks a family and adds its own colours, snow, ruin and ornaments. Code: `Tools/blender/aethwyrd_buildings/` (a Blender add-on). Libraries: `Art/Blender/BuildingLibrary/<region>.blend` (generated, not in git). Contact sheets: `13_Production/screenshots/buildings/<region>.png`. Brindlewick's placed town still uses the earlier low-poly kit ([[town_buildings]]).
 
 ## What it is
 
 - **Reusable.** Every building in every region library is a Blender asset, with a catalog, tags and a preview. Drag one from the Asset Browser into any scene.
-- **Adjustable.** Every building keeps its settings: building type, region, seed, detail, width, depth and floors. Change any of them in the **Ascend** sidebar and it rebuilds in place.
+- **Adjustable.** Every building keeps its settings: building type, region, seed, detail, width, depth and floors. Change any of them in the **Aethwyrd** sidebar and it rebuilds in place.
   - **Restyle selection** moves a whole street to another region's style in one click.
   - Materials are shared per region (`AB_<region>_<key>`). Tinting one material, such as Lirian's `wall_a`, recolours that wall paint in every Lirian building.
 - **High-poly.** The detail is real geometry:
@@ -28,10 +28,10 @@ The same buildings unrealized are 25k–180k faces plus instances, and each buil
 
 1. **Install the add-on once.** Zip the folder:
    ```powershell
-   Compress-Archive -Path Tools\blender\ascend_buildings -DestinationPath $env:TEMP\ascend_buildings.zip -Force
+   Compress-Archive -Path Tools\blender\aethwyrd_buildings -DestinationPath $env:TEMP\aethwyrd_buildings.zip -Force
    ```
-   Then in Blender: *Edit ▸ Preferences ▸ Add-ons ▸ ⌄ ▸ Install from Disk…*, pick the zip and tick **Ascend Buildings**.
-2. **Add a building.** *View3D ▸ Sidebar (N) ▸ Ascend*: choose a building and a region, then **Add Building**. It appears at the 3D cursor; each click advances the seed.
+   Then in Blender: *Edit ▸ Preferences ▸ Add-ons ▸ ⌄ ▸ Install from Disk…*, pick the zip and tick **Aethwyrd Buildings**.
+2. **Add a building.** *View3D ▸ Sidebar (N) ▸ AETHWYRD*: choose a building and a region, then **Add Building**. It appears at the 3D cursor; each click advances the seed.
 3. **Adjust.** With a building selected, change its building type, region, width, depth, floors, detail or seed; it rebuilds live. **Rebuild** reapplies the current settings and **Reroll** tries the next seed.
 4. **Restyle.** Select any number of buildings, then **Restyle Selection**: they rebuild in another region's style. A region can swap a type for its own signature, so a Frostveil *house* becomes a longhouse and a Mossdeep *shop* becomes a toadstool.
 5. **Use the libraries.** *Preferences ▸ File Paths ▸ Asset Libraries ▸ +*: add `Art/Blender/BuildingLibrary` (and `Art/Blender/AssetLibrary_CC0` for the props). Catalogs are *Ascend Buildings ▸ Family ▸ Region* and *CC0 ▸ Pack*.

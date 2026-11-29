@@ -2,8 +2,8 @@
 
 > **Reviewer:** anime-fantasy-director. **Rules:** `13_Production/art_direction.md` (v1, written alongside this review).
 > **What I looked at (every image opened):**
-> - Building contact sheets (15): whisperwood, aldmere, greymoor, mossdeep, lirian, fanghold, iron_hold, hoshizora, frostveil, sunscar, zarvan, gearholm, umbravel (+ cross-checked palettes in `Tools/blender/ascend_buildings/styles.py`).
-> - Creature contact sheets (14): beasts, slimes, goblinoids, dragons, undead, lycanthropes, aquatic, demons, plants_fungi, yokai_inspired_spirits, familiars_gentle_creatures, avians, orcs_ogres_giants, elementals_spirits (+ the generator code in `Tools/blender/ascend_creatures/` and recipe statistics from `Data/Monsters/species.json`).
+> - Building contact sheets (15): whisperwood, aldmere, greymoor, mossdeep, lirian, fanghold, iron_hold, hoshizora, frostveil, sunscar, zarvan, gearholm, umbravel (+ cross-checked palettes in `Tools/blender/aethwyrd_buildings/styles.py`).
+> - Creature contact sheets (14): beasts, slimes, goblinoids, dragons, undead, lycanthropes, aquatic, demons, plants_fungi, yokai_inspired_spirits, familiars_gentle_creatures, avians, orcs_ogres_giants, elementals_spirits (+ the generator code in `Tools/blender/aethwyrd_creatures/` and recipe statistics from `Data/Monsters/species.json`).
 > - In-game: `13_Production/screenshots/ring0_graybox.png`, `brindlewick_aerial.png`, `whisperwood_field.png`, and the current build's `reports/baseline_2026-10-25/01_plaza.png` and `07_whisperwood_field.png`.
 > - Not opened this pass: the other 35 building sheets and 17 creature sheets. Findings below are only about what I opened.
 >

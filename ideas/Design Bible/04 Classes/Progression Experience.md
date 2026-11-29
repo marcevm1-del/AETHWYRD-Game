@@ -12,7 +12,7 @@ Obsidian's *Avowed* developers describe flexible respecialization and upgrades t
 
 Obsidian's *Fable* interview describes supporting both players who follow the main story and players who explore systems, without requiring the latter path for main-story progression. ([Xbox Wire, Jan 22 2026](https://news.xbox.com/en-us/2026/01/22/fable-interview-overview-details-developer-direct-2026/))
 
-**Ascend inference:** long progression should be a portfolio of parallel, mostly optional goals. Main-story access should not require finishing every system. Build experimentation should be possible without fear of permanently ruining a 1,000-hour save, while mastery, collection and rank prestige can provide a much longer tail.
+**AETHWYRD inference:** long progression should be a portfolio of parallel, mostly optional goals. Main-story access should not require finishing every system. Build experimentation should be possible without fear of permanently ruining a 1,000-hour save, while mastery, collection and rank prestige can provide a much longer tail.
 
 ## Five kinds of advancement
 

@@ -10,7 +10,7 @@
 |---|---|---|
 | 01 | [vision.md](01_Core_Concept/vision.md) | Pillars, fantasy-feel rules, loops, acts, product facts |
 | 01 | [the_big_upgrade.md](01_Core_Concept/the_big_upgrade.md) | **52 signature features**: Lying Interface, Appraisal, Thread, Otherworld Knowledge, Next Summoning NG+, chant mastery, monster cuisine, Adventurer Times, mentoring newcomers… |
-| 01 | [borrowed_features.md](01_Core_Concept/borrowed_features.md) | 30 proven mechanics from similar games (Echoes of Aincrad, Dragon's Dogma 2, Rune Factory, Monster Hunter, Wuthering Waves, Octopath, Pokémon Legends, Stardew, Palworld…), rebuilt on Ascend's systems |
+| 01 | [borrowed_features.md](01_Core_Concept/borrowed_features.md) | 30 proven mechanics from similar games (Echoes of Aincrad, Dragon's Dogma 2, Rune Factory, Monster Hunter, Wuthering Waves, Octopath, Pokémon Legends, Stardew, Palworld…), rebuilt on AETHWYRD's systems |
 | 01 | [open_world_rpg_research_2026.md](01_Core_Concept/open_world_rpg_research_2026.md) | Official-source research on discovery, ecology, NPC reactivity and visible regional consequences |
 | 01 | [research_expansion_2026-10-24.md](01_Core_Concept/research_expansion_2026-10-24.md) | New official-source comparisons: ecology, navigation, consequences, weapon tradeoffs, accessibility and scope |
 | 01 | [signature_gameplay_loops.md](01_Core_Concept/signature_gameplay_loops.md) | Detailed combat, session, exploration, quest, companion, economy and anime-presentation loops |
@@ -20,7 +20,7 @@
 | 02 | [worldbuilding_research_2026-10-24.md](02_Lore/worldbuilding_research_2026-10-24.md) | First-party research and scoped options for regional history, ecology, exploration, settlements and quests |
 | 02 | [story.md](02_Lore/story.md) | Prologues, Acts I–VI, story flags, the Overlord and 5 Generals, villains, the Red Prophet, Nocturne, endings, tearjerkers |
 | 02 | [whisperwood_kinship_arc.md](02_Lore/whisperwood_kinship_arc.md) | Draft anime-style Act I–II arc: Sella, Hollowpine, inherited mistrust, monster migration and earned alliance |
-| 02 | [life_in_aetheria.md](02_Lore/life_in_aetheria.md) | Veilborn in society, the Guild, faith, law, economy, daily life |
+| 02 | [life_in_aethwyrd.md](02_Lore/life_in_aethwyrd.md) | Veilborn in society, the Guild, faith, law, economy, daily life |
 | 03 | [ranks.md](03_Rank_System/ranks.md) | F → SSS, trials, perks, Transcendence, Exceptional Promotion, pacing, cultivation |
 | 04 | [base_and_advanced.md](04_Classes/base_and_advanced.md) | 12 base + 24 advanced classes, class-change rules |
 | 04 | [progression_experience.md](04_Classes/progression_experience.md) | Long-term progression without repetition debt: skills, rank, knowledge and returner support |

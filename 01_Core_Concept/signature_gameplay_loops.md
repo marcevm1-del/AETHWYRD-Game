@@ -4,7 +4,7 @@
 
 ## The missing connective idea
 
-Ascend has many ingredients. Its signature should be the way they connect: **the player is a curious adventurer who learns how this strange world works, chooses how to help, and watches people and places answer back**. Combat is the exciting punctuation; investigation and preparation make it personal; companions make it social; consequences make it belong to this world.
+AETHWYRD has many ingredients. Its signature should be the way they connect: **the player is a curious adventurer who learns how this strange world works, chooses how to help, and watches people and places answer back**. Combat is the exciting punctuation; investigation and preparation make it personal; companions make it social; consequences make it belong to this world.
 
 The player is never required to stop being an action-RPG player to enjoy the story. A player can be curious and methodical, direct and forceful, socially observant, or focused on mastery. Systems offer advantages for attention and creativity, but preserve a clear path for players who want to fight.
 
@@ -213,5 +213,5 @@ Do not make every small decision alter the ending. Let a few world threads colle
 - [[exploration_and_discovery]]
 - [[reactive_world_and_field_journal]]
 - [[open_world_rpg_research_2026]]
-- [[life_in_aetheria]]
+- [[life_in_aethwyrd]]
 - [[weekly_board]]

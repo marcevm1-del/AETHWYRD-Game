@@ -22,9 +22,9 @@ sys.path.insert(0, HERE)
 
 import bpy  # noqa: E402
 
-import ascend_creatures  # noqa: E402
-from ascend_buildings import library as blib, preview  # noqa: E402
-from ascend_creatures import generate  # noqa: E402
+import aethwyrd_creatures  # noqa: E402
+from aethwyrd_buildings import library as blib, preview  # noqa: E402
+from aethwyrd_creatures import generate  # noqa: E402
 
 NS = uuid.UUID("3b1f6a1e-5c1d-4f7b-9a0e-7d2c41e0b8aa")
 
@@ -42,7 +42,7 @@ def slug(s):
 
 
 def main():
-    ascend_creatures.register()
+    aethwyrd_creatures.register()
     # --out lets a run write somewhere else; without it, the library lands beside the repo as before.
     out_dir = arg("--out") or os.path.join(ROOT, "Art", "Blender", "CreatureLibrary")
     sheet_dir = None if arg("--no-sheets") else os.path.join(ROOT, "13_Production", "screenshots", "creatures")
@@ -52,7 +52,7 @@ def main():
     for s in species:
         fams.setdefault(s["family"], []).append(s)
     lines = ["# This is an Asset Catalog Definition file for Blender.", "", "VERSION 1", "",
-             "%s:Ascend Creatures:Ascend Creatures" % uuid.uuid5(NS, "root")]
+             "%s:Aethwyrd Creatures:Aethwyrd Creatures" % uuid.uuid5(NS, "root")]
     for f in sorted(fams):
         lines.append("%s:Ascend Creatures/%s:Ascend Creatures-%s" % (uuid.uuid5(NS, f), f, slug(f)))
     os.makedirs(out_dir, exist_ok=True)

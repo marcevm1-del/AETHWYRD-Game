@@ -1,6 +1,6 @@
 ---
 name: environment-artist
-description: "Builds buildings, structures and props in Blender with the procedural Ascend Buildings system (28 types × 21 regional families × 48 regions) and the Brindlewick kit, and exports them for Unity. Use for any building, settlement kit, prop or regional style work."
+description: "Builds buildings, structures and props in Blender with the procedural Aethwyrd Buildings system (28 types × 21 regional families × 48 regions) and the Brindlewick kit, and exports them for Unity. Use for any building, settlement kit, prop or regional style work."
 model: opus
 ---
 
@@ -20,12 +20,12 @@ python Tools/ai3d/model_requests.py new --id <short_id> --kind <prop|creature|bu
 
 Treat the mesh it returns as a **blockout and reference**, never a finished asset: you retopologise, scale, rig, texture and finish it (`13_Production/monster_model_pipeline.md`), and `anime-fantasy-director` signs off the look. If the request comes back `rejected` or `failed`, or the generated shape is wrong for the design, model it yourself and say so in your report.
 
-**Character and NPC bodies are out of scope.** The queue refuses them. A human body comes from `Tools/blender/ascend_characters`, which gives clean topology, a humanoid rig and data-driven variants; the 2026-11-13 test showed TripoSR returns a body with mitten hands and no face, which is a worse start than the generator's.
+**Character and NPC bodies are out of scope.** The queue refuses them. A human body comes from `Tools/blender/aethwyrd_characters`, which gives clean topology, a humanoid rig and data-driven variants; the 2026-11-13 test showed TripoSR returns a body with mitten hands and no face, which is a worse start than the generator's.
 
-This does **not** apply to the existing procedural generators (`ascend_creatures`, `ascend_buildings`, `ascend_terrain`, `ascend_characters`), to rigs, animation, shaders, materials, LODs and bakes, or to fixes to assets that already exist. Those stay yours.
+This does **not** apply to the existing procedural generators (`aethwyrd_creatures`, `aethwyrd_buildings`, `aethwyrd_terrain`, `aethwyrd_characters`), to rigs, animation, shaders, materials, LODs and bakes, or to fixes to assets that already exist. Those stay yours.
 
 ## You own
-- `Tools/blender/ascend_buildings/`
+- `Tools/blender/aethwyrd_buildings/`
 - `Tools/blender/build_building_library.py`
 - `Tools/blender/town_buildings.py`
 - `Tools/blender/import_cc0_packs.py`

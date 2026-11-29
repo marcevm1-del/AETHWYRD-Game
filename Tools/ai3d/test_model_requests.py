@@ -108,7 +108,7 @@ try:
     check("character-reference" not in mr.KINDS, "character-reference is not an allowed kind")
     errs = mr.validate({"id": "x_body", "kind": "character-reference", "name": "Reference",
                         "requestedBy": "creature-artist", "source": {"prompt": "a figure"}, "status": "requested"})
-    check(any("ascend_characters" in e for e in errs), "the refusal points at ascend_characters")
+    check(any("aethwyrd_characters" in e for e in errs), "the refusal points at aethwyrd_characters")
     expect_exit(lambda: mr.main(["new", "--id", "body_name", "--kind", "prop",
                                  "--name", "Human male base body", "--by", "creature-artist",
                                  "--prompt", "a figure"]),
@@ -133,7 +133,7 @@ try:
     mr.main(["run", "--only", "sneaky_body"])
     done = mr.load("sneaky_body")
     check(done["status"] == "rejected", "run rejects a body request already on disk")
-    check("ascend_characters" in done["history"][-1]["note"], "the rejection records the reason")
+    check("aethwyrd_characters" in done["history"][-1]["note"], "the rejection records the reason")
     check(done["outputs"]["mesh"] is None, "no mesh is made for a rejected request")
     os.remove(mr.path_for("sneaky_body"))  # it is deliberately invalid; keep it out of the sweep below
 

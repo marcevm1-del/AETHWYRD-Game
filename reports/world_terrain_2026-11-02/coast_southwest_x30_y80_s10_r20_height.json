@@ -1,6 +1,6 @@
 {
  "format": "ascend-terrain-heightmap/1",
- "generator": "ascend_terrain/1",
+ "generator": "aethwyrd_terrain/1",
  "name": "coast_southwest_x30_y80_s10_r20",
  "seed": 1,
  "tile": {

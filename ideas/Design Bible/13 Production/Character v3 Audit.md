@@ -5,8 +5,8 @@ Status 2026-11-08. Scope: a procedural Blender generator for the male and female
 ## What existed
 | Existing | Where | Used how |
 |---|---|---|
-| Creature add-on (metaball bodies, per-vertex `Col` colour, `ac_*` object properties) | `Tools/blender/ascend_creatures/` | Pattern copied: package + CLI + `Col` point attribute + material reading it |
-| Building add-on (`Geo` accumulator, palette materials) | `Tools/blender/ascend_buildings/` | Not reused for meshes (the human is a quad tube, not instanced parts); `preview`/`library` helpers reused by the toon preview |
+| Creature add-on (metaball bodies, per-vertex `Col` colour, `ac_*` object properties) | `Tools/blender/aethwyrd_creatures/` | Pattern copied: package + CLI + `Col` point attribute + material reading it |
+| Building add-on (`Geo` accumulator, palette materials) | `Tools/blender/aethwyrd_buildings/` | Not reused for meshes (the human is a quad tube, not instanced parts); `preview`/`library` helpers reused by the toon preview |
 | Rig builder (bones from data, FBX export with the Unity axis fix) | `Tools/blender/build_rig.py` | `export_fbx` reused for the rigged export; the bone data is new (Unity Humanoid names, not the monster rig keys) |
 | Toon preview and contact-sheet standard | `Tools/blender/toon_preview.py` | All character sheets use it (two-tone, rim, ink hull) |
 | Game-weight bake | `Tools/blender/bake_to_game.py` | Sidecar JSON conventions followed; the human is already game weight (about 10k triangles per body at one subdivision), so no decimate pass |

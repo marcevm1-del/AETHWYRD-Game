@@ -23,7 +23,7 @@ sys.path.insert(0, HERE)
 
 import bpy  # noqa: E402
 
-from ascend_characters import export as EX, generate, sheets, spec, validate  # noqa: E402
+from aethwyrd_characters import export as EX, generate, sheets, spec, validate  # noqa: E402
 
 
 def arg(name, default=None):

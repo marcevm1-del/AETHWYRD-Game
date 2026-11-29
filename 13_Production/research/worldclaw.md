@@ -62,8 +62,8 @@ Read the pipeline diagram rather than the abstract. The stages are:
    repeat to an iteration budget.
 
 **We already do most of this, and the parts we lack are the parts we already have tools for.** Our regions,
-gazetteer and encounter data are the layout spec. `Tools/blender/ascend_terrain`, `ascend_buildings`,
-`ascend_creatures` and `ascend_characters` are the asset generators. `Tools/ai_images/local_sd.py` makes asset
+gazetteer and encounter data are the layout spec. `Tools/blender/aethwyrd_terrain`, `aethwyrd_buildings`,
+`aethwyrd_creatures` and `aethwyrd_characters` are the asset generators. `Tools/ai_images/local_sd.py` makes asset
 images locally. `Tools/ai3d/model_requests.py` already runs image-to-3D through TripoSR and records provenance.
 And the render-and-refine loop is exactly the discipline that fixed the characters on 2026-11-15 — render, look,
 change one thing, render again.

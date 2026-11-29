@@ -1,7 +1,7 @@
 """
 The generator's entry point: build one building for an archetype, a region and a seed, into a Blender object.
 
-    from ascend_buildings import generate
+    from aethwyrd_buildings import generate
     obj = generate.building("inn", "lirian", seed=3)
 
 The settings are stored on the object (custom properties ab_*), so `regenerate(obj)` rebuilds it after an edit and

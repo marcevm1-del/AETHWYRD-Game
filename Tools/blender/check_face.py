@@ -15,19 +15,20 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-if os.environ.get("ASCEND_CHARACTERS_DIR"):
-    sys.path.insert(0, os.environ["ASCEND_CHARACTERS_DIR"])
+_chars_dir = os.environ.get("AETHWYRD_CHARACTERS_DIR") or os.environ.get("ASCEND_CHARACTERS_DIR")  # old name still read
+if _chars_dir:
+    sys.path.insert(0, _chars_dir)
 
 import numpy as np  # noqa: E402
 
 try:
-    from ascend_characters import generate
+    from aethwyrd_characters import generate
 except ImportError as e:
-    sys.stderr.write("ascend_characters not found (%s); merge claude/humans-base or set ASCEND_CHARACTERS_DIR\n" % e)
+    sys.stderr.write("aethwyrd_characters not found (%s); merge claude/humans-base or set AETHWYRD_CHARACTERS_DIR\n" % e)
     raise SystemExit(2)
 
-from ascend_animation import face_expressions as FE  # noqa: E402
-from ascend_animation import face_rig as FR  # noqa: E402
+from aethwyrd_animation import face_expressions as FE  # noqa: E402
+from aethwyrd_animation import face_rig as FR  # noqa: E402
 
 MIN_MM, MAX_MM, MIRROR_MM, MIRROR_DEPTH_MM, DISTINCT_MM = 0.5, 40.0, 1.5, 5.0, 2.0
 

@@ -17,7 +17,7 @@ Standard library only. Run it with any Python 3.11+:
   python Tools/ai3d/model_requests.py finish warren_crate --by environment-artist --note "baked to Art/..."
 
 Scope: props, set dressing, creatures, plants, weapons, armour, building parts and terrain features. NOT character
-or NPC bodies: those come from Tools/blender/ascend_characters, and the queue refuses a request that asks for one.
+or NPC bodies: those come from Tools/blender/aethwyrd_characters, and the queue refuses a request that asks for one.
 
 Statuses: requested -> generated -> approved -> finished, or needs-image (no image and no image key yet),
 failed (TripoSR or the image tool errored; the error is kept) and rejected (with the reviewer's note).
@@ -42,9 +42,9 @@ KINDS = ["prop", "creature", "building-part", "weapon", "armor", "plant", "terra
 
 # Retired after the character test of 2026-11-13 (the measured limits are in .claude/agents/triposr-modeler.md):
 # TripoSR reconstructed our own base-body render as a watertight 4,582-vertex blockout with the right silhouette,
-# but with mitten hands and no face. Bodies come from Tools/blender/ascend_characters, which gives clean topology,
+# but with mitten hands and no face. Bodies come from Tools/blender/aethwyrd_characters, which gives clean topology,
 # a humanoid rig and data-driven variants, so the queue refuses body requests instead of making a worse start.
-BODIES_COME_FROM = "character and NPC bodies come from Tools/blender/ascend_characters, not from TripoSR"
+BODIES_COME_FROM = "character and NPC bodies come from Tools/blender/aethwyrd_characters, not from TripoSR"
 RETIRED_KINDS = {"character-reference": BODIES_COME_FROM}
 # Narrow on purpose: these phrases mean a humanoid body, and none of them fits a prop, a monster or a mount.
 BODY_PHRASES = ("base body", "player body", "npc body", "human body", "humanoid body", "humanoid base",

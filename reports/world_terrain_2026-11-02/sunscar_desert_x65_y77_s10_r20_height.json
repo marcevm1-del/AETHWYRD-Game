@@ -1,6 +1,6 @@
 {
  "format": "ascend-terrain-heightmap/1",
- "generator": "ascend_terrain/1",
+ "generator": "aethwyrd_terrain/1",
  "name": "sunscar_desert_x65_y77_s10_r20",
  "seed": 1,
  "tile": {

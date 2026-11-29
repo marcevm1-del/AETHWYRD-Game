@@ -22,7 +22,7 @@ read the scene, take viewport screenshots, search and import Poly Haven and Sket
 
 **What it does for us.** This is almost certainly the `blender` MCP already configured in this session — the tool
 names match exactly (`execute_blender_code`, `get_scene_info`, `look`, `search_assets`, `import_asset`,
-`generate_3d`). It would let an agent iterate on `Tools/blender/ascend_characters` and `ascend_creatures` by looking
+`generate_3d`). It would let an agent iterate on `Tools/blender/aethwyrd_characters` and `aethwyrd_creatures` by looking
 at the result instead of rendering a sheet and reading a PNG, which is how yesterday's character work was done.
 
 **Cost and licence.** **MIT** **[verified 2026-11-15, GitHub licence metadata: `spdx_id: "MIT"`]**. Free. Needs

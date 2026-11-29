@@ -1,7 +1,7 @@
 """
 Facial shape-key rig and expression set for the human bases (no lip-sync, no visemes).
 
-The face of a generated human (ascend_characters) is thin decals projected onto the head: eyes (sclera, iris, pupil, two highlights,
+The face of a generated human (aethwyrd_characters) is thin decals projected onto the head: eyes (sclera, iris, pupil, two highlights,
 lash line, lower lid), brows and a mouth line, as three separate objects. The generator ships six shape keys on them (blink_L, blink_R,
 brow_up, brow_down, smile, open); this module adds a complete rig of atomic keys next to them and leaves those six untouched:
 
@@ -21,9 +21,9 @@ import math
 
 import numpy as np
 
-from ascend_characters import face as F
-from ascend_characters import layout as LY
-from ascend_characters import meshio as M
+from aethwyrd_characters import face as F
+from aethwyrd_characters import layout as LY
+from aethwyrd_characters import meshio as M
 
 EYE_KEYS = ["eyes_close_L", "eyes_close_R", "eyes_happy_L", "eyes_happy_R", "eyes_wide_L", "eyes_wide_R", "eyes_narrow_L", "eyes_narrow_R",
             "eyes_look_left", "eyes_look_right", "eyes_look_up", "eyes_look_down"]

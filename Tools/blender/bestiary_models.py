@@ -1104,23 +1104,23 @@ def main():
                 ok += 1
             except Exception as e:
                 fail += 1
-                print(f"[Ascend] FAILED {s['id']}: {e!r}", flush=True)
+                print(f"[Aethwyrd] FAILED {s['id']}: {e!r}", flush=True)
         reg["count"] = len(reg["models"])
         os.makedirs(os.path.dirname(REGISTRY), exist_ok=True)
         with open(REGISTRY, "w", encoding="utf-8") as f:
             json.dump(reg, f, indent=1, sort_keys=True)
             f.write("\n")
-        print(f"[Ascend] export done: {ok} ok, {fail} failed, registry {reg['count']} models", flush=True)
+        print(f"[Aethwyrd] export done: {ok} ok, {fail} failed, registry {reg['count']} models", flush=True)
         return
     for s in species:
         try:
             render_species(s)
             ok += 1
-            print(f"[Ascend] {ok + fail}/{len(species)} {s['id']}", flush=True)
+            print(f"[Aethwyrd] {ok + fail}/{len(species)} {s['id']}", flush=True)
         except Exception as e:  # one bad recipe must not stop the batch
             fail += 1
-            print(f"[Ascend] FAILED {s['id']}: {e!r}", flush=True)
-    print(f"[Ascend] done: {ok} rendered, {fail} failed", flush=True)
+            print(f"[Aethwyrd] FAILED {s['id']}: {e!r}", flush=True)
+    print(f"[Aethwyrd] done: {ok} rendered, {fail} failed", flush=True)
 
 
 main()

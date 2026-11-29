@@ -1,7 +1,7 @@
 """
 Builds one creature from its species entry:
 
-    from ascend_creatures import generate
+    from aethwyrd_creatures import generate
     obj = generate.creature("mon_goblin")                       # as the bestiary describes it
     obj = generate.creature("mon_goblin", seed=2, overrides={"element": "Fire", "palette": ["#c0392b", "#5b1f1a", "#ffb347"]})
 
@@ -18,8 +18,8 @@ import bpy
 import numpy as np
 from mathutils import Matrix
 
-from ascend_buildings import blend as ABblend
-from ascend_buildings.geo import Geo
+from aethwyrd_buildings import blend as ABblend
+from aethwyrd_buildings.geo import Geo
 
 from . import body as B
 from . import features, plans

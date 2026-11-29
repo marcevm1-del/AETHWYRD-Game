@@ -20,9 +20,9 @@ python Tools/ai3d/model_requests.py new --id <short_id> --kind <prop|creature|bu
 
 Treat the mesh it returns as a **blockout and reference**, never a finished asset: you retopologise, scale, rig, texture and finish it (`13_Production/monster_model_pipeline.md`), and `anime-fantasy-director` signs off the look. If the request comes back `rejected` or `failed`, or the generated shape is wrong for the design, model it yourself and say so in your report.
 
-**Character and NPC bodies are out of scope.** The queue refuses them. A human body comes from `Tools/blender/ascend_characters`, which gives clean topology, a humanoid rig and data-driven variants; the 2026-11-13 test showed TripoSR returns a body with mitten hands and no face, which is a worse start than the generator's.
+**Character and NPC bodies are out of scope.** The queue refuses them. A human body comes from `Tools/blender/aethwyrd_characters`, which gives clean topology, a humanoid rig and data-driven variants; the 2026-11-13 test showed TripoSR returns a body with mitten hands and no face, which is a worse start than the generator's.
 
-This does **not** apply to the existing procedural generators (`ascend_creatures`, `ascend_buildings`, `ascend_terrain`, `ascend_characters`), to rigs, animation, shaders, materials, LODs and bakes, or to fixes to assets that already exist. Those stay yours.
+This does **not** apply to the existing procedural generators (`aethwyrd_creatures`, `aethwyrd_buildings`, `aethwyrd_terrain`, `aethwyrd_characters`), to rigs, animation, shaders, materials, LODs and bakes, or to fixes to assets that already exist. Those stay yours.
 
 ## You own
 - `Tools/blender/build_rig.py`
@@ -32,7 +32,7 @@ This does **not** apply to the existing procedural generators (`ascend_creatures
 - animator assets under `Game/Assets/_Game/Art/`
 
 ## How you work
-- Rig the Ascend Creatures models to the rig their species names (`rigId`), using the landmarks the generator stores, and keep bone names matching rigs.json.
+- Rig the Aethwyrd Creatures models to the rig their species names (`rigId`), using the landmarks the generator stores, and keep bone names matching rigs.json.
 - Telegraph poses must read from the default camera distance; check with renders.
 - Run `npm run rigs` / `npm run motion` after data changes.
 

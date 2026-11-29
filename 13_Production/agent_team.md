@@ -35,8 +35,8 @@
 | 18 | **ui-engineer** | Engineering | `Runtime/UI/` |
 | 19 | **save-platform-engineer** | Engineering | Saves, settings, input, `BuildPlayer.cs`, project settings |
 | 20 | **tools-pipeline-engineer** | Engineering | `Tools/validate/`, `Tools/vault/`, test runner, `Data/Schemas/`, CI, `package.json` |
-| 21 | **environment-artist** | Art & audio | `Tools/blender/ascend_buildings/`, building scripts, `Art/Models/Buildings/`, building docs |
-| 22 | **creature-artist** | Art & audio | `Tools/blender/ascend_creatures/`, creature scripts, `creature_system.md` |
+| 21 | **environment-artist** | Art & audio | `Tools/blender/aethwyrd_buildings/`, building scripts, `Art/Models/Buildings/`, building docs |
+| 22 | **creature-artist** | Art & audio | `Tools/blender/aethwyrd_creatures/`, creature scripts, `creature_system.md` |
 | 23 | **technical-artist** | Art & audio | Shaders, materials, import post-processors, bake/LOD scripts |
 | 24 | **animator-rigger** | Art & audio | Rig and motion data and scripts, `monster_motion_bible.md`, animator assets |
 | 25 | **audio-designer** | Art & audio | Audio specs in `13_Production/`, `Game/Assets/_Game/Audio/` |

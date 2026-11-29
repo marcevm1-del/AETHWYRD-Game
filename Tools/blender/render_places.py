@@ -16,7 +16,7 @@ import sys
 import time
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-BLENDER = os.environ.get("ASCEND_BLENDER", "E:/SteamLibrary/steamapps/common/Blender/blender.exe")
+BLENDER = os.environ.get("AETHWYRD_BLENDER") or os.environ.get("ASCEND_BLENDER", "E:/SteamLibrary/steamapps/common/Blender/blender.exe")
 BUILD = os.path.join(REPO, "Tools", "blender", "build_world_terrain.py")
 
 argv = sys.argv[1:]

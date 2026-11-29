@@ -8,7 +8,7 @@ A boss fight should feel like a meeting between powerful wills. The opponent rev
 
 Square Enix's *Final Fantasy VII Remake* combat coverage describes boss phase transitions that occur seamlessly during the encounter and music that changes between exploration and combat states. Capcom's 2026 *Onimusha: Way of the Sword* interview describes tying a signature attack to stamina depletion while widening access to a traditionally strict timing move. ([FFVII Remake combat](https://blog.playstation.com/archive/2019/06/12/how-final-fantasy-vii-remakes-combat-promises-to-balance-fast-paced-action-and-turn-based-tactics/); [Onimusha interview](https://blog.playstation.com/2026/08/25/onimusha-way-of-the-sword-interview-demo-update-detailed-new-trailer-revealed))
 
-**Ascend inference:** phase transitions should change the player's tactical problem and the boss's emotional state. Presentation should preserve control and make important timing readable. Cinematic reward should be strongest when the player created the opening.
+**AETHWYRD inference:** phase transitions should change the player's tactical problem and the boss's emotional state. Presentation should preserve control and make important timing readable. Cinematic reward should be strongest when the player created the opening.
 
 ## Four layers of a boss encounter
 

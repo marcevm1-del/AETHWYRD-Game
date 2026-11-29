@@ -1,6 +1,6 @@
 # 01b — The Big Upgrade: Signature Features
 
-Signature features that make Ascend stand out from every other isekai game. Each one builds on lore and systems the bible already has. HUD and UI details for all of them are in `12_Systems/hud_and_ui.md`.
+Signature features that make AETHWYRD stand out from every other isekai game. Each one builds on lore and systems the bible already has. HUD and UI details for all of them are in `12_Systems/hud_and_ui.md`.
 
 **The one-line pitch (before → after)**
 - Before: *"Every isekai fantasy, playable in one open world."*

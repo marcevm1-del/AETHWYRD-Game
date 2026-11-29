@@ -41,7 +41,7 @@ Ambient talk should give the player at least one of three things: **useful infor
 
 ### Rank and career slang already in the setting
 
-Retain established terms from `life_in_aetheria.md`: **card-burner** (a rookie who died at F), **goblin-chewed** (badly beaten), **silver-sick** (someone stalled at C), and **a Kaede** (someone advancing at an astonishing pace). These are context-sensitive: friends may tease, while a stranger using them can sound cruel.
+Retain established terms from `life_in_aethwyrd.md`: **card-burner** (a rookie who died at F), **goblin-chewed** (badly beaten), **silver-sick** (someone stalled at C), and **a Kaede** (someone advancing at an astonishing pace). These are context-sensitive: friends may tease, while a stranger using them can sound cruel.
 
 ### Currency words
 
@@ -157,7 +157,7 @@ For the first implementation, do not build a general conversation engine around 
 
 ## Related docs
 
-- [[Design Bible/02 Lore/Life In Aetheria|Life In Aetheria]] — guild history, traditions, slang and daily culture.
+- [[Design Bible/02 Lore/Life In Aethwyrd|Life In Aethwyrd]] — guild history, traditions, slang and daily culture.
 - [[Design Bible/11 Quests Encounters/Weekly Board|Weekly Board]] — board cadence and contract vocabulary.
 - [[Design Bible/11 Quests Encounters/Quest Outcome Grammar|Quest Outcome Grammar]] — outcomes, failure recovery and consequences.
 - [[Design Bible/09 Equipment/Monster Core Pricing|Monster Core Pricing]] — core valuation and material exchange.

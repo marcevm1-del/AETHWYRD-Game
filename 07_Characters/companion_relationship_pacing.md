@@ -6,7 +6,7 @@
 
 A companion is a person with their own needs, history, limits and sense of humor. The player can become close, remain a trusted friend, disagree, reconcile, pursue romance where eligible, or part ways. The relationship should grow from what the pair actually experience, not from repeatedly selecting the most agreeable dialogue option.
 
-Obsidian's *Avowed* team says companions react to side and main quests, express opinions, and can leave depending on how the player handles important choices. The interview also describes using short-, medium- and long-term consequence horizons and foreshadowing major outcomes. ([Xbox Wire, Jan 24 2025](https://news.xbox.com/en-us/2025/01/24/avowed-choose-your-own-adventure-incredible-freedom/)) Ascend can apply the principle while keeping its larger open-world structure: companions can comment on optional content, but the main plot must remain playable if the player travels elsewhere.
+Obsidian's *Avowed* team says companions react to side and main quests, express opinions, and can leave depending on how the player handles important choices. The interview also describes using short-, medium- and long-term consequence horizons and foreshadowing major outcomes. ([Xbox Wire, Jan 24 2025](https://news.xbox.com/en-us/2025/01/24/avowed-choose-your-own-adventure-incredible-freedom/)) AETHWYRD can apply the principle while keeping its larger open-world structure: companions can comment on optional content, but the main plot must remain playable if the player travels elsewhere.
 
 ## Relationship dimensions
 
@@ -135,5 +135,5 @@ Ask playtesters which values they think the companion holds, whether they felt p
 - [[companions_and_npcs]]
 - [[companion_field_ai]]
 - [[party_synergy]]
-- [[life_in_aetheria]]
+- [[life_in_aethwyrd]]
 - [[Canon]]

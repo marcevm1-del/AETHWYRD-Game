@@ -16,13 +16,13 @@ Nintendo’s *Tears of the Kingdom* developers described how adding caves to cli
 
 ### Show a destination; let the route conceal itself
 
-The *Dragon’s Dogma 2* director described placing an intriguing destination in view, then shaping portions of its route with occlusion so the approach still feels like an adventure. The same interview emphasized experience quality and frequency over map size. This is a useful direction for Ascend’s mountains, forests, cliff paths and underworld entrances, but it provides no validated spacing or travel-time formula. ([PlayStation Blog Japan, director interview, 19 March 2024](https://blog.ja.playstation.com/2024/03/19/20240319-dragonsdogma2/))
+The *Dragon’s Dogma 2* director described placing an intriguing destination in view, then shaping portions of its route with occlusion so the approach still feels like an adventure. The same interview emphasized experience quality and frequency over map size. This is a useful direction for AETHWYRD’s mountains, forests, cliff paths and underworld entrances, but it provides no validated spacing or travel-time formula. ([PlayStation Blog Japan, director interview, 19 March 2024](https://blog.ja.playstation.com/2024/03/19/20240319-dragonsdogma2/))
 
 ### Guidance should allow independence
 
-Bandai Namco’s official *Elden Ring* overview describes Sites of Grace and map fragments as sources of directional guidance, while treating avoidance and returning later as viable responses to danger. For Ascend, this suggests making the main lead readable while allowing the player to postpone a threat or follow a side discovery. ([Bandai Namco, Elden Ring Gameplay Overview, 2022](https://www.bandainamcoent.com/es_mx/news/elden-ring-introduction-part-3-gameplay-overview))
+Bandai Namco’s official *Elden Ring* overview describes Sites of Grace and map fragments as sources of directional guidance, while treating avoidance and returning later as viable responses to danger. For AETHWYRD, this suggests making the main lead readable while allowing the player to postpone a threat or follow a side discovery. ([Bandai Namco, Elden Ring Gameplay Overview, 2022](https://www.bandainamcoent.com/es_mx/news/elden-ring-introduction-part-3-gameplay-overview))
 
-These sources document specific developer statements. The design rules below are **Ascend proposals inferred from those examples**, not claims that the cited games use these exact systems.
+These sources document specific developer statements. The design rules below are **AETHWYRD proposals inferred from those examples**, not claims that the cited games use these exact systems.
 
 ## The three discovery layers
 

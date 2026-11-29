@@ -39,7 +39,7 @@ import bpy
 import numpy as np
 from mathutils import Vector
 
-from ascend_buildings import preview
+from aethwyrd_buildings import preview
 
 PREFIX = "TP_"
 SHADOW_TINT = (0.58, 0.56, 0.78)
@@ -426,7 +426,7 @@ def _bake(o, dg):
     ABblend, was = None, _realize_state(o)
     if was is not None and not was:
         try:
-            from ascend_buildings import blend as ABblend
+            from aethwyrd_buildings import blend as ABblend
             ABblend.set_realize(o, True)
         except Exception:
             ABblend = None

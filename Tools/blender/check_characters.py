@@ -18,7 +18,7 @@ sys.path.insert(0, HERE)
 
 import bpy  # noqa: E402
 
-from ascend_characters import generate, meshio, skeleton, spec, validate  # noqa: E402
+from aethwyrd_characters import generate, meshio, skeleton, spec, validate  # noqa: E402
 
 
 def clear():

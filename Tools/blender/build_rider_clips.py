@@ -16,21 +16,22 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ROOT = os.path.dirname(os.path.dirname(HERE))
-if os.environ.get("ASCEND_CHARACTERS_DIR"):
-    sys.path.insert(0, os.environ["ASCEND_CHARACTERS_DIR"])
+_chars_dir = os.environ.get("AETHWYRD_CHARACTERS_DIR") or os.environ.get("ASCEND_CHARACTERS_DIR")  # old name still read
+if _chars_dir:
+    sys.path.insert(0, _chars_dir)
 
 import bpy  # noqa: E402
 
 try:
-    from ascend_characters import generate  # noqa: E402
+    from aethwyrd_characters import generate  # noqa: E402
 except ImportError as e:      # pragma: no cover
-    sys.stderr.write("ascend_characters not found (%s); merge claude/humans-base or set ASCEND_CHARACTERS_DIR\n" % e)
+    sys.stderr.write("aethwyrd_characters not found (%s); merge claude/humans-base or set AETHWYRD_CHARACTERS_DIR\n" % e)
     raise SystemExit(2)
 
-from ascend_animation import analysis as AN  # noqa: E402
-from ascend_animation import combat as CB  # noqa: E402
-from ascend_animation import rider as RD  # noqa: E402
-from ascend_animation import posing as PO  # noqa: E402
+from aethwyrd_animation import analysis as AN  # noqa: E402
+from aethwyrd_animation import combat as CB  # noqa: E402
+from aethwyrd_animation import rider as RD  # noqa: E402
+from aethwyrd_animation import posing as PO  # noqa: E402
 import build_combat_clips as BC  # noqa: E402
 import build_locomotion_clips as BL  # noqa: E402
 
@@ -74,7 +75,7 @@ def main():
     fam_species = species_rigs(mounts, sp)
     missing = [f for f in mounts["families"] if f not in RD.STYLE]
     if missing:
-        raise SystemExit("mount families without a rider style in ascend_animation/rider.py: %s" % missing)
+        raise SystemExit("mount families without a rider style in aethwyrd_animation/rider.py: %s" % missing)
     for f, d in fam_species.items():
         for s_id, rg in d.items():
             if rg not in RD.RIGS_ANCHOR:
@@ -125,7 +126,7 @@ def main():
             crow.append(row)
             acts.append(act)
             if a.previews and short in ("Gallop", "MountUp", "Stagger", "Hit1"):
-                from ascend_animation import preview
+                from aethwyrd_animation import preview
                 os.makedirs(a.previews, exist_ok=True)
                 preview.sheet(rig, legs, c, os.path.join(a.previews, "%s_%s.png" % (fam, short)), count=8, H=ch["spec"]["heightM"])
             arm.animation_data.action = None

@@ -188,7 +188,7 @@ These are separate proposals, not approved systems:
 
 Evidence can become clutter; cap active leads and group related observations. NPC memory can seem arbitrary; expose source, time and distance. Ecology can become a hidden chore; avoid decay timers that punish absence. Consequences can make players anxious; foreshadow stakes and provide recovery. Simulation can exceed the team's production capacity; use aggregate states and test one representative region before scaling.
 
-The cited research supports the general design direction but does not establish ideal clue count, NPC memory size, encounter frequency, staffing or production cost. Those must be measured in Ascend's own playable slice.
+The cited research supports the general design direction but does not establish ideal clue count, NPC memory size, encounter frequency, staffing or production cost. Those must be measured in AETHWYRD's own playable slice.
 
 ## Related design and research
 

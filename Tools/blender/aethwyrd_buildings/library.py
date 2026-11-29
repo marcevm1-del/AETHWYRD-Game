@@ -27,7 +27,7 @@ def catalog_path(region):
 
 
 def write_catalogs(folder):
-    lines = ["# This is an Asset Catalog Definition file for Blender.", "#", "# Written by Tools/blender/ascend_buildings/library.py",
+    lines = ["# This is an Asset Catalog Definition file for Blender.", "#", "# Written by Tools/blender/aethwyrd_buildings/library.py",
              "", "VERSION 1", ""]
     seen = set()
     for rid in styles.REGIONS:
@@ -82,7 +82,7 @@ def build_region(region, out_dir, sheet_dir=None, seed=1, detail="high", preview
             o.asset_mark()
             ad = o.asset_data
             ad.catalog_id = cat
-            ad.description = "%s %s in the %s style. Rebuild, resize or restyle it in the Ascend sidebar." % (
+            ad.description = "%s %s in the %s style. Rebuild, resize or restyle it in the Aethwyrd sidebar." % (
                 name, a.replace("_", " "), styles.FAMILIES[fam]["label"])
             try:
                 ad.author = "AETHWYRD (procedural)"

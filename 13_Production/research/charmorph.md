@@ -39,7 +39,7 @@ Three reasons, in order of weight.
    is exactly why it is dangerous: the conservative reading is that a character derived from an MB-Lab base is a
    derivative work, and we would be shipping it in a closed-source commercial game. I am not able to resolve that
    ambiguity, and it is not the kind of ambiguity to resolve by hoping.
-2. **We would not gain much.** `Tools/blender/ascend_characters` already produces characters with clean topology
+2. **We would not gain much.** `Tools/blender/aethwyrd_characters` already produces characters with clean topology
    (body 2.2% poles), our own 62-bone rig, zero unweighted vertices, and data-driven variants — verified
    independently on 2026-11-21. CharMorph's value is morph-based variety on *its* base mesh with *its* topology and
    *its* rig, none of which our animation clips, hitboxes or Unity import expect.

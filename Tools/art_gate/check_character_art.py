@@ -32,7 +32,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "Tools", "blender"))
 
-from ascend_characters import generate, meshio, spec  # noqa: E402
+from aethwyrd_characters import generate, meshio, spec  # noqa: E402
 
 FAIL, NOT_ASSESSED, CONCERNS, PASS = "FAIL", "NOT ASSESSED", "CONCERNS", "PASS"
 RANK = {FAIL: 3, NOT_ASSESSED: 2, CONCERNS: 1, PASS: 0}
@@ -205,7 +205,7 @@ def measure(vid):
         L = ch.get("layout")
         if L is not None:
             try:
-                from ascend_characters import layout as LY
+                from aethwyrd_characters import layout as LY
                 chin = LY.Z[LY.CHIN] * H
             except Exception:
                 chin = None

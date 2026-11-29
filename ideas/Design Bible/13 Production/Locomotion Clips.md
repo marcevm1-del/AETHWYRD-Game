@@ -4,14 +4,14 @@ The base-layer clip set for the two human bases: **Idle, Walk, Run, Sprint, Jump
 
 ## Build and check
 ```
-set ASCEND_CHARACTERS_DIR=<folder that contains ascend_characters>     (only until branch claude/humans-base is merged)
+set AETHWYRD_CHARACTERS_DIR=<folder that contains aethwyrd_characters>     (only until branch claude/humans-base is merged)
 blender -b --factory-startup --python-exit-code 1 -P Tools/blender/build_locomotion_clips.py [-- --clips Walk,Dodge --previews <dir> --no-export]
 blender -b --factory-startup --python-exit-code 1 -P Tools/blender/check_locomotion.py [-- --self-test]
 ```
 Output: one FBX per clip under `Art/Blender/AnimationLibrary/HumanLocomotion/` (gitignored: armature only, Humanoid bone names, same axis fix as the character FBX), and the committed manifest `Data/Characters/locomotion_clips.json` (frames, fps, loop, design speed, stride, measured metrics, pose hash). `npm run build` validates the manifest (`Tools/validate/animation_checks.js`); it cannot see the FBX files.
 
 ## How the clips are made
-`Tools/blender/ascend_animation/`:
+`Tools/blender/aethwyrd_animation/`:
 - `posing.py`: a pose is a delta per bone relative to its parent, written in the rig's rest axes (T-pose, facing -Y, left = +X), converted to Blender's local rotations. Quaternion signs are kept continuous.
 - `pose_params.py`: one flat parameter dict describes a whole body (pelvis, spine, head, arms, fingers, legs by two-bone IK with explicit ankle targets, or by FK for the roll). `build_pose` is the only code that knows the skeleton.
 - `gait.py`: cyclic gaits. The stance foot moves backward under the pelvis at exactly the design speed (heel strike pivots about the heel, toe-off about the ball), so feet do not slide at that speed. The pelvis height is derived from leg reach, so the bob follows the stride. Arms swing against the legs; shoulders counter-rotate the pelvis.

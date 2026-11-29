@@ -1,11 +1,11 @@
 # 01d — Market Research 2026: Similar Games, Lessons and New Additions (DRAFT v0.1)
 
-> **Draft for the user's OK** (2026-10-23). This picks up where `borrowed_features.md` (30 items) and `the_big_upgrade.md` (52 items) stop. Games and ideas already mined there are **not repeated**, including Dragon's Dogma 2, Monster Hunter, Genshin, Xenoblade, Tales, Fire Emblem, Persona, Zelda, Stardew, Palworld, Rune Factory, Atelier, Octopath, Elden Ring, Ghost of Tsushima, Wuthering Waves and Echoes of Aincrad. Ascend already has sailing, life-skill ranks, telegraph colours and bounties. Every item below is a **proposal** ⚙.
+> **Draft for the user's OK** (2026-10-23). This picks up where `borrowed_features.md` (30 items) and `the_big_upgrade.md` (52 items) stop. Games and ideas already mined there are **not repeated**, including Dragon's Dogma 2, Monster Hunter, Genshin, Xenoblade, Tales, Fire Emblem, Persona, Zelda, Stardew, Palworld, Rune Factory, Atelier, Octopath, Elden Ring, Ghost of Tsushima, Wuthering Waves and Echoes of Aincrad. AETHWYRD already has sailing, life-skill ranks, telegraph colours and bounties. Every item below is a **proposal** ⚙.
 
 ---
 
 ## 0. ⚠️ Legal risk first: the Nemesis patent
-Warner Bros.' patent on *"Nemesis characters, nemesis forts, social vendettas and followers in computer games"* (Shadow of Mordor) took effect in **February 2021** and is reported to run until **August 2036**, past any Ascend release. Monolith closed in 2025, but the patent stays with Warner Bros.
+Warner Bros.' patent on *"Nemesis characters, nemesis forts, social vendettas and followers in computer games"* (Shadow of Mordor) took effect in **February 2021** and is reported to run until **August 2036**, past any AETHWYRD release. Monolith closed in 2025, but the patent stays with Warner Bros.
 
 Our former **Named Nemesis System** (`12_Systems/systems.md`) had the features most associated with it: a Named monster that defeats or escapes you levels up, gains a scar or title, learns counters and hunts you across regions, and the Tyrants learn too (Big Upgrade §7).
 
@@ -14,13 +14,13 @@ Our former **Named Nemesis System** (`12_Systems/systems.md`) had the features m
 2. **No enemy hierarchy:** no promotions, power struggles, captains or warchiefs, and no forts that change hands between named enemies.
 3. **Growth runs on world state, not on killing you:** named monsters grow with ecology cycles, siege escalation and story flags. Dying to one gives no personal scar or taunt; instead the **rumor board** reports what it has been doing.
 4. **Tyrants adapt to tactics as a region-level siege rule** (shield bearers after fire defences). This is AI tuning, not a remembered personal vendetta.
-5. **Name-Giving stays:** befriending and naming a monster is taming, which Ascend has plenty of other precedent for.
+5. **Name-Giving stays:** befriending and naming a monster is taming, which AETHWYRD has plenty of other precedent for.
 → **Approved 2026-10-23** and applied: Canon §4d, `systems.md` → Named Monsters, Big Upgrade §7 (Tyrants Adapt), `hud_and_ui.md`.
 
 ---
 
 ## 1. What we researched and what it teaches
-| Game (year) | What critics praised | What they criticised | Lesson for Ascend |
+| Game (year) | What critics praised | What they criticised | Lesson for AETHWYRD |
 |---|---|---|---|
 | **Metaphor: ReFantazio** (2024) | Archetypes (job classes) with skill inheritance between them; bonds that *always* advance; some Archetypes unlocked by bonds | Grinding job points; little room to experiment before the endgame; dull optional dungeons | Let class experimentation be cheap and early; no visit with a companion should be wasted |
 | **Clair Obscur: Expedition 33** (2025) | Dodge and parry cost nothing, so defending never competes with attacking; parry strings against multi-hit bosses; warnings that show attack type *and* speed | Timing windows too tight for some; parry can dwarf build choices; camera hurts depth reading | Free defense, speed cues, an adjustable window, and builds that can win without parrying |

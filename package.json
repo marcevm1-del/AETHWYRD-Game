@@ -1,5 +1,5 @@
 {
-  "name": "project-ascend-data",
+  "name": "aethwyrd-data",
   "private": true,
   "description": "Design data tools for AETHWYRD (no dependencies).",
   "scripts": {

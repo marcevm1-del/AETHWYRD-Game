@@ -9,7 +9,7 @@ blender -b --factory-startup -P Tools/blender/render_toon_sheet.py -- --repo <re
 Toon mode (style guide 3.1): toon_preview.render_tiles() - two-tone + rim, hue-keeping emission under the Standard
 view transform, inverted-hull outlines, painted sky, lawn disc, camera framed on the subject only (vertical fit,
 margin 1.2), 1.7 m lavender-grey figure behind and right of each creature. Plain mode (geometry debugging only):
-ascend_buildings.preview.setup() as the existing sheets use it. Every tile gets a label band with the subject's
+aethwyrd_buildings.preview.setup() as the existing sheets use it. Every tile gets a label band with the subject's
 height in metres. --glow-report renders an ID mask per tile and writes the saturation/hue of every glowing material
 (acceptance: saturation >= 50%, hue within 15 degrees of the key). Tiles are kept in --tiles (default <out>_tiles).
 """
@@ -42,7 +42,7 @@ sys.path.insert(0, os.path.join(os.path.abspath(args.repo), "Tools", "blender"))
 
 import bpy  # noqa: E402
 
-from ascend_buildings import library as blib, preview  # noqa: E402
+from aethwyrd_buildings import library as blib, preview  # noqa: E402
 import toon_preview as tp  # noqa: E402
 
 kind = "creature" if args.creatures else "building"
@@ -55,9 +55,9 @@ bpy.context.scene.collection.children.link(col)
 subjects = []
 t0 = time.time()
 if kind == "creature":
-    import ascend_creatures
-    from ascend_creatures import generate as cgen
-    ascend_creatures.register()
+    import aethwyrd_creatures
+    from aethwyrd_creatures import generate as cgen
+    aethwyrd_creatures.register()
     for sid in [s for s in args.creatures.split(",") if s]:
         try:
             o = cgen.creature(sid, args.seed, args.detail, collection=col)
@@ -67,7 +67,7 @@ if kind == "creature":
         o.location.x = len(subjects) * 60.0
         subjects.append(o)
 else:
-    from ascend_buildings import generate as bgen
+    from aethwyrd_buildings import generate as bgen
     for chunk in [c for c in args.buildings.split(";") if c]:
         region, types = chunk.split(":")
         for t in [x for x in types.split(",") if x]:

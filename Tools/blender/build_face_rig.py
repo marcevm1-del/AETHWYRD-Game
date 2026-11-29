@@ -15,22 +15,23 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ROOT = os.path.dirname(os.path.dirname(HERE))
-if os.environ.get("ASCEND_CHARACTERS_DIR"):
-    sys.path.insert(0, os.environ["ASCEND_CHARACTERS_DIR"])
+_chars_dir = os.environ.get("AETHWYRD_CHARACTERS_DIR") or os.environ.get("ASCEND_CHARACTERS_DIR")  # old name still read
+if _chars_dir:
+    sys.path.insert(0, _chars_dir)
 
 import bpy  # noqa: E402
 import numpy as np  # noqa: E402
 
 try:
-    from ascend_characters import generate  # noqa: E402
-    from ascend_characters import export as EX  # noqa: E402
-    from ascend_characters import layout as LY  # noqa: E402
+    from aethwyrd_characters import generate  # noqa: E402
+    from aethwyrd_characters import export as EX  # noqa: E402
+    from aethwyrd_characters import layout as LY  # noqa: E402
 except ImportError as e:      # pragma: no cover
-    sys.stderr.write("ascend_characters not found (%s); merge claude/humans-base or set ASCEND_CHARACTERS_DIR\n" % e)
+    sys.stderr.write("aethwyrd_characters not found (%s); merge claude/humans-base or set AETHWYRD_CHARACTERS_DIR\n" % e)
     raise SystemExit(2)
 
-from ascend_animation import face_expressions as FE  # noqa: E402
-from ascend_animation import face_rig as FR  # noqa: E402
+from aethwyrd_animation import face_expressions as FE  # noqa: E402
+from aethwyrd_animation import face_rig as FR  # noqa: E402
 import check_face as CF  # noqa: E402
 
 
@@ -137,7 +138,7 @@ def main():
     if not a.no_manifest:
         doc = dict(
             schema="face_expressions/1", rigContract="human_v1", source="Tools/blender/build_face_rig.py",
-            notes="Facial shape keys on the three face decal objects (eyes, brows, mouth) of every human, built by Tools/blender/ascend_animation/face_rig.py on top of the six keys "
+            notes="Facial shape keys on the three face decal objects (eyes, brows, mouth) of every human, built by Tools/blender/aethwyrd_animation/face_rig.py on top of the six keys "
                   "the character generator ships (legacyKeys, kept unchanged). Weights are 0..1 (Unity blend shape weight = 100 x). No visemes and no lip-sync. L means the "
                   "character's left (+X). There is no facial animation system: the game blends the expression weights (transition) and runs the blink data.",
             parts={part: dict(object=part, legacyKeys=FR.LEGACY[part], keys=[dict(name=n, **manifest_keys[part][n], maxMm=metrics[bodies[0]][n]["maxMm"],

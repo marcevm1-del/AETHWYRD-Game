@@ -42,7 +42,7 @@ Generating a character in the live session and inspecting it, in seconds:
 import sys, os, bpy
 sys.path.insert(0, r"<repo>\Tools\blender")
 os.chdir(r"<repo>")
-from ascend_characters import generate
+from aethwyrd_characters import generate
 ch = generate.character("human_male_base")
 ```
 
@@ -83,7 +83,7 @@ budget: 6k under 0.6 m, 12k under 2.5 m, 20k under 8 m, 30k above. The library m
 export pipeline was already doing its job.
 
 **`--detail medium` and `--detail low` did nothing for five of the eight.** High, medium and low returned
-identical face counts. The cause is in `ascend_creatures/generate.py`:
+identical face counts. The cause is in `aethwyrd_creatures/generate.py`:
 
 ```python
 res = max(0.004, min(DETAIL_RES.get(detail, 0.0075), min_r * 0.75))

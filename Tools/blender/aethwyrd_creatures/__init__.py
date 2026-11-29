@@ -1,16 +1,16 @@
 """
-Ascend Creatures: procedural, high-poly creatures for every species in Data/Monsters/species.json.
+Aethwyrd Creatures: procedural, high-poly creatures for every species in Data/Monsters/species.json.
 
-In Blender: View3D > Sidebar (N) > Ascend > Creatures. Add a species at the 3D cursor, then change its seed, size,
-element, pattern, detail or colours and it rebuilds in place. Needs the ascend_buildings package beside it (shared
+In Blender: View3D > Sidebar (N) > Aethwyrd > Creatures. Add a species at the 3D cursor, then change its seed, size,
+element, pattern, detail or colours and it rebuilds in place. Needs the aethwyrd_buildings package beside it (shared
 mesh helpers). See 13_Production/creature_system.md.
 """
 bl_info = {
-    "name": "Ascend Creatures",
+    "name": "Aethwyrd Creatures",
     "author": "AETHWYRD",
     "version": (1, 0, 0),
     "blender": (4, 2, 0),
-    "location": "View3D > Sidebar > Ascend",
+    "location": "View3D > Sidebar > Aethwyrd",
     "description": "Procedural high-poly creatures for every Aethwyrd species",
     "category": "Add Mesh",
 }
@@ -19,7 +19,7 @@ import os
 import sys
 
 _here = os.path.dirname(os.path.abspath(__file__))
-if os.path.dirname(_here) not in sys.path:  # ascend_buildings lives beside this package
+if os.path.dirname(_here) not in sys.path:  # aethwyrd_buildings lives beside this package
     sys.path.append(os.path.dirname(_here))
 
 import bpy
@@ -123,10 +123,10 @@ class ASCEND_OT_reroll_creature(bpy.types.Operator):
 
 
 class ASCEND_PT_creatures(bpy.types.Panel):
-    bl_label = "Ascend Creatures"
+    bl_label = "Aethwyrd Creatures"
     bl_space_type = "VIEW_3D"
     bl_region_type = "UI"
-    bl_category = "Ascend"
+    bl_category = "Aethwyrd"
 
     def draw(self, context):
         lay = self.layout
