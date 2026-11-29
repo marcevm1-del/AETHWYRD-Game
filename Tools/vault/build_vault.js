@@ -544,7 +544,7 @@ const mdLink = /\[([^\]]+)\]\((?!https?:)([^)#]+?\.md)(#[^)]*)?\)/g;
 const wikiLink = /\[\[([^\]|#]+)(#[^\]|]*)?(\|[^\]]*)?\]\]/g;
 const bibleRels = ['README.md', 'Canon.md', 'CHANGELOG.md'];
 for (const d of BIBLE_DIRS) {
-  for (const f of fs.readdirSync(path.join(ROOT, d)).sort()) if (f.endsWith('.md')) bibleRels.push(`${d}/${f}`);
+  for (const f of fs.readdirSync(path.join(ROOT, d)).sort()) if (f.endsWith('.md') && f !== 'README.md') bibleRels.push(`${d}/${f}`);
 }
 const biblePath = {};   // repo path without .md -> vault note path
 for (const rel of bibleRels) {
@@ -594,6 +594,7 @@ let home = front({ tags: ['index'] }) + `# Aethwyrd Ideas
 
 The AETHWYRD idea vault. Open this \`ideas/\` folder in Obsidian (*Open folder as vault*).
 
+- **Looking for something? Start at [[Find Anything]]:** an "I want to..." map of the whole repo.
 - **Write new ideas** in the \`Ideas\` folder, starting from [[Idea Inbox]]. Use the *Idea* template. The build never touches \`Ideas/\` or \`Templates/\`.
 - **Everything else is generated** from \`Data/\` and the design bible by \`npm run vault\`
   (\`Tools/vault/build_vault.js\`). Change the data or the design bible, then rebuild; edits made directly to generated notes are overwritten.
@@ -651,6 +652,8 @@ ${inns.map(i => `- ${link(i.id)}`).join('\n')}
 ${groupList(items.map(i => i.id), i => i.category)}
 `;
 notes['Home'] = home;
+// The find-anything guide: FIND_ANYTHING.md, folder READMEs, and this vault note (Tools/vault/build_guide.js).
+notes['Find Anything'] = require('./build_guide').build({ biblePath });
 
 // ---------------------------------------------------------------- write
 const write = (rel, text) => {
