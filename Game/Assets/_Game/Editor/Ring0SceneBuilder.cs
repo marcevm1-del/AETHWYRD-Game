@@ -162,6 +162,7 @@ namespace Ascend.EditorTools
             p.AddComponent<PlayerCombat>();
             // Animated placeholder visual (Ring0SceneBuilder.PlayerRig.cs): Animator + Visual rig on the root; the legacy capsule stays but is hidden.
             AttachPlayerVisual(p, player, accent);
+            AttachSword(p); // Ring0SceneBuilder.Sword.cs: the starter sword in the right hand
             foreach (var legacy in new[] { "Body", "Facing" })
             {
                 var lt = p.transform.Find(legacy);
