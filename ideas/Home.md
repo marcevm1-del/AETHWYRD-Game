@@ -5,6 +5,7 @@ tags: [index]
 
 The AETHWYRD idea vault. Open this `ideas/` folder in Obsidian (*Open folder as vault*).
 
+- **Looking for something? Start at [[Find Anything]]:** an "I want to..." map of the whole repo.
 - **Write new ideas** in the `Ideas` folder, starting from [[Idea Inbox]]. Use the *Idea* template. The build never touches `Ideas/` or `Templates/`.
 - **Everything else is generated** from `Data/` and the design bible by `npm run vault`
   (`Tools/vault/build_vault.js`). Change the data or the design bible, then rebuild; edits made directly to generated notes are overwritten.
