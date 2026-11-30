@@ -497,5 +497,12 @@ namespace Ascend.Game.Tests
             Assert.Ignore("Editor-only asset test");
 #endif
         }
+
+        /// <summary>Which string hit gets which swing. Where the hands go is SwingIK's job: see SwingIKPlayModeTests.</summary>
+        [Test]
+        public void CombatSwings_AlternateThenFinishOverhead()
+        {
+            Assert.AreEqual(new[] { 0, 1, 0, 2, 2 }, new[] { 0, 1, 2, 3, 4 }.Select(PlayerAnimationDriver.SwingFor).ToArray(), "which hit gets which swing");
+        }
     }
 }

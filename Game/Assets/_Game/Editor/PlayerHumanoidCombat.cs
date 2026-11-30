@@ -45,21 +45,69 @@ namespace Ascend.EditorTools
             { "Right Arm Down-Up", -0.8f }, { "Left Arm Down-Up", -0.8f },
         };
 
-        // Sword hand cocked back and up over the shoulder, off hand forward as a guard, torso wound to the sword side.
+        // Three swings, chosen per string hit by the Swing parameter (PlayerAnimationDriver.SwingFor): 0 a forehand slash
+        // (sword side across to the off side), 1 a backhand slash back the other way, 2 a two-handed overhead finisher.
+        // Assumed signs (Unity Humanoid muscles): Arm Down-Up +1 is up, Arm Front-Back +1 is forward (and, with the arm
+        // raised, across the chest), Forearm Stretch +1 is straight, Spine Front-Back +1 bends forward. The direction test
+        // in HumanoidLocomotionPlayModeTests measures the hands and logs every pose, so a wrong sign fails there.
+
+        // 0 Forehand: sword arm out to the sword side and back, torso wound toward it.
         static readonly Dictionary<string, float> WindUp = new Dictionary<string, float>
         {
-            { "Right Arm Down-Up", 0.45f }, { "Right Arm Front-Back", 0.55f }, { "Right Forearm Stretch", -0.4f },
-            { "Left Arm Down-Up", -0.2f },  { "Left Arm Front-Back", -0.4f },
-            { "Spine Twist Left-Right", 0.35f }, { "Chest Twist Left-Right", 0.3f }, { "Spine Front-Back", 0.1f },
+            { "Right Arm Down-Up", 0.3f }, { "Right Arm Front-Back", -0.5f }, { "Right Forearm Stretch", 0.2f },
+            { "Left Arm Down-Up", -0.3f },  { "Left Arm Front-Back", 0.4f }, { "Left Forearm Stretch", -0.3f },
+            { "Spine Twist Left-Right", 0.35f }, { "Chest Twist Left-Right", 0.3f }, { "Spine Front-Back", 0.05f },
         };
 
-        // Sword hand swept forward and across, torso unwound the other way and leaning into it.
+        // 0 Forehand strike: sword arm swept level across the front to the off side, torso unwound and leaning in.
         static readonly Dictionary<string, float> Strike = new Dictionary<string, float>
         {
-            { "Right Arm Down-Up", 0.1f }, { "Right Arm Front-Back", -0.7f }, { "Right Forearm Stretch", 0.6f },
-            { "Left Arm Down-Up", -0.5f }, { "Left Arm Front-Back", 0.3f },
-            { "Spine Twist Left-Right", -0.4f }, { "Chest Twist Left-Right", -0.35f }, { "Spine Front-Back", -0.15f },
+            { "Right Arm Down-Up", 0.1f }, { "Right Arm Front-Back", 1.0f }, { "Right Forearm Stretch", 0.8f },
+            { "Left Arm Down-Up", -0.6f }, { "Left Arm Front-Back", -0.2f },
+            { "Spine Twist Left-Right", -0.4f }, { "Chest Twist Left-Right", -0.35f }, { "Spine Front-Back", 0.2f },
         };
+
+        // 1 Backhand: sword hand cocked by the off shoulder, elbow bent, torso wound to the off side.
+        static readonly Dictionary<string, float> BackWindUp = new Dictionary<string, float>
+        {
+            { "Right Arm Down-Up", 0.2f }, { "Right Arm Front-Back", 1.0f }, { "Right Forearm Stretch", -0.5f },
+            { "Left Arm Down-Up", -0.6f }, { "Left Arm Front-Back", -0.2f },
+            { "Spine Twist Left-Right", -0.35f }, { "Chest Twist Left-Right", -0.3f }, { "Spine Front-Back", 0.05f },
+        };
+
+        // 1 Backhand strike: the arm whips out straight to the sword side, torso unwound the other way.
+        static readonly Dictionary<string, float> BackStrike = new Dictionary<string, float>
+        {
+            { "Right Arm Down-Up", 0.15f }, { "Right Arm Front-Back", -0.3f }, { "Right Forearm Stretch", 0.9f },
+            { "Left Arm Down-Up", -0.3f }, { "Left Arm Front-Back", 0.4f }, { "Left Forearm Stretch", -0.3f },
+            { "Spine Twist Left-Right", 0.4f }, { "Chest Twist Left-Right", 0.35f }, { "Spine Front-Back", 0.2f },
+        };
+
+        // 2 Overhead: both hands raised high behind the head, elbows bent, leaning back.
+        static readonly Dictionary<string, float> OverWindUp = new Dictionary<string, float>
+        {
+            { "Right Arm Down-Up", 1.0f }, { "Right Arm Front-Back", 0.3f }, { "Right Forearm Stretch", -0.4f },
+            { "Left Arm Down-Up", 1.0f }, { "Left Arm Front-Back", 0.3f }, { "Left Forearm Stretch", -0.4f },
+            { "Spine Front-Back", -0.25f }, { "Chest Front-Back", -0.2f },
+        };
+
+        // 2 Overhead strike: both arms brought down straight in front, hands together, bent forward into the cut.
+        static readonly Dictionary<string, float> OverStrike = new Dictionary<string, float>
+        {
+            { "Right Arm Down-Up", -0.1f }, { "Right Arm Front-Back", 1.0f }, { "Right Forearm Stretch", 0.9f },
+            { "Left Arm Down-Up", -0.1f }, { "Left Arm Front-Back", 1.0f }, { "Left Forearm Stretch", 0.9f },
+            { "Spine Front-Back", 0.35f }, { "Chest Front-Back", 0.2f },
+        };
+
+        /// <summary>Wind-up and strike of each swing, by Swing value.</summary>
+        static readonly (Dictionary<string, float> windUp, Dictionary<string, float> strike)[] Swings =
+        {
+            (WindUp, Strike), (BackWindUp, BackStrike), (OverWindUp, OverStrike),
+        };
+
+        /// <summary>How many swings there are; clip names of swing k above 0 end in "_k".</summary>
+        public const int SwingCount = 3;
+        public static string ClipName(string phase, int swing) => "Combat_" + phase + (swing == 0 ? "" : "_" + swing);
 
         // ---------------------------------------------------------------- avatar mask
 
@@ -77,7 +125,8 @@ namespace Ascend.EditorTools
             {
                 if (part == AvatarMaskBodyPart.LastBodyPart) continue;
                 mask.SetHumanoidBodyPartActive(part, part == AvatarMaskBodyPart.Body || part == AvatarMaskBodyPart.Head
-                                                     || part == AvatarMaskBodyPart.LeftArm || part == AvatarMaskBodyPart.RightArm);
+                                                     || part == AvatarMaskBodyPart.LeftArm || part == AvatarMaskBodyPart.RightArm
+                                                     || part == AvatarMaskBodyPart.LeftHandIK || part == AvatarMaskBodyPart.RightHandIK);
             }
             EditorUtility.SetDirty(mask);
             return mask;
@@ -93,7 +142,7 @@ namespace Ascend.EditorTools
 
             var all = HumanTrait.MuscleName;
             var upper = all.Where(n => UpperPrefixes.Any(p => n.StartsWith(p, StringComparison.Ordinal))).ToArray();
-            var wanted = Rest.Keys.Concat(WindUp.Keys).Concat(Strike.Keys).Distinct().ToArray();
+            var wanted = Rest.Keys.Concat(Swings.SelectMany(s => s.windUp.Keys.Concat(s.strike.Keys))).Distinct().ToArray();
             var unknown = wanted.Where(w => !all.Contains(w)).ToArray();
             if (unknown.Length > 0)
             {
@@ -109,12 +158,15 @@ namespace Ascend.EditorTools
 
             // Every upper-body muscle is keyed in every clip. A humanoid muscle that a clip does not mention is
             // evaluated at 0, which is the avatar's T-pose, so leaving the arms out would throw them wide.
-            clips["Combat_Startup"] = Write("Combat_Startup", 1f, false, upper,
-                t => Pose(Rest, WindUp, Ease(t)));
-            clips["Combat_Active"] = Write("Combat_Active", 1f, false, upper,
-                t => Pose(WindUp, Strike, Ease(Mathf.Clamp01(t / 0.7f))));
-            clips["Combat_Recovery"] = Write("Combat_Recovery", 1f, false, upper,
-                t => Pose(Strike, Rest, Ease(t)));
+            for (int k = 0; k < SwingCount; k++)
+            {
+                var up = Swings[k].windUp;
+                var hit = Swings[k].strike;
+                string s = ClipName("Startup", k), a = ClipName("Active", k), r = ClipName("Recovery", k);
+                clips[s] = Write(s, 1f, false, upper, t => Pose(Rest, up, Ease(t)));
+                clips[a] = Write(a, 1f, false, upper, t => Pose(up, hit, Ease(Mathf.Clamp01(t / 0.7f))));
+                clips[r] = Write(r, 1f, false, upper, t => Pose(hit, Rest, Ease(t)));
+            }
             clips["Combat_Charge"] = Write("Combat_Charge", 1f, true, upper,
                 t => (name) => Pose(WindUp, WindUp, 0f)(name) + 0.03f * Mathf.Sin(Mathf.PI * 6f * t));
             return true;
