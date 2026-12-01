@@ -1,0 +1,127 @@
+[
+ {
+  "id": "mon_blue_slime",
+  "ok": true,
+  "family": "Slimes",
+  "rig": "blob",
+  "bones": 11,
+  "deformBones": 7,
+  "boneSource": "bbox-fit",
+  "via": "handmade:blue_slime",
+  "trisSource": 7600,
+  "tris": 2888,
+  "budget": 3000,
+  "unweightedVerts": 0,
+  "sizeM": [
+   0.475,
+   0.421,
+   0.4
+  ],
+  "partsDroppedInExport": 2,
+  "fbx": [
+   "E:/Ideas/_gallery/export\\fbx\\Slimes\\mon_blue_slime.fbx",
+   "Game/Assets/_Game/Art/Models/Monsters\\Blue_Slime.fbx"
+  ],
+  "sec": 0.7
+ },
+ {
+  "id": "mon_horned_rabbit",
+  "ok": true,
+  "family": "Beasts",
+  "rig": "quad_small",
+  "bones": 34,
+  "deformBones": 31,
+  "boneSource": "bbox-fit",
+  "via": "handmade:horned_rabbit",
+  "trisSource": 21492,
+  "tris": 2987,
+  "budget": 3000,
+  "unweightedVerts": 0,
+  "sizeM": [
+   0.199,
+   0.4,
+   0.352
+  ],
+  "partsDroppedInExport": 34,
+  "fbx": [
+   "E:/Ideas/_gallery/export\\fbx\\Beasts\\mon_horned_rabbit.fbx",
+   "Game/Assets/_Game/Art/Models/Monsters\\Horned_Rabbit.fbx"
+  ],
+  "sec": 1.1
+ },
+ {
+  "id": "mon_goblin",
+  "ok": true,
+  "family": "Goblinoids",
+  "rig": "small_biped",
+  "bones": 36,
+  "deformBones": 31,
+  "boneSource": "bbox-fit",
+  "via": "handmade:goblin",
+  "trisSource": 17520,
+  "tris": 5747,
+  "budget": 6000,
+  "unweightedVerts": 0,
+  "sizeM": [
+   0.865,
+   0.391,
+   1.0
+  ],
+  "partsDroppedInExport": 43,
+  "fbx": [
+   "E:/Ideas/_gallery/export\\fbx\\Goblinoids\\mon_goblin.fbx",
+   "Game/Assets/_Game/Art/Models/Monsters\\Goblin.fbx"
+  ],
+  "sec": 1.0
+ },
+ {
+  "id": "mon_grukk_goblin_chief_of_hollowpine",
+  "ok": true,
+  "family": "Goblinoids",
+  "rig": "medium_biped",
+  "bones": 33,
+  "deformBones": 27,
+  "boneSource": "bbox-fit",
+  "via": "handmade:goblin_chief",
+  "trisSource": 21793,
+  "tris": 21793,
+  "budget": 25000,
+  "unweightedVerts": 0,
+  "sizeM": [
+   2.081,
+   1.289,
+   2.4
+  ],
+  "partsDroppedInExport": 58,
+  "fbx": [
+   "E:/Ideas/_gallery/export\\fbx\\Goblinoids\\mon_grukk_goblin_chief_of_hollowpine.fbx",
+   "Game/Assets/_Game/Art/Models/Monsters\\mon_grukk_goblin_chief_of_hollowpine.fbx"
+  ],
+  "sec": 1.2
+ },
+ {
+  "id": "mon_forest_wolf",
+  "ok": true,
+  "family": "Beasts",
+  "rig": "quad_medium",
+  "bones": 39,
+  "deformBones": 36,
+  "boneSource": "bbox-fit",
+  "via": "handmade:forest_wolf",
+  "trisSource": 30523,
+  "tris": 6000,
+  "budget": 6000,
+  "unweightedVerts": 0,
+  "sizeM": [
+   0.455,
+   1.2,
+   0.636
+  ],
+  "partsDroppedInExport": 102,
+  "fbx": [
+   "E:/Ideas/_gallery/export\\fbx\\Beasts\\mon_forest_wolf.fbx",
+   "Game/Assets/_Game/Art/Models/Monsters\\mon_forest_wolf.fbx"
+  ],
+  "sec": 3.1
+ }
+]

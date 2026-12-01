@@ -2,6 +2,12 @@
 
 Newest first. Each entry is one push to GitHub; the vault copy is pulled right after. Test counts are Core rules + Unity PlayMode. The milestone table and controls are in [[ring0_plan]].
 
+## 2026-12-02
+
+| Commit | What changed | Tests |
+|---|---|---|
+| Gallery hero and Ring 0 monsters | The anime redesign gallery's hero and the five Ring 0 monsters, converted for the game. New `Tools/gallery_export/` (headless-Chrome GLB export from the gallery's own builders; colours baked to vertex colour, eyes turned into flat-colour geometry, the 50 unlicensed external models and VRoid never used) and `Tools/blender/import_gallery.py`, `import_gallery_hero.py`, `check_gallery.py`. Monsters are skinned to their shared rig from `rigs.json` (mesh parented under the armature, so MonsterAnimator's Visual pivot still carries everything) and replace `Blue_Slime`, `Goblin`, `Horned_Rabbit` (metas kept) plus new root `mon_forest_wolf` and `mon_grukk_goblin_chief_of_hollowpine`. New `hero_anime_m`/`_f` on the human_v1 rig (62 bones, 14.1k tris); the player prefers it when its avatar imports as Human, with `human_male_base` kept as the fallback (`-ascendBaseBody` forces it). Checks: 7 of 7 clean, contact sheet in `reports/gallery_conversion_2026-12-01/`. Not Unity-checked. | npm run build: 825 passed |
+
 ## 2026-11-30
 
 | Commit | What changed | Tests |

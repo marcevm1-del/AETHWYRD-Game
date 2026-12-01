@@ -1,0 +1,976 @@
+{
+ "id": "hero_anime_m",
+ "body": "hero_anime_m",
+ "sex": "male",
+ "heightM": 1.78,
+ "source": "anime redesign gallery, buildHero2(kit, false) (E:/Ideas/_gallery, owner's own design)",
+ "rig": {
+  "contract": "human_v1",
+  "armature": "hero_anime_m_rig",
+  "restPose": "T",
+  "forward": "-Y in Blender, +Z in Unity after the FBX axis fix",
+  "humanoidBones": 52,
+  "extraBones": [
+   "HairBack_1",
+   "HairBack_2",
+   "HairBack_3",
+   "HairSideL_1",
+   "HairSideL_2",
+   "HairSideR_1",
+   "HairSideR_2",
+   "CloakBack_1",
+   "CloakBack_2",
+   "CloakBack_3"
+  ],
+  "bones": [
+   {
+    "name": "Hips",
+    "parent": null,
+    "head": [
+     0.0,
+     -0.10375,
+     0.90136
+    ],
+    "tail": [
+     0.0,
+     -0.10375,
+     1.03946
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "Spine",
+    "parent": "Hips",
+    "head": [
+     0.0,
+     -0.10375,
+     1.03946
+    ],
+    "tail": [
+     0.0,
+     -0.10375,
+     1.22936
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "Chest",
+    "parent": "Spine",
+    "head": [
+     0.0,
+     -0.10375,
+     1.22936
+    ],
+    "tail": [
+     0.0,
+     -0.10375,
+     1.33725
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "UpperChest",
+    "parent": "Chest",
+    "head": [
+     0.0,
+     -0.10375,
+     1.33725
+    ],
+    "tail": [
+     0.0,
+     -0.10375,
+     1.44514
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "Neck",
+    "parent": "UpperChest",
+    "head": [
+     0.0,
+     -0.10375,
+     1.44514
+    ],
+    "tail": [
+     0.0,
+     -0.10375,
+     1.56598
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "Head",
+    "parent": "Neck",
+    "head": [
+     0.0,
+     -0.10375,
+     1.56598
+    ],
+    "tail": [
+     0.0,
+     -0.10375,
+     1.78
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "HairBack_1",
+    "parent": "Head",
+    "head": [
+     0.0,
+     -0.01119,
+     1.76534
+    ],
+    "tail": [
+     0.0,
+     0.00305,
+     1.68524
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "HairBack_2",
+    "parent": "HairBack_1",
+    "head": [
+     0.0,
+     0.00305,
+     1.68524
+    ],
+    "tail": [
+     0.0,
+     0.01017,
+     1.59624
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "HairBack_3",
+    "parent": "HairBack_2",
+    "head": [
+     0.0,
+     0.01017,
+     1.59624
+    ],
+    "tail": [
+     0.0,
+     0.01373,
+     1.49834
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "HairSideL_1",
+    "parent": "Head",
+    "head": [
+     0.08188,
+     -0.12155,
+     1.72974
+    ],
+    "tail": [
+     0.089,
+     -0.11087,
+     1.65854
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "HairSideL_2",
+    "parent": "HairSideL_1",
+    "head": [
+     0.089,
+     -0.11087,
+     1.65854
+    ],
+    "tail": [
+     0.09256,
+     -0.10375,
+     1.58734
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "HairSideR_1",
+    "parent": "Head",
+    "head": [
+     -0.08188,
+     -0.12155,
+     1.72974
+    ],
+    "tail": [
+     -0.089,
+     -0.11087,
+     1.65854
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "HairSideR_2",
+    "parent": "HairSideR_1",
+    "head": [
+     -0.089,
+     -0.11087,
+     1.65854
+    ],
+    "tail": [
+     -0.09256,
+     -0.10375,
+     1.58734
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "LeftShoulder",
+    "parent": "UpperChest",
+    "head": [
+     0.02362,
+     -0.10375,
+     1.40472
+    ],
+    "tail": [
+     0.1968,
+     -0.10375,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftUpperArm",
+    "parent": "LeftShoulder",
+    "head": [
+     0.1968,
+     -0.10375,
+     1.38472
+    ],
+    "tail": [
+     0.4989,
+     -0.10375,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftLowerArm",
+    "parent": "LeftUpperArm",
+    "head": [
+     0.4989,
+     -0.10375,
+     1.38472
+    ],
+    "tail": [
+     0.76647,
+     -0.10375,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftHand",
+    "parent": "LeftLowerArm",
+    "head": [
+     0.76647,
+     -0.10375,
+     1.38472
+    ],
+    "tail": [
+     0.84588,
+     -0.1072,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftThumbProximal",
+    "parent": "LeftHand",
+    "head": [
+     0.7935,
+     -0.14791,
+     1.38472
+    ],
+    "tail": [
+     0.80848,
+     -0.16708,
+     1.38034
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftThumbIntermediate",
+    "parent": "LeftThumbProximal",
+    "head": [
+     0.80848,
+     -0.16708,
+     1.38034
+    ],
+    "tail": [
+     0.81919,
+     -0.18078,
+     1.37721
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftThumbDistal",
+    "parent": "LeftThumbIntermediate",
+    "head": [
+     0.81919,
+     -0.18078,
+     1.37721
+    ],
+    "tail": [
+     0.82917,
+     -0.19357,
+     1.37429
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftIndexProximal",
+    "parent": "LeftHand",
+    "head": [
+     0.84596,
+     -0.13686,
+     1.38472
+    ],
+    "tail": [
+     0.87806,
+     -0.14195,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftIndexIntermediate",
+    "parent": "LeftIndexProximal",
+    "head": [
+     0.87806,
+     -0.14195,
+     1.38472
+    ],
+    "tail": [
+     0.89899,
+     -0.14527,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftIndexDistal",
+    "parent": "LeftIndexIntermediate",
+    "head": [
+     0.89899,
+     -0.14527,
+     1.38472
+    ],
+    "tail": [
+     0.91574,
+     -0.14791,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftMiddleProximal",
+    "parent": "LeftHand",
+    "head": [
+     0.84596,
+     -0.11479,
+     1.38472
+    ],
+    "tail": [
+     0.88116,
+     -0.1154,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftMiddleIntermediate",
+    "parent": "LeftMiddleProximal",
+    "head": [
+     0.88116,
+     -0.1154,
+     1.38472
+    ],
+    "tail": [
+     0.90412,
+     -0.11581,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftMiddleDistal",
+    "parent": "LeftMiddleIntermediate",
+    "head": [
+     0.90412,
+     -0.11581,
+     1.38472
+    ],
+    "tail": [
+     0.92249,
+     -0.11613,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftRingProximal",
+    "parent": "LeftHand",
+    "head": [
+     0.84596,
+     -0.09271,
+     1.38472
+    ],
+    "tail": [
+     0.87828,
+     -0.08931,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftRingIntermediate",
+    "parent": "LeftRingProximal",
+    "head": [
+     0.87828,
+     -0.08931,
+     1.38472
+    ],
+    "tail": [
+     0.89936,
+     -0.0871,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftRingDistal",
+    "parent": "LeftRingIntermediate",
+    "head": [
+     0.89936,
+     -0.0871,
+     1.38472
+    ],
+    "tail": [
+     0.91622,
+     -0.08533,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftLittleProximal",
+    "parent": "LeftHand",
+    "head": [
+     0.84596,
+     -0.07063,
+     1.38472
+    ],
+    "tail": [
+     0.87081,
+     -0.06397,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftLittleIntermediate",
+    "parent": "LeftLittleProximal",
+    "head": [
+     0.87081,
+     -0.06397,
+     1.38472
+    ],
+    "tail": [
+     0.88702,
+     -0.05963,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftLittleDistal",
+    "parent": "LeftLittleIntermediate",
+    "head": [
+     0.88702,
+     -0.05963,
+     1.38472
+    ],
+    "tail": [
+     0.89998,
+     -0.05616,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightShoulder",
+    "parent": "UpperChest",
+    "head": [
+     -0.02362,
+     -0.10375,
+     1.40472
+    ],
+    "tail": [
+     -0.1968,
+     -0.10375,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightUpperArm",
+    "parent": "RightShoulder",
+    "head": [
+     -0.1968,
+     -0.10375,
+     1.38472
+    ],
+    "tail": [
+     -0.4989,
+     -0.10375,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightLowerArm",
+    "parent": "RightUpperArm",
+    "head": [
+     -0.4989,
+     -0.10375,
+     1.38472
+    ],
+    "tail": [
+     -0.76647,
+     -0.10375,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightHand",
+    "parent": "RightLowerArm",
+    "head": [
+     -0.76647,
+     -0.10375,
+     1.38472
+    ],
+    "tail": [
+     -0.84588,
+     -0.1072,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightThumbProximal",
+    "parent": "RightHand",
+    "head": [
+     -0.7935,
+     -0.14791,
+     1.38472
+    ],
+    "tail": [
+     -0.80848,
+     -0.16708,
+     1.38034
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightThumbIntermediate",
+    "parent": "RightThumbProximal",
+    "head": [
+     -0.80848,
+     -0.16708,
+     1.38034
+    ],
+    "tail": [
+     -0.81919,
+     -0.18078,
+     1.37721
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightThumbDistal",
+    "parent": "RightThumbIntermediate",
+    "head": [
+     -0.81919,
+     -0.18078,
+     1.37721
+    ],
+    "tail": [
+     -0.82917,
+     -0.19357,
+     1.37429
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightIndexProximal",
+    "parent": "RightHand",
+    "head": [
+     -0.84596,
+     -0.13686,
+     1.38472
+    ],
+    "tail": [
+     -0.87806,
+     -0.14195,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightIndexIntermediate",
+    "parent": "RightIndexProximal",
+    "head": [
+     -0.87806,
+     -0.14195,
+     1.38472
+    ],
+    "tail": [
+     -0.89899,
+     -0.14527,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightIndexDistal",
+    "parent": "RightIndexIntermediate",
+    "head": [
+     -0.89899,
+     -0.14527,
+     1.38472
+    ],
+    "tail": [
+     -0.91574,
+     -0.14791,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightMiddleProximal",
+    "parent": "RightHand",
+    "head": [
+     -0.84596,
+     -0.11479,
+     1.38472
+    ],
+    "tail": [
+     -0.88116,
+     -0.1154,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightMiddleIntermediate",
+    "parent": "RightMiddleProximal",
+    "head": [
+     -0.88116,
+     -0.1154,
+     1.38472
+    ],
+    "tail": [
+     -0.90412,
+     -0.11581,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightMiddleDistal",
+    "parent": "RightMiddleIntermediate",
+    "head": [
+     -0.90412,
+     -0.11581,
+     1.38472
+    ],
+    "tail": [
+     -0.92249,
+     -0.11613,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightRingProximal",
+    "parent": "RightHand",
+    "head": [
+     -0.84596,
+     -0.09271,
+     1.38472
+    ],
+    "tail": [
+     -0.87828,
+     -0.08931,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightRingIntermediate",
+    "parent": "RightRingProximal",
+    "head": [
+     -0.87828,
+     -0.08931,
+     1.38472
+    ],
+    "tail": [
+     -0.89936,
+     -0.0871,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightRingDistal",
+    "parent": "RightRingIntermediate",
+    "head": [
+     -0.89936,
+     -0.0871,
+     1.38472
+    ],
+    "tail": [
+     -0.91622,
+     -0.08533,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightLittleProximal",
+    "parent": "RightHand",
+    "head": [
+     -0.84596,
+     -0.07063,
+     1.38472
+    ],
+    "tail": [
+     -0.87081,
+     -0.06397,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightLittleIntermediate",
+    "parent": "RightLittleProximal",
+    "head": [
+     -0.87081,
+     -0.06397,
+     1.38472
+    ],
+    "tail": [
+     -0.88702,
+     -0.05963,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightLittleDistal",
+    "parent": "RightLittleIntermediate",
+    "head": [
+     -0.88702,
+     -0.05963,
+     1.38472
+    ],
+    "tail": [
+     -0.89998,
+     -0.05616,
+     1.38472
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "CloakBack_1",
+    "parent": "UpperChest",
+    "head": [
+     0.0,
+     -0.00051,
+     1.52415
+    ],
+    "tail": [
+     0.0,
+     0.01373,
+     1.32835
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "CloakBack_2",
+    "parent": "CloakBack_1",
+    "head": [
+     0.0,
+     0.01373,
+     1.32835
+    ],
+    "tail": [
+     0.0,
+     0.02441,
+     1.13255
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "CloakBack_3",
+    "parent": "CloakBack_2",
+    "head": [
+     0.0,
+     0.02441,
+     1.13255
+    ],
+    "tail": [
+     0.0,
+     0.03509,
+     0.93675
+    ],
+    "humanoid": false
+   },
+   {
+    "name": "LeftUpperLeg",
+    "parent": "Hips",
+    "head": [
+     0.08527,
+     -0.10375,
+     0.86683
+    ],
+    "tail": [
+     0.08527,
+     -0.10375,
+     0.47842
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftLowerLeg",
+    "parent": "LeftUpperLeg",
+    "head": [
+     0.08527,
+     -0.10375,
+     0.47842
+    ],
+    "tail": [
+     0.08527,
+     -0.10375,
+     0.07274
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftFoot",
+    "parent": "LeftLowerLeg",
+    "head": [
+     0.08527,
+     -0.10375,
+     0.07274
+    ],
+    "tail": [
+     0.08527,
+     -0.19814,
+     0.02542
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "LeftToes",
+    "parent": "LeftFoot",
+    "head": [
+     0.08527,
+     -0.19814,
+     0.02542
+    ],
+    "tail": [
+     0.08527,
+     -0.28706,
+     0.01697
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightUpperLeg",
+    "parent": "Hips",
+    "head": [
+     -0.08527,
+     -0.10375,
+     0.86683
+    ],
+    "tail": [
+     -0.08527,
+     -0.10375,
+     0.47842
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightLowerLeg",
+    "parent": "RightUpperLeg",
+    "head": [
+     -0.08527,
+     -0.10375,
+     0.47842
+    ],
+    "tail": [
+     -0.08527,
+     -0.10375,
+     0.07274
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightFoot",
+    "parent": "RightLowerLeg",
+    "head": [
+     -0.08527,
+     -0.10375,
+     0.07274
+    ],
+    "tail": [
+     -0.08527,
+     -0.19814,
+     0.02542
+    ],
+    "humanoid": true
+   },
+   {
+    "name": "RightToes",
+    "parent": "RightFoot",
+    "head": [
+     -0.08527,
+     -0.19814,
+     0.02542
+    ],
+    "tail": [
+     -0.08527,
+     -0.28706,
+     0.01697
+    ],
+    "humanoid": true
+   }
+  ]
+ },
+ "parts": [
+  {
+   "part": "body",
+   "object": "hero_anime_m_body",
+   "material": [
+    "AG_toon"
+   ],
+   "triangles": 14137,
+   "trianglesSource": 61512,
+   "shapeKeys": [],
+   "colourAttribute": "Col",
+   "unweightedVertices": 0
+  }
+ ],
+ "unity": {
+  "avatar": "Humanoid",
+  "note": "Set Rig > Animation Type = Humanoid (Create From This Model); materials map by name to the toon shader; the Col colour attribute is the base colour (vertex colour)."
+ }
+}
