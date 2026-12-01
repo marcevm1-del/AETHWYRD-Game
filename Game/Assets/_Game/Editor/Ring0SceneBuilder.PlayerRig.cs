@@ -33,6 +33,29 @@ namespace Ascend.EditorTools
             anim.updateMode = AnimatorUpdateMode.Normal;
         }
 
+        /// <summary>The anime hero rebuilt from the owner's gallery on the human_v1 rig (Tools/blender/import_gallery_hero.py).</summary>
+        public const string AnimeHeroPath = CharacterModelPostprocessor.CharacterDir + "/hero_anime_m.fbx";
+
+        /// <summary>
+        /// Which body the player wears: the anime hero when its FBX is present and imports as a valid Human avatar,
+        /// else human_male_base, which stays as the fallback until the anime hero has passed a Unity check. Pass
+        /// -ascendBaseBody on the command line to force the old body for a side-by-side comparison.
+        /// </summary>
+        static string PickBodyPath()
+        {
+            if (System.Array.IndexOf(System.Environment.GetCommandLineArgs(), "-ascendBaseBody") >= 0)
+                return CharacterModelPostprocessor.SourceBodyPath;
+            var avatar = AssetDatabase.LoadAssetAtPath<Avatar>(AnimeHeroPath);
+            if (avatar != null && avatar.isValid && avatar.isHuman && AssetDatabase.LoadAssetAtPath<GameObject>(AnimeHeroPath) != null)
+            {
+                Debug.Log("[player-rig] body: " + AnimeHeroPath);
+                return AnimeHeroPath;
+            }
+            if (AssetDatabase.LoadAssetAtPath<GameObject>(AnimeHeroPath) != null)
+                Debug.LogWarning("[player-rig] " + AnimeHeroPath + " is present but its avatar is missing, invalid or not Human; using " + CharacterModelPostprocessor.SourceBodyPath);
+            return CharacterModelPostprocessor.SourceBodyPath;
+        }
+
         /// <summary>
         /// Puts the Humanoid body under <paramref name="player"/> without leaving the scene half-built on failure:
         /// every check that can fail runs before anything is added to the player.
@@ -43,7 +66,7 @@ namespace Ascend.EditorTools
             // process a clip before the avatar it copies exists. Quiet when the art is simply not there (no LFS).
             if (!CharacterAnimationImport.EnsureImported(out why)) return false;
 
-            var bodyPath = CharacterModelPostprocessor.SourceBodyPath;
+            var bodyPath = PickBodyPath();
             var model = AssetDatabase.LoadAssetAtPath<GameObject>(bodyPath);
             var avatar = AssetDatabase.LoadAssetAtPath<Avatar>(bodyPath);
             if (model == null) { why = bodyPath + " did not load as a model"; return false; }

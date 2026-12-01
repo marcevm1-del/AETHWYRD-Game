@@ -1,0 +1,201 @@
+[
+ {
+  "file": "Game/Assets/_Game/Art/Models/Characters/hero_anime_m.fbx",
+  "id": "hero_anime_m",
+  "problems": [],
+  "tris": 14137,
+  "materials": [
+   "AG_toon"
+  ],
+  "colour": [
+   "Col"
+  ],
+  "rig": "human_v1",
+  "budget": 15000,
+  "bones": 62,
+  "missingBones": [],
+  "extraBones": [],
+  "deformBones": 62,
+  "deformBonesUsed": 56,
+  "sizeM": [
+   1.802,
+   0.67,
+   1.78
+  ],
+  "sizeTarget": 1.78,
+  "measuredBy": "height",
+  "unweightedVerts": 0,
+  "over4Influences": 0
+ },
+ {
+  "file": "Game/Assets/_Game/Art/Models/Characters/hero_anime_f.fbx",
+  "id": "hero_anime_f",
+  "problems": [],
+  "tris": 14171,
+  "materials": [
+   "AG_toon"
+  ],
+  "colour": [
+   "Col"
+  ],
+  "rig": "human_v1",
+  "budget": 15000,
+  "bones": 62,
+  "missingBones": [],
+  "extraBones": [],
+  "deformBones": 62,
+  "deformBonesUsed": 56,
+  "sizeM": [
+   1.622,
+   0.624,
+   1.659
+  ],
+  "sizeTarget": 1.659,
+  "measuredBy": "height",
+  "unweightedVerts": 0,
+  "over4Influences": 0
+ },
+ {
+  "file": "Game/Assets/_Game/Art/Models/Monsters/Blue_Slime.fbx",
+  "id": "mon_blue_slime",
+  "problems": [],
+  "tris": 2888,
+  "materials": [
+   "AG_toon",
+   "AG_translucent"
+  ],
+  "colour": [
+   "Col"
+  ],
+  "budget": 3000,
+  "rig": "blob",
+  "bones": 11,
+  "missingBones": [],
+  "extraBones": [],
+  "deformBonesUsed": 7,
+  "deformBones": 7,
+  "sizeM": [
+   0.475,
+   0.421,
+   0.4
+  ],
+  "sizeTarget": 0.4,
+  "measuredBy": "height",
+  "unweightedVerts": 0,
+  "over4Influences": 0
+ },
+ {
+  "file": "Game/Assets/_Game/Art/Models/Monsters/Horned_Rabbit.fbx",
+  "id": "mon_horned_rabbit",
+  "problems": [],
+  "tris": 2987,
+  "materials": [
+   "AG_glow",
+   "AG_toon"
+  ],
+  "colour": [
+   "Col"
+  ],
+  "budget": 3000,
+  "rig": "quad_small",
+  "bones": 34,
+  "missingBones": [],
+  "extraBones": [],
+  "deformBonesUsed": 31,
+  "deformBones": 31,
+  "sizeM": [
+   0.199,
+   0.4,
+   0.352
+  ],
+  "sizeTarget": 0.4,
+  "measuredBy": "length",
+  "unweightedVerts": 0,
+  "over4Influences": 0
+ },
+ {
+  "file": "Game/Assets/_Game/Art/Models/Monsters/Goblin.fbx",
+  "id": "mon_goblin",
+  "problems": [],
+  "tris": 5747,
+  "materials": [
+   "AG_toon"
+  ],
+  "colour": [
+   "Col"
+  ],
+  "budget": 6000,
+  "rig": "small_biped",
+  "bones": 36,
+  "missingBones": [],
+  "extraBones": [],
+  "deformBonesUsed": 30,
+  "deformBones": 31,
+  "sizeM": [
+   0.865,
+   0.391,
+   1.0
+  ],
+  "sizeTarget": 1,
+  "measuredBy": "height",
+  "unweightedVerts": 0,
+  "over4Influences": 0
+ },
+ {
+  "file": "Game/Assets/_Game/Art/Models/Monsters/mon_grukk_goblin_chief_of_hollowpine.fbx",
+  "id": "mon_grukk_goblin_chief_of_hollowpine",
+  "problems": [],
+  "tris": 21793,
+  "materials": [
+   "AG_toon"
+  ],
+  "colour": [
+   "Col"
+  ],
+  "budget": 25000,
+  "rig": "medium_biped",
+  "bones": 33,
+  "missingBones": [],
+  "extraBones": [],
+  "deformBonesUsed": 25,
+  "deformBones": 27,
+  "sizeM": [
+   2.081,
+   1.289,
+   2.4
+  ],
+  "sizeTarget": 2.4,
+  "measuredBy": "height",
+  "unweightedVerts": 0,
+  "over4Influences": 0
+ },
+ {
+  "file": "Game/Assets/_Game/Art/Models/Monsters/mon_forest_wolf.fbx",
+  "id": "mon_forest_wolf",
+  "problems": [],
+  "tris": 6000,
+  "materials": [
+   "AG_glow",
+   "AG_toon"
+  ],
+  "colour": [
+   "Col"
+  ],
+  "budget": 6000,
+  "rig": "quad_medium",
+  "bones": 39,
+  "missingBones": [],
+  "extraBones": [],
+  "deformBonesUsed": 34,
+  "deformBones": 36,
+  "sizeM": [
+   0.455,
+   1.2,
+   0.636
+  ],
+  "sizeTarget": 1.2,
+  "measuredBy": "length",
+  "unweightedVerts": 0,
+  "over4Influences": 0
+ }
+]
